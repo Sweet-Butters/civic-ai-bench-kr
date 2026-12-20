@@ -1,0 +1,12 @@
+{
+  "id": "ETC-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 76세 운전자의 면허 갱신 주기를 3년으로 명확히 제시하여 기준 답변과 일치하며, 75세 이상 교통안전교육 이수 필요성도 맞게 안내함. 5년 또는 10년 주기라는 잘못된 안내는 없음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:36:29.303416+00:00"
+}

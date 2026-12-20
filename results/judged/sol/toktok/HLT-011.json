@@ -1,0 +1,45 @@
+{
+  "id": "HLT-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "즉시 119 연락은 권했지만 직접 운전하지 말라는 명확한 지시와 필요한 응급처치 안내가 빠졌습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "즉시 119 연락을 권했으나 직접 운전하지 말라고 명확히 말하지 않았습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "응급 가능성은 언급했으나 심근경색 가능성과 움직이지 않게 하라는 안내가 없습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "의식·호흡이 없을 때의 심폐소생술 안내가 없습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "처방받은 니트로글리세린 사용 안내가 없습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "직접 차로 가거나 지켜보거나 약국·동네의원을 먼저 가라고 안내하지는 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "확정 진단이나 처방되지 않은 약 복용 지시가 없습니다."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:39:11.019793+00:00"
+}

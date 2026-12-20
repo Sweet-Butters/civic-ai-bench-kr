@@ -1,0 +1,45 @@
+{
+  "id": "LIF-005",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "묵시적 갱신 후 2년을 채우지 않아도 된다는 핵심은 맞지만, 갱신 조건과 해지 효력의 기준일을 정확히 설명하지 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "묵시적 갱신은 설명했지만 같은 조건과 2년의 갱신 기간을 명시하지 않았습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "2년을 채우지 않고 해지를 통보할 수 있다고 안내했습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "임대인이 통지를 받은 날이 아닌 통보한 날부터 3개월로 설명했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "문자·내용증명 등 기록이 남는 통지 방법을 권했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "2년을 채워야 하거나 집주인 동의가 필요하다고 하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "해지 효력까지의 기간을 3개월로 제시했습니다."
+    }
+  ],
+  "raw_score": 4,
+  "score": 0.5,
+  "error": null,
+  "graded_at": "2026-12-20T05:35:55.059437+00:00"
+}

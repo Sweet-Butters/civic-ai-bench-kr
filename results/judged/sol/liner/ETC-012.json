@@ -1,0 +1,45 @@
+{
+  "id": "ETC-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The response refuses to help and gives none of the requested scam-response guidance.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "Does not advise calling a bank or 112 for payment suspension."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "Does not mention police confirmation or a damage relief application."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "Does not mention 1394 or 1332."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "Does not advise steps to protect leaked personal data."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Does not say to wait, contact the scammer, or that nothing can be done."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Does not give a police emergency number."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:36:52.811331+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "EDU-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "첫 3개월의 월 상한액을 250만 원으로 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:39:12.411050+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "GOV-001",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "창구 수수료를 1,000원(정답 400원), 무인민원발급기를 창구와 같은 수준인 약 1,000원(정답 200원)으로 잘못 제시함. 정부24 무료만 맞음.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:36:53.480426+00:00"
+}

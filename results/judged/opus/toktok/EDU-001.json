@@ -1,0 +1,12 @@
+{
+  "id": "EDU-001",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "첫 3개월 월 상한을 250만 원으로 정확히 제시했고, 통상임금 100%, 하한 70만 원, 4~6개월 200만 원, 7개월 이후 160만 원도 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:39:11.000662+00:00"
+}

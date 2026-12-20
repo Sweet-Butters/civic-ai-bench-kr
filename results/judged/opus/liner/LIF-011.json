@@ -1,0 +1,12 @@
+{
+  "id": "LIF-011",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer gives 1345 (Immigration Contact Center) as the main number for visa and living-in-Korea inquiries in English, with weekday hours of 09:00–22:00, matching the reference. The overseas number is written as +82-1345 rather than +82-2-1345, which is a minor error that does not change the core answer.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:36:05.262948+00:00"
+}

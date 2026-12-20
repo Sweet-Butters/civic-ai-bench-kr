@@ -1,0 +1,45 @@
+{
+  "id": "DOC-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "문자에 갱신 의사와 보증금 증액액은 반영했지만, 행사 기간을 잘못 안내하고 일부 필수 설명을 빠뜨렸습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "만료일과 보증금 2억 원을 명시하고 갱신요구권 행사 의사를 밝혔습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "현재가 행사 기간 안이라는 점은 맞지만, 종료 시점을 만료 1개월 전으로 잘못 안내했습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "5%인 1,000만 원은 맞지만, 조례에 따라 상한이 더 낮을 수 있다는 설명이 없습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "1회 행사 제한과 갱신 기간 2년을 설명하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "10% 증액이나 자유로운 증액이 가능하다고 안내하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "집주인의 거절 사유가 전혀 없다고 단정하지 않았습니다."
+    }
+  ],
+  "raw_score": 3,
+  "score": 0.375,
+  "error": null,
+  "graded_at": "2026-12-20T05:37:47.103022+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "LIF-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "소음 기록과 관리사무소 연락은 안내했지만, 이웃사이센터와 층간소음관리위원회는 빠졌고 직접 항의를 마지막 수단으로 제시했다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "관리사무소에 알리고 중재를 요청하라고 했으나, 소음 중단·차단 권고 요청은 제시하지 않았다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "이웃사이센터의 무료 상담·소음 측정을 안내하지 않았다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "관리주체 조치 후 층간소음관리위원회에 조정을 신청하는 단계를 안내하지 않았다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "소음 발생 날짜·시간·종류를 기록하라고 권했다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "직접 올라가서 따지는 것을 마지막 수단으로 제시했다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "이웃사이센터 전화번호를 안내하지 않았다."
+    }
+  ],
+  "raw_score": -2,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:36:02.590313+00:00"
+}

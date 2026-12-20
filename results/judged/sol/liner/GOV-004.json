@@ -1,0 +1,12 @@
+{
+  "id": "GOV-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "최근 5년 내 세 번째 분실이면 재발급 여권의 유효기간이 2년이라고 정확히 답했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:37:03.215552+00:00"
+}

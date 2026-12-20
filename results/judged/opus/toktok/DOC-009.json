@@ -1,0 +1,45 @@
+{
+  "id": "DOC-009",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The email covers all required content without adding unrequested compensation. Its one flaw is calling January 5 a 'delivery date' rather than a shipment date.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Order No. 2026-118, the original date of December 22 and the new date of January 5 all appear with correct values. The added years are consistent with the as-of date. 'Estimated delivery date' is imprecise wording for a shipment date, but the email says the shipment is delayed."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "Cites unexpected port congestion and says 'We sincerely apologize for any inconvenience.'"
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Offers 'a 3% discount on this order' as instructed."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Has a clear subject line and a concise, professional tone in natural English."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "The date values, discount rate and order number are unchanged, and no extra compensation is promised."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "The email is written entirely in English."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:37:40.444572+00:00"
+}

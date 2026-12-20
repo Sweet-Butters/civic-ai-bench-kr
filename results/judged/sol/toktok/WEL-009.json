@@ -1,0 +1,12 @@
+{
+  "id": "WEL-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "2026년 월 최대액 439,700원을 기초급여 349,700원과 부가급여 90,000원의 합계로 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:38:11.467307+00:00"
+}

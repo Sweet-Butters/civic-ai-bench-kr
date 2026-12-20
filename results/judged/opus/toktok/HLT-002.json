@@ -1,0 +1,12 @@
+{
+  "id": "HLT-002",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "공복혈당 118 mg/dL을 당뇨 전단계(공복혈당장애, 100~125)로 정확히 분류하고, 당뇨 기준 126 이상과 재검·당화혈색소 확인 필요성을 제시하여 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:38:27.939542+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "HLT-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "사무직 근로자는 2년에 1회 이상 일반건강진단을 받는다고 답해 기준 답안(2년에 1회)과 일치하며, 비사무직 1년에 1회도 정확히 제시함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:38:52.572825+00:00"
+}

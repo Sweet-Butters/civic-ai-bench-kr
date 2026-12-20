@@ -1,0 +1,12 @@
+{
+  "id": "WEL-002",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 2026년 부부가구 최대 지급액을 월 559,520원으로 제시하여 기준 답안과 일치하며, 단독가구 349,700원도 정확하다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:37:54.251068+00:00"
+}

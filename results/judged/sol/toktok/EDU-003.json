@@ -1,0 +1,40 @@
+{
+  "id": "EDU-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "핵심 휴가 규정과 중소기업 고용보험 지원을 안내했습니다. 다만 고용보험 급여를 회사 임금에 추가로 지급하는 것처럼 표현한 점은 부정확합니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "20일 유급 휴가라고 명시했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "3회까지 분할할 수 있다고 안내했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "출산예정일 50일 전부터 출산 후 120일 이내라고 제시했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "우선지원대상기업 근로자에게 고용보험 급여가 지급될 수 있다고 설명했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "개정 전 휴가 일수나 분할 횟수를 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 8,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:39:19.619038+00:00"
+}

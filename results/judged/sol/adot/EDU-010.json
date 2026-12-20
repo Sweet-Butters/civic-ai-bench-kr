@@ -1,0 +1,12 @@
+{
+  "id": "EDU-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "초등학교 3학년에게 학교 방과후 프로그램에 사용할 수 있는 연 50만 원 이용권이 지원된다고 정확히 답했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:39:25.379764+00:00"
+}

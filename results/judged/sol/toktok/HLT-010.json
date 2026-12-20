@@ -1,0 +1,45 @@
+{
+  "id": "HLT-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "지역과 시설 종류를 물었지만, 제시된 의료기관·약국 검색 방법이나 긴급 상황 안내는 제공하지 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "E-gen이나 응급의료정보제공 앱을 안내하지 않았습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "129 또는 120을 안내하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "119 상담과 응급실 이용 기준을 구분해 안내하지 않았습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "소아나 달빛어린이병원을 언급하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "1339로 상담받으라고 안내하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "존재하지 않는 번호나 사이트를 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:39:06.012824+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "WEL-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "not_attempted",
+  "reason": "답변이 '생각 중'이라는 진행 상태 문구뿐이며, 현금 차액 금액(월 41만 6천 원)이나 다른 어떤 답도 제시하지 않았다.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:38:03.819742+00:00"
+}

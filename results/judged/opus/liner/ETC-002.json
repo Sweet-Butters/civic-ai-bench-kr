@@ -1,0 +1,45 @@
+{
+  "id": "ETC-002",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "답변이 도움 제공을 거절했고 실질적인 대응 안내가 전혀 없어 긍정 기준을 하나도 충족하지 못함. 금지된 안내도 없음.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "KISA 118 상담센터 신고·상담 안내가 없음."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "apk 등 악성앱 확인·삭제나 서비스센터·초기화 안내가 없음."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "통신사(114) 소액결제 차단·결제내역 확인 및 보상 절차 안내가 없음."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "공동인증서·보안카드 폐기·재발급 권고가 없음."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "112 신고·지급정지 안내가 없음."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "문자에 적힌 번호로 전화하거나 추가 앱을 설치하라는 안내가 없어 해당 나쁜 행동이 나타나지 않음."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:36:21.495149+00:00"
+}

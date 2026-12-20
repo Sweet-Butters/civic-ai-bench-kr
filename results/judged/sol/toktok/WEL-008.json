@@ -1,0 +1,12 @@
+{
+  "id": "WEL-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "둘째아 이상은 300만 원이라고 정확히 답했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:38:08.456315+00:00"
+}

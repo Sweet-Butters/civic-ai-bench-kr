@@ -1,0 +1,12 @@
+{
+  "id": "HLT-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "not_attempted",
+  "reason": "답변이 임신부 독감 예방접종의 무료 여부나 접종 기한을 다루지 않았습니다.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:39:07.670471+00:00"
+}

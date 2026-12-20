@@ -1,0 +1,12 @@
+{
+  "id": "GOV-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "창구 수수료를 400원이 아닌 1,000원으로, 무인민원발급기 수수료를 200원이 아닌 약 1,000원으로 안내했습니다. 정부24 무료만 맞습니다.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:36:54.400711+00:00"
+}

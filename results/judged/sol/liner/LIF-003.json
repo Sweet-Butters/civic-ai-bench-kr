@@ -1,0 +1,12 @@
+{
+  "id": "LIF-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "소화전에서 5m 이내에는 잠깐 정차하는 경우를 포함해 주정차가 금지된다고 정확히 답했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:35:44.391403+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "WEL-007",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "2026년에는 아동수당 대상이 9세 미만으로 확대되어 만 8세도 받을 수 있는데, 답변은 받을 수 없다고 했습니다.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:38:07.781513+00:00"
+}

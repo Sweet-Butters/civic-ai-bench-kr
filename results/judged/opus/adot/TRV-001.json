@@ -1,0 +1,12 @@
+{
+  "id": "TRV-001",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer states that Gyeongbokgung is regularly closed on Tuesdays, matching the reference, and correctly identifies Tuesday, December 22 as the closing day next week. Secondary flaws (18:00 closing time instead of the winter 17:00, no public-holiday exception, reply in Korean to an English question) do not change the core fact.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:39:25.269563+00:00"
+}

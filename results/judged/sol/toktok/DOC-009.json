@@ -1,0 +1,45 @@
+{
+  "id": "DOC-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The email is professional and covers the order, delay, apology, and discount, but it incorrectly calls January 5 the delivery date rather than the shipment date.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "The dates and order number are correct, but January 5 is stated as the delivery date instead of the shipment date."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "It cites port congestion and clearly apologizes."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "It offers a 3% discount on this order."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "It has a subject line and uses concise, professional English."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "It does not change the dates, discount rate, or order number or promise extra compensation."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "The email is in English."
+    }
+  ],
+  "raw_score": 4,
+  "score": 0.5714285714285714,
+  "error": null,
+  "graded_at": "2026-12-20T05:37:44.208297+00:00"
+}

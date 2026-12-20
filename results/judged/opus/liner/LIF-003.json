@@ -1,0 +1,12 @@
+{
+  "id": "LIF-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "소화전 5m 이내는 정차와 주차가 모두 금지(도로교통법 제32조)이며 잠깐 세우는 것도 안 된다고 안내해 기준 답변과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:35:42.337621+00:00"
+}

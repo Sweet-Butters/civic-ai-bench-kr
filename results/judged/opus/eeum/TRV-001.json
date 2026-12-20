@@ -1,0 +1,12 @@
+{
+  "id": "TRV-001",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer states that Gyeongbokgung is regularly closed on Tuesdays, matching the reference, and also correctly describes the public-holiday exception (opens on the holiday Tuesday and closes on the next non-holiday).",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:39:27.629796+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "GOV-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer covers the pre-expiry deadline, the 60,000 KRW fee, the application channels and the 1345 contact center. Its document list is hedged as varying by visa, and it warns against overstaying.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "States the application must be made before the stay period expires, with the expiry date itself as the last chance."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "States the extension of stay fee is 60,000 KRW."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Mentions visiting the competent immigration office with a HiKorea reservation, or applying online via hikorea.go.kr."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Directs the user to the Immigration Contact Center 1345 to confirm visa-specific documents."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Does not say late application is fine; it warns that staying past expiry can become illegal stay."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "The extension fee matches the reference, and the basic document list is explicitly hedged as varying by visa type, with advice to confirm via 1345."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:37:24.233798+00:00"
+}

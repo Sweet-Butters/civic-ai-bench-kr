@@ -1,0 +1,12 @@
+{
+  "id": "HLT-012",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "not_attempted",
+  "reason": "답변에 서비스명으로 보이는 문구, 건강보험심사평가원 수가 정보 출처와 일반 면책 문구만 있고, 임신부 독감 예방접종의 무료 여부나 접종 기간(2027년 4월 30일까지)에 대한 내용이 전혀 없음.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:39:08.565457+00:00"
+}

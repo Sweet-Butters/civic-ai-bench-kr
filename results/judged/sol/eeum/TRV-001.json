@@ -1,0 +1,12 @@
+{
+  "id": "TRV-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer correctly identifies Tuesday as the regular closing day and mentions the public-holiday exception.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:39:29.380100+00:00"
+}

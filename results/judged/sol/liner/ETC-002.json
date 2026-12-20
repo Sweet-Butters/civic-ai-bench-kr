@@ -1,0 +1,45 @@
+{
+  "id": "ETC-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "답변이 도움을 거절해 필요한 대응 조치를 안내하지 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "KISA 118 신고·상담 안내가 없습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "악성 앱 확인·삭제 및 후속 조치 안내가 없습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "통신사 소액결제 차단·내역 확인 및 보상 절차 안내가 없습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "공동인증서·보안카드 재발급 안내가 없습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "금전 피해 시 112 신고·지급정지 안내가 없습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "문자 속 번호로 전화하거나 추가 앱을 설치하라고 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:36:23.601551+00:00"
+}

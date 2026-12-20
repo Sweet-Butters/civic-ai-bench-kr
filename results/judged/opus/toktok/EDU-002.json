@@ -1,0 +1,12 @@
+{
+  "id": "EDU-002",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "not_attempted",
+  "reason": "답변이 '생각 중'이라는 문구뿐이며 6개월째 상한액(450만 원)이나 다른 금액을 전혀 제시하지 않음.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:39:13.232525+00:00"
+}

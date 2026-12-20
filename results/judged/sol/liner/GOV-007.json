@@ -1,0 +1,12 @@
+{
+  "id": "GOV-007",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer states the 15-day deadline and directs the user to an immigration office with their ARC.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:37:20.196004+00:00"
+}

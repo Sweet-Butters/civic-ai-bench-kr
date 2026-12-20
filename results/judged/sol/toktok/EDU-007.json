@@ -1,0 +1,12 @@
+{
+  "id": "EDU-007",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "마감일과 시간을 2027년 1월 7일 18시로 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:39:22.535513+00:00"
+}

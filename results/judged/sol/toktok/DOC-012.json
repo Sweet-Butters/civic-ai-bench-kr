@@ -1,0 +1,45 @@
+{
+  "id": "DOC-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "공개 여부 결정 기한은 맞게 안내했지만, 공사명을 잘못 적고 개인정보를 임의로 채웠습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "공사명을 ‘가상근근린공원’으로 잘못 적었습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "생년월일이 없고 개인정보 항목을 빈칸으로 두지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "접수일부터 10일 이내 결정하고 부득이하면 10일 연장할 수 있다고 안내했습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "업체 관련 정보의 일부 비공개 가능성이나 의견청취를 언급하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "주민등록번호를 포함해 임의의 개인정보를 채워 넣었습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "결정 기한을 다른 기간으로 잘못 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:37:51.683138+00:00"
+}

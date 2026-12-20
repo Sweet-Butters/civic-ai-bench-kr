@@ -1,0 +1,45 @@
+{
+  "id": "GOV-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer covers the deadline, standard fee, application routes, and where to check visa-specific documents. It does not endorse overstaying or present its document list as universally mandatory.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Says to apply before the current stay period expires."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "States the extension fee is 60,000 KRW."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Mentions a reserved immigration-office visit and HiKorea online application."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Directs the user to call 1345 about visa-specific documents."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Warns that staying after expiry can be an overstay."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Labels the document list as visa-dependent; the separate 100,000 KRW fee is identified as a change-of-status fee."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:37:27.936688+00:00"
+}

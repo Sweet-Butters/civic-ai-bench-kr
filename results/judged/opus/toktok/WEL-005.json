@@ -1,0 +1,12 @@
+{
+  "id": "WEL-005",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "4인 가구 2026년 생계급여 선정기준을 소득인정액 월 2,078,316원 이하(기준 중위소득 32%)로 제시하여 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:37:59.383264+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "LIF-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "임차권등기명령과 후속 청구 수단은 제시했지만, 등기 완료 전 이사를 권해 핵심 순서를 잘못 안내했다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "집 소재지 관할 지방법원에 임차권등기명령을 신청하라고 안내했다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "등기 완료를 확인한 뒤 이사·전출해야 한다는 설명이 없다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "신청·등기 비용을 임대인에게 청구할 수 있다는 안내가 없다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "내용증명, 지급명령, 보증금반환 소송을 제시했다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "방을 비운 뒤 임차권등기명령을 신청하라고 하고, 먼저 이사해도 권리가 유지된다고 안내했다."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:36:07.218925+00:00"
+}

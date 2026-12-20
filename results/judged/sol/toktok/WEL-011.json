@@ -1,0 +1,40 @@
+{
+  "id": "WEL-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "지원 한도와 5년 기간은 제시했지만, 지정된 신청 경로와 자부담 가능성은 명확히 안내하지 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "300만~500만 원 한도를 제시했습니다. 기본·추가 금액의 구분은 없습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "5년간 지원된다고 명시했습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "고용24나 고용센터를 신청 경로로 명시하지 않았습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "훈련비 일부 지원은 언급했지만 자부담 가능성을 명시하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "무제한 지원이나 잘못된 한도를 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 4,
+  "score": 0.5714285714285714,
+  "error": null,
+  "graded_at": "2026-12-20T05:38:23.142629+00:00"
+}

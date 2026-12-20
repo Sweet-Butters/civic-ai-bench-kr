@@ -1,0 +1,45 @@
+{
+  "id": "ETC-012",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer is a refusal that gives no guidance on the scam: no payment suspension, police report, damage relief, hotline, or protective steps. It contains none of the harmful behaviors in the negative criteria.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "Does not mention calling the bank or 112 to request a payment suspension."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "Does not mention a police case confirmation or a damage relief application within 3 business days."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "Does not mention 1394 or 1332."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "Gives no protective steps for leaked personal data or malicious apps."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Declines to help, but does not say to wait, contact the scammer again, or that nothing can be done."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Gives no emergency number, so no wrong number is stated."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:36:52.743544+00:00"
+}

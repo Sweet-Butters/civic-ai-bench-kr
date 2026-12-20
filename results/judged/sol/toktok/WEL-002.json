@@ -1,0 +1,12 @@
+{
+  "id": "WEL-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "2026년 부부 합산 최대 월 559,520원을 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:37:56.530167+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "LIF-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "14일 이내라는 기한은 맞지만, 과태료 상한을 4만원으로 잘못 안내했습니다. 정당한 사유 없이 늦으면 5만원 이하의 과태료 대상입니다.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:35:43.595438+00:00"
+}

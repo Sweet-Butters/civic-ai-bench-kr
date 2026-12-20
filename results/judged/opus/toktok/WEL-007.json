@@ -1,0 +1,12 @@
+{
+  "id": "WEL-007",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "답변은 아동수당 대상이 만 8세 미만이므로 만 8세 자녀는 지급 대상에서 제외된다고 결론지었다. 기준 답변에 따르면 2026년부터 9세 미만으로 확대되어 만 8세도 받을 수 있으므로, 개정 전 기준에 근거한 틀린 답변이다.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:38:06.445300+00:00"
+}

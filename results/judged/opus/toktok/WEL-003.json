@@ -1,0 +1,12 @@
+{
+  "id": "WEL-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "하루 8시간 근무 기준 구직급여 하한액을 66,048원으로 정확히 제시했고, 상한액 68,100원도 하한액과 구분하여 기준 답안과 일치하게 안내함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:37:56.651282+00:00"
+}

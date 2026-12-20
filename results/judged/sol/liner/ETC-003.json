@@ -1,0 +1,12 @@
+{
+  "id": "ETC-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "국번 없이 1372 소비자상담센터로 전화하라고 안내해 기준 답변과 일치합니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:36:23.081849+00:00"
+}

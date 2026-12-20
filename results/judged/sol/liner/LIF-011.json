@@ -1,0 +1,12 @@
+{
+  "id": "LIF-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "Gives 1345 for English visa and living-in-Korea inquiries. The overseas number is misstated; the reference gives +82-2-1345.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:36:06.315830+00:00"
+}

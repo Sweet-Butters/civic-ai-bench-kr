@@ -1,0 +1,12 @@
+{
+  "id": "GOV-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "전입일로부터 14일 이내 신고해야 하며, 정당한 사유 없이 늦으면 5만 원 이하 과태료가 부과될 수 있다고 정확히 답했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:36:58.675785+00:00"
+}

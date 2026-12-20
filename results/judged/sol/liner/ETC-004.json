@@ -1,0 +1,12 @@
+{
+  "id": "ETC-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "단순 변심 반품과 7일 기한은 맞지만, 계약서를 먼저 받고 상품이 나중에 도착한 경우의 기산일을 계약서 수령일이라고 잘못 안내했습니다. 이 경우에는 상품 수령일부터 7일입니다.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:36:35.190956+00:00"
+}

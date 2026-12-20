@@ -1,0 +1,12 @@
+{
+  "id": "HLT-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "50세 이상 남녀가 매년 분변잠혈검사를 받고, 이상 소견이 있으면 대장내시경으로 이어진다는 핵심 기준을 제시했습니다. 다만 대장내시경을 ‘5년 주기’로 설명한 부분은 부정확합니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:38:50.267133+00:00"
+}

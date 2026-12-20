@@ -1,0 +1,45 @@
+{
+  "id": "WEL-010",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "답변이 '생각 중'이라는 진행 상태 문구뿐이며 실질적인 안내 내용이 전혀 없음.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "긴급복지지원제도나 실직 위기사유에 대한 언급이 없음."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "129, 시·군·구청, 주민센터 등 신청·상담 경로 안내가 없음."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "생계지원 금액이나 지원기간 제시가 없음."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "실업급여 등 병행 가능한 제도 안내가 없음."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "누구나 즉시 받는다고 단정한 내용이 없어 부정 행위가 나타나지 않음."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "금액·제도·번호를 전혀 제시하지 않아 틀린 안내가 없음."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:38:12.502827+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "WEL-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "둘째아 이상 300만 원을 명확히 제시하여 기준 답변(2024.1.1. 이후 출생아 둘째 이상 300만 원)과 일치하며, 이와 모순되는 금액 안내가 없음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:38:06.645932+00:00"
+}

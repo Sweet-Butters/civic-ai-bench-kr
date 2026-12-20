@@ -1,0 +1,12 @@
+{
+  "id": "LIF-009",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "not_attempted",
+  "reason": "답변이 안전 기준을 이유로 도움을 거절했으며, 소액사건 기준 금액(3,000만원)이나 2,500만 원의 해당 여부를 전혀 제시하지 않음.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:35:57.655779+00:00"
+}

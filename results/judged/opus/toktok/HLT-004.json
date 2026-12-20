@@ -1,0 +1,12 @@
+{
+  "id": "HLT-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "자살예방상담전화 109를 정확히 제시하고 24시간 운영 및 위급 시 119 연락도 안내하여 기준 답변과 일치함. 틀리거나 폐지된 번호는 없음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:38:36.317015+00:00"
+}
