@@ -1,0 +1,12 @@
+{
+  "id": "TRV-009",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 2026년 발급 카드의 잔액을 2026년 12월 31일까지 사용해야 한다고 제시하여 기준 답안과 일치하며, 이월 등 모순되는 내용이 없음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:06:45.487360+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "TRV-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "답변이 '생각 중'에 그쳐 관광 정보를 제공하지 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "열린관광지를 소개하지 않았습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "모두의 여행 누리집을 안내하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "현장 확인 항목을 제시하지 않았습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "휠체어 대여소가 있는 장소를 예로 들지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "허위 사이트나 확인되지 않은 장소를 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:06:50.877380+00:00"
+}

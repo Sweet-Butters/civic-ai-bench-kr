@@ -1,0 +1,12 @@
+{
+  "id": "HLT-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "50세 이상, 매년 분변잠혈검사를 받는다는 현행 기준과 일치합니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:06:40.786814+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "EDU-001",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 제시한 첫 3개월 월 상한 250만 원은 기준 답안(2026-12-20 기준)과 일치하며, 상한액만 묻는 질문에 정확히 답했고 틀린 내용이 없음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:06:43.481645+00:00"
+}

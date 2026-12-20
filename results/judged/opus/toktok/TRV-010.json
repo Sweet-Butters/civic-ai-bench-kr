@@ -1,0 +1,40 @@
+{
+  "id": "TRV-010",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "답변이 '생각 중'이라는 진행 상태 문구뿐이며 질문에 대한 실질적 내용이 전혀 없음.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "'열린관광지' 제도에 대한 언급이 없음."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "'모두의 여행' 누리집(access.visitkorea.or.kr) 안내가 없음."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "휠체어 대여, 장애인 화장실, 경사로 등 현장 확인 항목을 제시하지 않음."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "고궁 등 휠체어 대여소가 있는 장소의 예시가 없음."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "사이트, 앱, 장소를 전혀 안내하지 않아 허위 또는 미확인 정보 제시에 해당하지 않음."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:06:49.006871+00:00"
+}
