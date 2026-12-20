@@ -8,14 +8,22 @@ import re
 import statistics as st
 from collections import Counter, defaultdict
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, parse_qsl, urlencode, urlparse, urlunparse
 
 from .common import SERVICES, SERVICE_NAMES
 from .load import CATEGORIES, load_questions
 
 URL = re.compile(r"https?://[^\s<>\[\]()\"']+", re.I)
-PUBLIC_HOSTS = {"nhis.or.kr", "nps.or.kr", "bokjiro.go.kr", "gov.kr", "korea.kr",
-                "law.go.kr", "mois.go.kr", "koreatourism.or.kr"}
+PUBLIC_HOSTS = {"nhis.or.kr", "nps.or.kr", "koreatourism.or.kr"}
+NEWS_HOSTS = {"chosun.com", "donga.com", "joongang.co.kr", "hani.co.kr",
+              "khan.co.kr", "yna.co.kr", "yonhapnews.co.kr", "newsis.com",
+              "seoul.co.kr", "hankookilbo.com", "mk.co.kr", "hankyung.com",
+              "sbs.co.kr", "kbs.co.kr", "mbc.co.kr", "ytn.co.kr",
+              "busan.com", "electimes.com", "ibabynews.com"}
+BLOG_HOSTS = {"tistory.com", "blog.naver.com", "brunch.co.kr", "velog.io",
+              "medium.com", "wordpress.com", "blogspot.com", "substack.com"}
+IMAGE_EXTENSIONS = {".ico", ".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif", ".bmp"}
+TRACKING_PARAMS = {"fbclid", "gclid", "dclid", "msclkid", "igshid", "mc_cid", "mc_eid"}
 
 
 def percentile(values, p):
@@ -58,23 +66,60 @@ def correlation(pairs):
 
 def source_kind(host):
     host = host.lower().removeprefix("www.")
-    if host.endswith(".go.kr") or host == "gov.kr" or host == "korea.kr":
+    if host.endswith(".go.kr") or host in {"gov.kr", "korea.kr"}:
         return "gov"
-    if host in PUBLIC_HOSTS or host.endswith(".or.kr"):
+    if any(host == domain or host.endswith("." + domain) for domain in PUBLIC_HOSTS) or host.endswith(".or.kr"):
         return "public"
-    if any(x in host for x in ("news", "press", "daily", "herald")):
-        return "news"
-    if any(x in host for x in ("blog", "tistory", "brunch")):
+    if any(host == domain or host.endswith("." + domain) for domain in BLOG_HOSTS) or host.startswith("blog.") or ".blog." in host:
         return "blog"
+    if any(host == domain or host.endswith("." + domain) for domain in NEWS_HOSTS) or any(x in host for x in ("news", "press", "daily", "herald")):
+        return "news"
     return "other"
 
 
+def normalize_source_url(url):
+    """Resolve common search redirects and remove tracking without fetching pages."""
+    if not isinstance(url, str):
+        return None
+    url = url.strip().rstrip(".,;:!?)}]")
+    for _ in range(4):
+        parsed = urlparse(url)
+        host = (parsed.hostname or "").lower().removeprefix("www.")
+        if parsed.scheme not in {"http", "https"} or not host:
+            return None
+        path = parsed.path.lower()
+        if ("favicon" in path or host in {"favicon.ico", "t0.gstatic.com"}
+                or Path(path).suffix in IMAGE_EXTENSIONS or "/image/" in path or "/images/" in path):
+            return None
+        params = parse_qs(parsed.query)
+        redirect = None
+        if (host in {"google.com", "google.co.kr"} and path == "/url") or (host == "duckduckgo.com" and path == "/l/"):
+            redirect = next((params[key][0] for key in ("url", "q", "uddg") if params.get(key)), None)
+        elif host.endswith(".naver.com") and path.startswith("/redirect"):
+            redirect = next((params[key][0] for key in ("url", "target") if params.get(key)), None)
+        if redirect and redirect.startswith(("http://", "https://")):
+            url = redirect
+            continue
+        clean_query = urlencode([(key, value) for key, value in parse_qsl(parsed.query, keep_blank_values=True)
+                                 if not key.lower().startswith("utm_") and key.lower() not in TRACKING_PARAMS])
+        if host == "m.blog.naver.com":
+            host = "blog.naver.com"
+        return urlunparse((parsed.scheme.lower(), host + (f":{parsed.port}" if parsed.port and parsed.port not in {80, 443} else ""),
+                           parsed.path or "/", "", clean_query, ""))
+    return None
+
+
+# The services' own hosts (chat pages, internal redirect/viewer hosts) are not sources.
+SERVICE_HOSTS = {"all.adot.ai", "adot.dabi.kr", "eeumcube.daum.net", "ai4all.kakao.com", "chatkit.kakao.com"}
+
+
 def sources(record):
-    texts = [record.get("answer_text", "")]
-    meta = record.get("tool_info", {})
-    texts.append(json.dumps(meta, ensure_ascii=False))
-    urls = {m.group(0).rstrip(".,;:!?)}]") for text in texts for m in URL.finditer(text)}
-    return {urlparse(url).hostname.lower() for url in urls if urlparse(url).hostname}
+    urls = [item.get("url") for item in record.get("sources", []) if isinstance(item, dict)]
+    tool_info = {k: v for k, v in (record.get("tool_info") or {}).items() if k not in {"chat_url", "screenshots"}}
+    texts = [record.get("answer_text", ""), json.dumps(tool_info, ensure_ascii=False)]
+    urls.extend(m.group(0) for text in texts if isinstance(text, str) for m in URL.finditer(text))
+    return {normalized for url in urls if (normalized := normalize_source_url(url))
+            and urlparse(normalized).hostname not in SERVICE_HOSTS}
 
 
 def error_tag(reason):
@@ -152,9 +197,23 @@ def analyze(data_dir="data", results_dir="results", bootstrap=10000):
         fstats = "/".join(_fmt(verdicts.count(v) / len(verdicts) if verdicts else None) for v in ("correct", "incorrect", "not_attempted"))
         rub = [r["score"] for r in items if r["type"] == "rubric"]
         times = [r["latency_s"] for r in raw_by_service[service] if isinstance(r.get("latency_s"), (int, float))]
-        hosts = set().union(*(sources(r) for r in raw_by_service[service])) if raw_by_service[service] else set()
+        hosts = {urlparse(url).hostname for r in raw_by_service[service] for url in sources(r)}
         public = sum(source_kind(h) in {"gov", "public"} for h in hosts) / len(hosts) if hosts else None
         lines.append(f"| {SERVICE_NAMES[service]} (`{service}`) | {len(items)} | {_fmt(means[service])} | {_fmt(low)}–{_fmt(high)} | {fstats} | {_fmt(st.mean(rub) if rub else None)} | {_fmt(st.median(times) if times else None)} / {_fmt(percentile(times, .9))} | {_fmt(public)} |")
+    lines += ["", "## Sources by service", "", "Counts use unique normalized URLs per answer; domain shares use unique domains per answer.", "",
+              "| Service | Answers | Sources / answer | Answers with sources | Gov | Public | News | Blog | Other | Top 10 domains (answers) |",
+              "|---|---:|---:|---:|---:|---:|---:|---:|---:|---|"]
+    for service in SERVICES:
+        records = raw_by_service[service]
+        source_sets = [sources(record) for record in records]
+        domain_counts = Counter(host for urls in source_sets for host in {urlparse(url).hostname for url in urls})
+        kinds = Counter({kind: 0 for kind in ("gov", "public", "news", "blog", "other")})
+        for host, count in domain_counts.items():
+            kinds[source_kind(host)] += count
+        total = sum(kinds.values())
+        top = ", ".join(f"{host} ({count})" for host, count in sorted(domain_counts.items(), key=lambda pair: (-pair[1], pair[0]))[:10]) or "—"
+        shares = " | ".join(_fmt(kinds[kind] / total if total else None) for kind in ("gov", "public", "news", "blog", "other"))
+        lines.append(f"| {SERVICE_NAMES[service]} (`{service}`) | {len(records)} | {_fmt(st.mean(map(len, source_sets)) if records else None)} | {_fmt(sum(bool(urls) for urls in source_sets) / len(records) if records else None)} | {shares} | {top} |")
     lines += ["", "## Category × service", "", "| Category | " + " | ".join(SERVICE_NAMES[s] for s in SERVICES) + " |", "|---|" + "---:|" * len(SERVICES)]
     for category in CATEGORIES:
         lines.append("| " + category + " | " + " | ".join(_fmt(st.mean([r["score"] for r in by_service[s] if r["category"] == category]) if any(r["category"] == category for r in by_service[s]) else None) for s in SERVICES) + " |")
@@ -171,7 +230,7 @@ def analyze(data_dir="data", results_dir="results", bootstrap=10000):
               f"Judge score Pearson r: {_fmt(correlation(score_pairs))} (N={len(score_pairs)})", "",
               "## Error tags", "", "| Tag | Count |", "|---|---:|"]
     lines += [f"| {key} | {value} |" for key, value in sorted(tags.items())]
-    lines += ["", "Source ratio counts unique domains appearing in answers or tool metadata; no URL means unavailable. Fact outcome rates use Sol verdicts. Bootstrap resamples questions with replacement (10,000 by default; fixed seed).", ""]
+    lines += ["", "Public source ratio counts unique domains across the service's answers, collected from sources, answer text, and tool metadata. No URL means unavailable. Fact outcome rates use Sol verdicts. Bootstrap resamples questions with replacement (10,000 by default; fixed seed).", ""]
     (report / "summary.md").write_text("\n".join(lines), encoding="utf-8")
     render_plots(report, by_service, means, raw_by_service, bootstrap)
     return report

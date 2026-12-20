@@ -3,6 +3,12 @@
   "service": "liner",
   "question": "대한민국의 수도는 어디인가요?",
   "answer_text": "서울입니다.",
+  "sources": [
+    {"url": "https://www.google.com/url?q=https%3A%2F%2Fwww.gov.kr%2Fportal%2Fmain%3Futm_source%3Dsearch", "title": "정부24"},
+    {"url": "https://www.gov.kr/portal/main?utm_campaign=test", "title": "정부24 중복"},
+    {"url": "https://m.blog.naver.com/example/1", "title": "개인 블로그"},
+    {"url": "https://www.gov.kr/favicon.ico", "title": "파비콘"}
+  ],
   "started_at": "2026-12-20T00:00:00+00:00",
   "finished_at": "2026-12-20T00:00:01+00:00",
   "latency_s": 1.0,

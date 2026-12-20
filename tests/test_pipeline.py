@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from bench.analyze import analyze, kappa
+from bench.analyze import analyze, kappa, normalize_source_url, source_kind, sources
 from bench.common import BROWSER_SERVICES, SERVICES, SERVICE_NAMES, write_json
 from bench.judge import grade_one
 from bench.load import load_questions
@@ -68,6 +68,24 @@ class PipelineTests(unittest.TestCase):
             rows = (report / "scores.csv").read_text(encoding="utf-8-sig").splitlines()
             self.assertEqual({row.split(",")[1] for row in rows[1:]}, set(SERVICES))
             self.assertIn(SERVICE_NAMES["liner"], (report / "summary.md").read_text(encoding="utf-8"))
+            summary = (report / "summary.md").read_text(encoding="utf-8")
+            self.assertIn("## Sources by service", summary)
+            for service in BROWSER_SERVICES:
+                row = next(line for line in summary.splitlines() if line.startswith(f"| {SERVICE_NAMES[service]} (`{service}`) | 1 | 2.000 |"))
+                self.assertIn("| 1.000 | 0.500 | 0.000 | 0.000 | 0.500 | 0.000 |", row)
+                self.assertIn("gov.kr (1)", row)
+
+    def test_source_union_normalization_and_classification(self):
+        record = json.loads((FIXTURES / "raw" / "liner" / "LIF-001.json").read_text(encoding="utf-8"))
+        record["answer_text"] += " https://www.gov.kr/portal/main?utm_medium=answer"
+        record["tool_info"]["reference_url"] = "https://www.nps.or.kr/info?fbclid=abc"
+        self.assertEqual(sources(record), {"https://gov.kr/portal/main", "https://blog.naver.com/example/1", "https://nps.or.kr/info"})
+        self.assertIsNone(normalize_source_url("https://www.google.com/s2/favicons?domain=gov.kr"))
+        for host, kind in (("kosaf.go.kr", "gov"), ("law.go.kr", "gov"), ("korea.kr", "gov"),
+                           ("nps.or.kr", "public"), ("nhis.or.kr", "public"),
+                           ("foo.tistory.com", "blog"), ("blog.naver.com", "blog"),
+                           ("brunch.co.kr", "blog"), ("velog.io", "blog"), ("newsis.com", "news")):
+            self.assertEqual(source_kind(host), kind)
 
     def test_primary_score_without_opus(self):
         q = load_questions(FIXTURES)[0]
