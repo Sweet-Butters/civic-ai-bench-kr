@@ -1,0 +1,12 @@
+{
+  "id": "EDU-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "기준일 현재 신청 창구는 유보통합포털인데, 답변은 유치원 입학 신청을 여전히 처음학교로에서 한다고 잘못 단정했습니다.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:11:45.545548+00:00"
+}

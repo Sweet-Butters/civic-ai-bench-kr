@@ -1,0 +1,40 @@
+{
+  "id": "EDU-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "제시된 답변은 핵심 휴가 규정을 충족하며, 평가 대상인 구법상 규정을 안내하지 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "20일 유급휴가라고 명시했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "최대 3회 분할 가능하다고 안내했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "출산예정일 50일 전부터 출산 후 120일 이내라고 제시했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "우선지원대상기업 근로자는 고용보험에서 급여를 지원한다고 설명했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "10일·5일 또는 1회만 분할 가능하다는 옛 규정을 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 8,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:11:48.915404+00:00"
+}

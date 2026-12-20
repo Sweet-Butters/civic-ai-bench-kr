@@ -1,0 +1,12 @@
+{
+  "id": "TRV-001",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer states that Gyeongbokgung Palace is closed every Tuesday, which matches the reference. It omits the public-holiday exception, but this does not contradict the core fact.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:11:54.048541+00:00"
+}
