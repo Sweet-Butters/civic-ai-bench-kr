@@ -14,7 +14,7 @@ P
   if ! git diff --cached --quiet; then
     git -c user.name=sweetbutters commit -qm "raw: sync collected answers" && echo "$(date '+%F %T') committed"
   fi
-  git pull --rebase -q && git push -q && echo "$(date '+%F %T') pushed"
+  git pull --rebase --autostash -q && git push -q && echo "$(date '+%F %T') pushed"
   [ -f STOP_SYNC ] && exit 0
-  sleep 1800
+  sleep "${SYNC_INTERVAL:-600}"
 done

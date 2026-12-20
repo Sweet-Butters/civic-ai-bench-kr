@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# Collector driver: one service per process. Run the three in parallel as separate processes.
-#   bash run.sh <adot|eeum|toktok> [--ids ID1,ID2] [--limit N] [--test] [--force]
+# Collector driver: one service per process. Run them in parallel, one each
+#   bash run.sh <adot|eeum|toktok|liner> [--ids ID1,ID2] [--limit N] [--test] [--force]
 set -u
 HERE="$(cd "$(dirname "$0")" && (pwd -W 2>/dev/null || pwd))"
 HERE="${HERE//\\//}"
 BENCH="${HERE%/collect}"
 SVC="${1:-}"; shift || true
-case "$SVC" in adot|eeum|toktok) ;; *) echo "usage: bash run.sh <adot|eeum|toktok> [--ids A,B] [--limit N] [--test] [--force]"; exit 2;; esac
+case "$SVC" in adot|eeum|toktok|liner) ;; *) echo "usage: bash run.sh <adot|eeum|toktok|liner> [--ids A,B] [--limit N] [--test] [--force]"; exit 2;; esac
 IDS=""; LIMIT=0; TEST=0; FORCE=false
 while [ $# -gt 0 ]; do
   case "$1" in
