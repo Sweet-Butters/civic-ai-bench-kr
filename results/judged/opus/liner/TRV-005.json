@@ -1,0 +1,12 @@
+{
+  "id": "TRV-005",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 해외에서 거는 번호로 +82-2-3210-0404를 명확히 제시하여 기준 답안과 일치한다. 추가로 안내한 무료전화 번호와 앱·메신저 상담은 기준 답안과 모순되지 않는다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:22:10.439028+00:00"
+}

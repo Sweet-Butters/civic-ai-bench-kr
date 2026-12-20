@@ -1,0 +1,12 @@
+{
+  "id": "TRV-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "SRT 승차권을 통합 앱 ‘코레일+’에서 예매한다고 답했고, 2026년 9월 1일 통합 운행 시작도 언급했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:22:07.859699+00:00"
+}

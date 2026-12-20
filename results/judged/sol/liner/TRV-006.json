@@ -1,0 +1,12 @@
+{
+  "id": "TRV-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "3단계를 출국권고로 제시하고, 여행 예정자의 취소·연기와 체류자의 출국 권고를 정확히 설명했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:22:14.817567+00:00"
+}

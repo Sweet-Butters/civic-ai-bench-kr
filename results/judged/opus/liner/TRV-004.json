@@ -1,0 +1,12 @@
+{
+  "id": "TRV-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "통합 앱 '코레일+'에서 예매하라고 명확히 안내했고, 2026년 9월 1일 통합 운행 시작과 기존 SRT 앱은 비회원 예매만 한시적으로 남아 있다는 점도 기준 답변과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:22:09.285599+00:00"
+}

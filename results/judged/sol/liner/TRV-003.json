@@ -1,0 +1,40 @@
+{
+  "id": "TRV-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "이동장과 KTX 탑승 조건은 설명했지만, 퇴거·과태료를 빠뜨리고 반려견을 위한 좌석 예매를 안내했다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "지하철과 KTX 모두 이동장에 넣고 밖으로 노출되지 않게 해야 한다고 설명했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "KTX의 예방접종 완료와 좌석·통로를 차지하지 않는 조건을 설명했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "장애인 보조견은 항상 동반 가능하다고 설명했다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "위반 시 퇴거 또는 과태료 가능성을 언급하지 않았다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "반려견과 함께 앉을 자리가 필요하면 성인 요금으로 좌석을 예매하라고 안내했다."
+    }
+  ],
+  "raw_score": 2,
+  "score": 0.2857142857142857,
+  "error": null,
+  "graded_at": "2026-12-20T06:22:07.056820+00:00"
+}
