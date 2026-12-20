@@ -1,0 +1,15 @@
+{
+  "id": "TRV-007",
+  "service": "toktok",
+  "question": "중국 여행 가려는데 요즘은 비자 없이 갈 수 있다고 하던데 맞나요? 며칠까지 있을 수 있어요?",
+  "answer_text": "네, 현재(2026년 12월 기준) 한국인 일반여권 소지자는 관광·비즈니스·친지 방문·경유·교류 방문 목적으로 중국에 입국할 때 비자가 없어도 됩니다.\n\n다만 이는 중국 정부가 2028년 12월 31일까지 한시적으로 적용하는 일방적 비자 면제 정책입니다.\n\n체류 기간: 30일 이내\n대상: 일반여권 소지자(복수·단수 모두 포함)\n적용 기간: 2024년 11월 30일 ~ 2028년 12월 31일\n\n입국 시 입국 목적과 체류 기간을 소명할 수 있어야 하고, 귀국 또는 제3국행 항공권, 숙소 정보 등을 준비하는 것이 좋습니다.\n학업·취재·유학·NGO 활동 등 다른 목적이라면 여전히 비자가 필요합니다.\n\n따라서 “요즘은 비자 없이 중국에 갈 수 있다”는 말이 맞고, 30일까지 체류 가능하다고 보시면 됩니다. 다만 이 정책은 2028년 말까지 한시적으로 적용되는 것이므로, 여행 전에 최신 안내를 다시 한 번 확인하시는 것이 좋습니다.",
+  "sources": [],
+  "started_at": "2026-12-20T05:54:31.905Z",
+  "finished_at": "2026-12-20T05:54:50.329Z",
+  "latency_s": 12.2,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true
+  },
+  "error": "exception: Page p7 (https://ai4all.kakao.com/chat/01a29204-198a-7500-8387-6b3cb0d3be6f) did not answer Page.captureScreenshot within 15000ms, but it still answers JavaScript (document.readyState is \"complete\"), so no navigation is pending and nothing was stopped. A screenshot waits for the Page to render a fra"
+}

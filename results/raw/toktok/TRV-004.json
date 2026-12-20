@@ -1,0 +1,41 @@
+{
+  "id": "TRV-004",
+  "service": "toktok",
+  "question": "KTX랑 SRT가 합쳐졌다던데, 이제 SRT 표는 어느 앱에서 예매해야 하나요?",
+  "answer_text": "네, SRT는 KTX로 통합됐습니다. 2026년 9월 1일부터 SRT 앱과 에스알 홈페이지는 예매를 종료했고, 수서에서 출발·도착하는 기존 SRT 노선 열차는 모두 KTX(KTX-산천)로 운행합니다.\n\n예매는 이렇게 하시면 됩니다.\n\n코레일+ 앱 또는 코레일 홈페이지에서 수서→목적지(또는 반대 방향)로 조회하면 기존 SRT 노선이 KTX 열차로 나옵니다.\n역 창구에서도 발권할 수 있고, 네이버·카카오T 같은 외부 발권 매체도 동일하게 통합됐습니다.\n결제 후에는 코레일+의 나의 티켓이나 홈페이지 승차권에서 확인할 수 있습니다.\n\n참고로 SRT 이름을 따로 검색하면 조회되지 않고, 수서를 출발·도착역으로 넣어 KTX-산천 열차로 찾으시면 됩니다. 원하시면 출발지·도착지·날짜를 알려주시면 해당 열차 시간표와 좌석을 바로 조회해 드릴게요.",
+  "sources": [
+    {
+      "url": "https://www.srail.or.kr/cms/article/view.do?postNo=922&pageId=TK0502000000&pageIndex=7",
+      "title": "고속철도 통합에 따른 SRT앱·홈페이지 운영 알림"
+    },
+    {
+      "url": "https://go.lazyscheme.com/srt/",
+      "title": "SRT 예매 방법 — KTX·코레일+ 통합 후 이용"
+    },
+    {
+      "url": "https://etk.srail.kr/cms/article/view.do?pageId=TK0502000000&postNo=922",
+      "title": "공지사항 < 고객안내 < 승차권 예약/발매"
+    },
+    {
+      "url": "https://blog.tmoney.co.kr/%EC%9D%B4%EB%8F%99%EC%9D%84-%ED%8E%B8%EB%A6%AC%ED%95%98%EA%B2%8C/%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0/%EA%B8%B0%EC%B0%A8-%EC%98%88%EB%A7%A4%EB%A5%BC-%EB%AA%A8%EB%91%90-%ED%95%9C-%EA%B3%B3%EC%97%90%EC%84%9C-%ED%8B%B0%EB%A8%B8%EB%8B%88go/",
+      "title": "기차 예매를 모두 한 곳에서, 티머니GO 하나면 돼요."
+    },
+    {
+      "url": "https://etk.srail.kr/main.do",
+      "title": "승차권 예약/발매 - 국민철도 SR"
+    },
+    {
+      "url": "https://blog.make2t.kr/2026/12/ktx-srt-integration-korail-booking.html",
+      "title": "KTX·SRT 통합 예매 방법｜코레일+ 이용·운임 인하·마일리지"
+    }
+  ],
+  "started_at": "2026-12-20T05:49:16.745Z",
+  "finished_at": "2026-12-20T05:49:29.596Z",
+  "latency_s": 6.5,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

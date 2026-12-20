@@ -1,0 +1,17 @@
+{
+  "id": "HLT-003",
+  "service": "liner",
+  "question": "독감 예방접종 무료가 13살까지라던데 중2인 만 14살 첫째도 이번 겨울 무료로 맞을 수 있어요?",
+  "answer_text": "네, 받을 수 있어요! 2026–2027절기부터 어린이 국가예방접종 무료 대상이 기존 생후 6개월~13세에서 생후 6개월~14세 로 확대되었거든요[1][2].\n만 14세라면 지원 대상 맞아요. 2012년 1월 1일 이후 출생자부터 14세 이하로 무료접종을 받을 수 있어서, 중2이고 만 14세이면 이번 겨울 무료 접종 대상입니다[3][4].\n- 접종 기간: 2026년 9월 21일 ~ 2027년 4월 30일[4]\n- 접종 장소: 전국 지정 의료기관(예방접종도우미에서 조회 가능)[5]\n혹시 생일이 2012년 1월 1일보다 빠르거나 늦어서 만 나이 계산이 헷갈리시면, 출생연도를 알려주세요. 더 정확히 확인해 드릴게요.",
+  "sources": [],
+  "started_at": "2026-12-20T05:53:48.010Z",
+  "finished_at": "2026-12-20T05:54:40.031Z",
+  "latency_s": 40.5,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "frame_url": null,
+    "wheel_errors": 2
+  },
+  "error": "exception: Page p16 (https://all.adot.ai/liner/chat/01a29203-7028-710b-8838-55a8bf1744ed) did not answer Page.captureScreenshot within 15000ms, but it still answers JavaScript (document.readyState is \"complete\"), so no navigation is pending and nothing was stopped. A screenshot waits for the Page to render a f"
+}

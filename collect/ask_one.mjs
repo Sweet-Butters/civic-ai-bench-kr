@@ -353,7 +353,9 @@ async function main() {
     if (s.generating) genOffAt = null; else if (genOffAt === null) genOffAt = t;
     if (!cfg.okUrl(s.url) || (await task.tabs()).length > tabsBefore) { rec.error = "action_flow"; break; }
     if (s.limitMsg) { rec.error = "limit"; break; }
-    if (s.text.length > 0 && !s.generating && t - lastChange >= 6000 && genOffAt !== null && t - genOffAt >= 1000 && (A.service !== "liner" || s.hasActions)) { done = true; break; }
+    // liner first posts a short "let me look it up" line, pauses, then writes the real answer
+    const linerPreamble = A.service === "liner" && s.text.length < 300 && /(찾아|확인해|알아|살펴|검색해|조회해) ?볼게요[.!]?\s*$/.test(s.text);
+    if (s.text.length > 0 && !s.generating && t - lastChange >= 6000 && genOffAt !== null && t - genOffAt >= 1000 && (A.service !== "liner" || (s.hasActions && t - lastChange >= 10000 && !linerPreamble))) { done = true; break; }
     if (s.generating || s.text.length > 0) everStarted = true;
     if (!everStarted && t - tSend > 45000) { rec.error = "not_sent"; break; }
     if (t - tSend > 240000) { rec.error = "timeout"; break; }

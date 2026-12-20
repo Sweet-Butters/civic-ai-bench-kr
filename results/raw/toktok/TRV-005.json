@@ -1,0 +1,57 @@
+{
+  "id": "TRV-005",
+  "service": "toktok",
+  "question": "해외에서 여권 잃어버리거나 사고 나면 우리나라 영사콜센터에 전화하라던데, 해외에서 거는 번호가 뭐예요?",
+  "answer_text": "해외에서 여권 분실·도난 등 긴급 상황이 생겼을 때 연결하면 되는 곳은 외교부 영사안전콜센터(예전 명칭: 영사콜센터)입니다.\n\n해외에서 거는 번호: +82-2-3210-0404\n→ 해외 유선전화로 걸 때 이 번호를 사용하면 됩니다. 통화 요금은 유료입니다.\n\n무료 연결 번호도 일부 국가에서 가능\n→ 해외안전여행 홈페이지에 안내된 국가별 무료 번호(예: 미국 011-800-2100-0404, 일본 (001) 010-800-2100-0404 등)를 이용하면 별도 요금 없이 상담할 수 있습니다. 정확한 국가별 번호는 외교부 해외안전여행 사이트에서 확인하는 것이 좋습니다.\n\n인터넷 환경이라면\n→ ‘영사콜센터 무료전화 앱’을 설치하면 데이터나 Wi‑Fi 환경에서 별도 통화 요금 없이 상담 전화를 걸 수 있습니다.\n\n즉, 해외에서 여권이나 긴급 문제로 도움이 필요하면 +82-2-3210-0404 로 전화하고, 무료 연결이 가능한 국가라면 해당 국가의 번호를 확인 후 이용하시면 됩니다.",
+  "sources": [
+    {
+      "url": "https://0404.go.kr/bbs/contsPst/MST0000000000105/5/detail",
+      "title": "해외안전여행"
+    },
+    {
+      "url": "https://www.0404.go.kr/bbs/bbsPst/MST0000000000039/ATC0000000048212/detail",
+      "title": "영사안전콜센터 - 외교부 해외안전여행"
+    },
+    {
+      "url": "https://0404.go.kr/bbs/embsyNtc/11/detail?ntnCd=337",
+      "title": "공관안전공지 - 외교부 해외안전여행"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/OnhunqueansInfoRetrieve.laf?onhunqnaAstSeq=87&onhunqueSeq=4548",
+      "title": "문화/여가생활 > 안전한 해외여행 도움받기"
+    },
+    {
+      "url": "https://0404.go.kr/bbs/bbsPst/MST0000000000039/ATC0000000048212/detail",
+      "title": "외교부 해외안전여행"
+    },
+    {
+      "url": "http://www.0404.go.kr/callcenter/info.jsp",
+      "title": "콜센터 소개"
+    },
+    {
+      "url": "https://www.gov.kr/portal/service/serviceInfo/PTR000051304",
+      "title": "외교부 영사콜센터 | 민원 안내 및 신청"
+    },
+    {
+      "url": "https://0404.go.kr/main/mainPage",
+      "title": "해외안전여행"
+    },
+    {
+      "url": "https://m.gov.kr/portal/service/serviceInfo/PTR000051709",
+      "title": "국민소통채널"
+    },
+    {
+      "url": "https://0404.go.kr/app/tripSchedule/tripScheduleMng/create",
+      "title": "동행서비스 여행일정 등록 - 외교부 해외안전여행"
+    }
+  ],
+  "started_at": "2026-12-20T05:50:58.387Z",
+  "finished_at": "2026-12-20T05:51:12.855Z",
+  "latency_s": 7.8,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

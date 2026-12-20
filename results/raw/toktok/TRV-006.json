@@ -1,0 +1,41 @@
+{
+  "id": "TRV-006",
+  "service": "toktok",
+  "question": "외교부 여행경보에서 3단계는 이름이 뭐고 무슨 뜻이에요?",
+  "answer_text": "외교부 여행경보 3단계는 적색경보라고도 하며, “출국권고” 로 약칭됩니다.\n\n뜻\n해당 국가·지역에 신변안전, 정치·사회, 보건, 재난 등의 위험이 현저하고, 국민의 생명과 안전을 위협하는 심각한 수준의 위험이 있다고 판단될 때 발령됩니다.\n\n행동요령\n\n여행 예정자: 여행을 취소·연기\n이미 체류 중인 국민: 긴요한 용무가 아닌 한 출국할 것\n\n즉, 3단계는 “그 지역에 계속 머무는 것이 위험하니 가능한 한 떠나야 한다”는 단계입니다.",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000205469",
+      "title": "여행경보의 단계별 위험 수준에 관한 고시 > 행정규칙 | 국가법령정보센터"
+    },
+    {
+      "url": "https://law.go.kr/admRulLsInfoP.do?admRulSeq=2100000221890",
+      "title": "여행경보제도 운영지침 > 행정규칙 | 국가법령정보센터"
+    },
+    {
+      "url": "https://0404.go.kr/main/mainPage",
+      "title": "메인페이지 본문"
+    },
+    {
+      "url": "https://0404.go.kr/travelAlert/apntStatus/stepTravelAlert",
+      "title": "해외안전여행"
+    },
+    {
+      "url": "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=376799",
+      "title": "외교부, 2025년 하반기 여행경보단계 정기조정 상세보기|보도자료"
+    },
+    {
+      "url": "https://www.korea.kr/common/download.do?fileId=198505650&tblKey=GMN",
+      "title": "외교부, 2026년도 상반기 여행경보 정기 조정"
+    }
+  ],
+  "started_at": "2026-12-20T05:52:52.089Z",
+  "finished_at": "2026-12-20T05:53:06.393Z",
+  "latency_s": 7.9,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}
