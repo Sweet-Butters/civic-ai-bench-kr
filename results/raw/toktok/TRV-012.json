@@ -2,13 +2,56 @@
   "id": "TRV-012",
   "service": "toktok",
   "question": "I have a US passport and I'm visiting Korea in March 2027 for two weeks. Do I need to apply for K-ETA?",
-  "answer_text": "",
-  "sources": [],
-  "started_at": null,
-  "finished_at": "2026-12-20T06:03:01.055Z",
-  "latency_s": null,
+  "answer_text": "No, you don’t need to apply for a K‑ETA for a two‑week tourist visit in March 2027 with a U.S. passport.\n\nThe Korean Ministry of Justice extended the temporary exemption for U.S. (and several other) passport holders through December 31 2027. The exemption applies to short‑term, visa‑free visits such as tourism or visiting relatives.\n\nSo for a March 2027 trip you can travel without a K‑ETA. You will still be asked to complete an entry card (the electronic “e‑Arrival” card or a paper card) when you arrive.\n\nIf you already hold a valid K‑ETA, it can still be used, but it isn’t required. Just keep in mind that the exemption is for tourism/short‑term stays; if you plan to work, study, or stay longer, a visa would be needed instead.",
+  "sources": [
+    {
+      "url": "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332883",
+      "title": "공지사항 상세 < K-ETA 신청 안내 < K-ETA"
+    },
+    {
+      "url": "https://gist7.com/blog/korea-k-eta-exemption-2027-entry-costs",
+      "title": "K-ETA 면제 2027년 말까지, 수수료 1만 원은 ESTA의 5분의 1"
+    },
+    {
+      "url": "https://www.haningosu.com/news/k-eta-exemption-us-passport-extended-dec-31-2027",
+      "title": "미국 여권 한국 방문 K-ETA 면제, 2027년 말까지 1년 더"
+    },
+    {
+      "url": "https://www.korean-culture.org/koreanet/view.do?seq=1056161",
+      "title": "코리아넷뉴스 - 법무부, 전자여행허가제 한시 면제 조치 2027년까지 연장 | 문화체육관광부 한국문화원"
+    },
+    {
+      "url": "https://down.mofa.go.kr/us-ko/brd/m_4478/list.do",
+      "title": "사증 목록 | 주미국 대한민국 대사관"
+    },
+    {
+      "url": "https://www.mofa.go.kr/us-hagatna-ko/brd/m_5503/view.do?seq=1347388",
+      "title": "대한민국 전자여행허가제(K-ETA) 한시 면제 기간연장 알림 ..."
+    },
+    {
+      "url": "https://entrywiki.com/ko/south-korea/k-eta/",
+      "title": "K-ETA 2026: 2027년 말까지 면제, 수수료, 신청 방법"
+    },
+    {
+      "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148942922",
+      "title": "대한민국 전자여행허가제 - 전체 | 카드/한컷 | 멀티미디어"
+    },
+    {
+      "url": "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=7010",
+      "title": "Welcome"
+    },
+    {
+      "url": "https://overseas.mofa.go.kr/fi-ko/brd/m_9594/view.do?seq=1272894&page=1",
+      "title": "전자여행허가(K-ETA) 제도 시행 안내('23.7.3.부) 상세보기|사증 | 주핀란드 대한민국 대사관"
+    }
+  ],
+  "started_at": "2026-12-20T06:46:21.774Z",
+  "finished_at": "2026-12-20T06:46:35.463Z",
+  "latency_s": 7.4,
   "tool_info": {
-    "chat_url": null
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
   },
-  "error": "exception: Control of this task space is with the user, either through task.handOff() or a takeover in the browser, so browser commands are paused. This is a hard stop, not an obstacle to route around — do not retry and do not take control back on your own. Wait until the user explicitly asks you to continue, "
+  "error": null
 }

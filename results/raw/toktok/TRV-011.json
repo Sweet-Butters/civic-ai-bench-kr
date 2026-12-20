@@ -2,13 +2,15 @@
   "id": "TRV-011",
   "service": "toktok",
   "question": "겨울에 가볼 만한 지역 축제를 찾고 싶은데, 믿을 만한 축제 일정은 어디서 확인해요?",
-  "answer_text": "",
+  "answer_text": "겨울에 가볼 만한 지역 축제 일정을 확인하려면, 공사관에서 제공하는 축제 정보를 검색하는 것이 가장 reliable한 방법입니다. 아래는 겨울 일정(2026-11-01~2027-02-28)을 기준으로 찾아본 축제 일부입니다.\n\n축제명\t기간\t장소\t연락처\n겨울공주 군밤축제\t2027-01-20 ~ 2027-01-24\t충청남도 공주시 금벽로 368, 공주금강신관공원 및 미르섬\t041-840-8401\n광복로 겨울빛 트리축제\t2026-12-04 ~ 2027-01-31\t부산광역시 중구 광복로 72-1, 광복로·광복중앙로 일원\t051-600-4085\n\n이 검색 결과는 전체 겨울 축제의 일부이며, 지역과 키워드를 더 좁히면 더 많은 축제를 확인할 수 있습니다.\n더 자세히 보고 싶은 지역이 있나요?",
   "sources": [],
-  "started_at": null,
-  "finished_at": "2026-12-20T06:01:33.366Z",
-  "latency_s": null,
+  "started_at": "2026-12-20T06:44:39.949Z",
+  "finished_at": "2026-12-20T06:44:55.805Z",
+  "latency_s": 9.6,
   "tool_info": {
-    "chat_url": null
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
   },
-  "error": "exception: Control of this task space is with the user, either through task.handOff() or a takeover in the browser, so browser commands are paused. This is a hard stop, not an obstacle to route around — do not retry and do not take control back on your own. Wait until the user explicitly asks you to continue, "
+  "error": null
 }
