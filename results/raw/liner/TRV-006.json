@@ -1,0 +1,30 @@
+{
+  "id": "TRV-006",
+  "service": "liner",
+  "question": "외교부 여행경보에서 3단계는 이름이 뭐고 무슨 뜻이에요?",
+  "answer_text": "확인된 자료를 바탕으로 바로 알려 드릴게요.\n외교부 여행경보 3단계는 \"출국권고\" 입니다.\n뜻을 설명드리면, 해당 국가나 지역으로 여행을 계획하고 있다면 여행 취소나 연기를 권고하고, 이미 현지 체류 중인 우리 국민은 정당 사유(긴요한 용무)가 없는 한 조속히 출국할 것을 권고하는 단계예요. 곧, \"위험하니 당장 떠나라\" 는 정도의 의미입니다.\n참고로 여행경보 4단계는 \"여행금지\" (예외적 허가 없이 방문 시 법적 제재 가능)로, 3단계보다 한층 더 강한 제한이에요. 이 제도는 전쟁·테러·치안 불안·자연재해 등 위험 상황을 고려해 발령됩니다[1][2][3].",
+  "sources": [
+    {
+      "url": "https://www.joongang.co.kr/article/25344579",
+      "title": "외교부 “이란서 신속히 출국하라” 여행경보 3단계로 상향"
+    },
+    {
+      "url": "https://www.hani.co.kr/arti/politics/politics_general/1203215.html",
+      "title": "외교부 “이란 체류 국민 신속 출국하길”…여행경보 3단계 발령"
+    },
+    {
+      "url": "https://0404.go.kr/ntnSafetyInfo/302/detail",
+      "title": "타지키스탄 3단계 지정 지역을 제외한 지역"
+    }
+  ],
+  "started_at": "2026-12-20T06:15:41.970Z",
+  "finished_at": "2026-12-20T06:16:03.999Z",
+  "latency_s": 11.7,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "frame_url": null,
+    "screenshots": 1
+  },
+  "error": null
+}

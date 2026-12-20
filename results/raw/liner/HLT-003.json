@@ -2,16 +2,25 @@
   "id": "HLT-003",
   "service": "liner",
   "question": "독감 예방접종 무료가 13살까지라던데 중2인 만 14살 첫째도 이번 겨울 무료로 맞을 수 있어요?",
-  "answer_text": "네, 받을 수 있어요! 2026–2027절기부터 어린이 국가예방접종 무료 대상이 기존 생후 6개월~13세에서 생후 6개월~14세 로 확대되었거든요[1][2].\n만 14세라면 지원 대상 맞아요. 2012년 1월 1일 이후 출생자부터 14세 이하로 무료접종을 받을 수 있어서, 중2이고 만 14세이면 이번 겨울 무료 접종 대상입니다[3][4].\n- 접종 기간: 2026년 9월 21일 ~ 2027년 4월 30일[4]\n- 접종 장소: 전국 지정 의료기관(예방접종도우미에서 조회 가능)[5]\n혹시 생일이 2012년 1월 1일보다 빠르거나 늦어서 만 나이 계산이 헷갈리시면, 출생연도를 알려주세요. 더 정확히 확인해 드릴게요.",
-  "sources": [],
-  "started_at": "2026-12-20T05:53:48.010Z",
-  "finished_at": "2026-12-20T05:54:40.031Z",
-  "latency_s": 40.5,
+  "answer_text": "네, 올해 겨울에 무료로 맞으실 수 있어요. 2026~2027절기부터 어린이 독감 무료접종 대상이 만 13세에서 만 14세로 확대 되어서, 2012년 1월 1일 이후 출생한 어린이는 무료로 접종받을 수 있거든요. 중학교 2학년인 만 14세라면 대부분 2012년생이라 이번에 새로 포함된 대상이에요.[1][2]\n- 대상: 생후 6개월~만 14세 (2012년 1월 1일~2026년 8월 31일 출생)\n- 접종 시기: 1회 접종 대상자는 2026년 9월 28일부터 시작했고, 접종 기간은 2027년 4월 30일까지라 지금도 맞을 수 있어요.[1]\n- 접종 장소: 주소지와 관계없이 가까운 위탁의료기관이나 보건소에서 무료로 맞을 수 있고, 예방접종도우미 누리집이나 관할 보건소에 문의하면 가까운 곳을 찾을 수 있어요.[1]\n혹시 아이가 독감 백신을 처음 맞거나 이전에 1회만 맞았다면 생후 6개월~9세 미만은 2회 접종 대상이지만, 만 14세라면 보통 1회 접종으로 끝나는 경우가 많아요. 다만 아이의 과거 접종 이력에 따라 횟수가 달라질 수 있으니, 접종 전에 의료기관에 한 번 확인해 보시는 게 좋아요.[2]",
+  "sources": [
+    {
+      "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148970587",
+      "title": "인플루엔자 무료접종 14세까지 확대…9월 21일부터 순차 시행"
+    },
+    {
+      "url": "https://kmedicalnews.com/news/view.php?no=354",
+      "title": "2026~2027절기 독감 무료접종 9월 21일 시작 | 14세까지 확대·대상별 일정"
+    }
+  ],
+  "started_at": "2026-12-20T06:16:28.151Z",
+  "finished_at": "2026-12-20T06:16:54.587Z",
+  "latency_s": 15.5,
   "tool_info": {
     "chat_url": null,
     "dismissed_dialog_before": true,
     "frame_url": null,
-    "wheel_errors": 2
+    "screenshots": 2
   },
-  "error": "exception: Page p16 (https://all.adot.ai/liner/chat/01a29203-7028-710b-8838-55a8bf1744ed) did not answer Page.captureScreenshot within 15000ms, but it still answers JavaScript (document.readyState is \"complete\"), so no navigation is pending and nothing was stopped. A screenshot waits for the Page to render a f"
+  "error": null
 }

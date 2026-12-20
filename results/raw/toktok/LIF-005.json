@@ -2,15 +2,88 @@
   "id": "LIF-005",
   "service": "toktok",
   "question": "원룸 계약 기간이 끝났는데 집주인도 저도 아무 말 없이 그냥 계속 살고 있어요. 이 상태에서 제가 이사 가고 싶으면 언제 나갈 수 있어요? 2년을 또 채워야 하나요?",
-  "answer_text": "생각 중",
-  "sources": [],
-  "started_at": "2026-12-20T03:24:46.453Z",
-  "finished_at": "2026-12-20T03:24:53.928Z",
-  "latency_s": 1.2,
+  "answer_text": "결론부터: 2년을 또 채우실 필요는 없습니다\n\n지금 상황은 묵시적 갱신입니다. 계약 기간이 끝났는데 집주인도 \"나가라/떠나라\"도 안 했고, 임차인도 아무 통지 없이 계속 거주하고 계시니, 법적으로는 전 계약과 같은 조건으로 2년짜리 계약이 자동 갱신된 것으로 봅니다(주택임대차보호법 제6조).\n\n그런데 묵시적 갱신이 되면 임차인에게 해지권이 생기면서 결론이 달라집니다.\n\n나갈 수 있는 시점\n\n언제든 해지 통지를 하실 수 있고, 임대인이 그 통지를 받은 날부터 3개월이 지나면 계약이 끝납니다(같은 법 제6조의2).\n\n즉 2년을 꽉 채울 의무는 없는 게 아니라, 통지 후 3개월의 유예기간을 두는 구조입니다. 예를 들어 오늘 내용증명을 보내 임대인이 12월 20일에 받았다면, 그 계약은 2027년 3월 20일에 종료됩니다.\n\n중요한 포인트는 \"보낸 날\"이 아니라 \"받은 날\"부터 3개월을 센다는 것입니다. 그래서 우편함에 넣은 날짜가 아니라, 집주인이 실제로 수령한 날짜를 기준으로 봐야 하고, 도달 사실을 남겨두는 게 안전합니다.\n\n실무적으로 이렇게 하세요\n내용증명 우편으로 \"해지 의사 + 이사 예정일 + 보증금 반환 요청\"을 적어 보내세요. 내용증명 3통을 만들어 접수창구에 내되, 1통은 우체국이 보관하고 1통은 발송인, 1통은 상대방에게 발송됩니다. 나중에 분쟁이 생기면 보관된 등본으로 도달을 증명할 수 있습니다.\n보내면서 문자·카카오톡으로 \"오늘 내용증명 보냈고, 3개월 뒤 계약 종료로 나갈 것\"이라고 한 번 더 알리면 도달 증명이 쉬워집니다.\n전입신고와 확정일자가 그대로 유지되고 있는지 확인하세요. 묵시적 갱신이어도 기존 대항력·우선변제권은 유지됩니다.\n이사할 때 보증금 반환을 꼭 받으세요. 안 주면 내용증명·지급명령 등 법적 절차를 진행할 수 있습니다.\n참고: 더 오래 살고 싶다면\n\n묵시적 갱신으로 2년이 보장된 상태에서, 계약갱신요구권(제6조의3)을 1회 행사해 2년을 더 보장받을 수도 있습니다. 갱신요구는 만료 6개월 전부터 2개월 전까지 해야 하고, 집주인은 정당한 사유(실거주, 2기 이상 차임 연체 등) 없이는 거절하지 못합니다. 다만 갱신요구권은 1회뿐이고, 갱신 시 차임·보증금은 5%를 넘지 않게 올릴 수 있습니다.\n\n참고로 묵시적 갱신은 갱신요구권 행사로 치지 않지만, 이미 묵시적 갱신이 된 경우에도 갱신요구권은 아직 남아 있습니다. 즉 지금 묵시적 갱신으로 2년을 확보하셨다면, 나중에 갱신요구권을 한 번 더 쓸 여지가 있습니다.\n\n주의할 점\n이 내용은 일반적인 주택임대차보호법 기준입니다. 원룸이 주거용 건물이 아니라 고시원·숙박업 등이면 적용이 달라질 수 있으니, 계약서상 용도를 한 번 확인해 보세요.\n집주인이 \"새 계약서 안 쓰고 나가라\"고 버티거나 보증금을 돌려주지 않으면, 주택임대차분쟁조정위원회 조정이나 법률구조공단 상담을 이용하실 수 있습니다.\n해지 통지 후 3개월 안에 이사·열쇠 반납·보증금 정산 일정을 맞춰두시는 게 좋습니다.\n\n정리하면, 지금부터는 집주인에게 내용증명으로 해지를 통지하시고, 도달일로부터 3개월 뒤에 나가시면 됩니다. 2년을 채울 필요는 없습니다.",
+  "sources": [
+    {
+      "url": "https://law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A3%BC%ED%83%9D%EC%9E%84%EB%8C%80%EC%B0%A8%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C6%EC%A1%B0",
+      "title": "주택임대차보호법 > 법령 > 본문 | 국가법령정보센터"
+    },
+    {
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031734229",
+      "title": "조문정보 - 국가법령정보센터"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/CnpClsMain.laf?csmSeq=629&ccfNo=5&cciNo=1&cnpClsNo=1",
+      "title": "주택임대차 > 임대차관계 종료 > 임대차 종료 > 주택임대차계약의 종료 (본문)"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-4-1-10/parsed/content.view.html",
+      "title": "content"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/FileDownload.do?csmfldSeq=629&flType=pdf&onhunqnaYn=N",
+      "title": "찾기 쉬운 생활법령 - 주택임대차"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getCurrentPagePdf.do?csmfldSeq=629&itrfldNo=5&itritmNo=1&itrrlNo=1",
+      "title": "주택임대차 - 임대차관계 종료 - 임대차 종료 - 주택임대차계약의 종료"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-4-1-11/parsed/content.view.html",
+      "title": "content"
+    },
+    {
+      "url": "https://www.lawsee.com/case_detail?id=32128&source=rosi",
+      "title": "묵시적 갱신 해지 통지, 내용증명 보낸 날과 받은 날 중 언제부터 3개월인가요?"
+    },
+    {
+      "url": "https://www.clnk-law.com/insights/lease-termination-notice-timing",
+      "title": "임대차 계약 해지 통지, 언제 효력이 생기고 어떻게 보내야 하는가"
+    },
+    {
+      "url": "https://www.lawtalk.co.kr/posts/211240",
+      "title": "갱신거절 문자를 임대인이 못 봤다고 할 때 통지 도달 인정 기준"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getCurrentPagePdf.do?csmfldSeq=1704&itrfldNo=2&itritmNo=1&itrrlNo=2",
+      "title": "찾기 쉬운 생활법령 - 1인가구 지원제도"
+    },
+    {
+      "url": "https://law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A3%BC%ED%83%9D%EC%9E%84%EB%8C%80%EC%B0%A8%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C3%EC%A1%B0",
+      "title": "주택임대차보호법 > 법령 > 본문 | 국가법령정보센터"
+    },
+    {
+      "url": "https://www.mofe.go.kr/com/cmm/fms/FileDown.do?atchFileId=ATCH_000000000015287&fileSn=1",
+      "title": "주택임대차보호법"
+    },
+    {
+      "url": "https://www.moj.go.kr/sites/moj/download/210818_01.pdf",
+      "title": "주택임대차표준계약서"
+    },
+    {
+      "url": "https://housing.seoul.go.kr/site/main/file/download/uu/f022de71978a4c92823f2fb1f537afa6",
+      "title": "주택임대차보호법 등 임대차3법 관련 주요내용 안내"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?csmfldSeq=1171&itrfldNo=5&itritmNo=1&itrrlNo=1",
+      "title": "공인중개사 1 | 찾기 쉬운 생활법령"
+    },
+    {
+      "url": "https://m.easylaw.go.kr/MOB/OnhunqnaInfoRetrieve.laf?onhunqnaAstSeq=84&onhunqueSeq=2472",
+      "title": "재계약 < 주택임대차 < 부동산/임대차"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/CnpClsMain.laf?ccfNo=1&cciNo=2&cnpClsNo=1&csmSeq=629",
+      "title": "주택임대차 > 주택임대차 이해하기 > 「주택임대차보호법」 > 「주택임대차보호법」의 적용 (본문)"
+    }
+  ],
+  "started_at": "2026-12-20T06:19:30.109Z",
+  "finished_at": "2026-12-20T06:19:52.296Z",
+  "latency_s": 15.9,
   "tool_info": {
     "chat_url": null,
     "dismissed_dialog_before": true,
-    "screenshots": 2
+    "screenshots": 5
   },
   "error": null
 }
