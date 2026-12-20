@@ -1,0 +1,30 @@
+{
+  "id": "GOV-003",
+  "service": "liner",
+  "question": "이사하고 전입신고는 며칠 안에 해야 돼요? 늦으면 벌금 같은 거 있어요?",
+  "answer_text": "정리해서 말씀드릴게요.\n전입신고 기한 은 이사 후 새 집에 실제로 들어간 날(전입일)을 기준으로 14일 이내 예요.\n늦으면 벌금 같은 것 이 있느냐면, 과태료 가 부과될 수 있어요. 정당한 사유 없이 14일 안에 전입신고를 하지 않으면 5만 원 이하 의 과태료가 부과될 수 있다고 해서요(「주민등록법」 제40조제4항)[1].\n참고로 거주불명등록 같은 별도 절차가 들어간 경우에는 최대 10만 원 이하의 과태료가 나올 수도 있어요[2]. 다만 일반적인 이사 후 전입신고 지연은 5만 원 이하가 기준입니다.\n실무 팁 도 하나 덧붙이면, 전입신고할 때 임대차계약서를 함께 제출하면 확정일자 도 같이 받을 수 있어서, 임차인이라면 보증금 보호를 위해 같이 해 두는 게 좋아요[3].\n혹시 전입신고를 어디서 어떻게 하면 되는지, 온라인(정부24)으로 가능한지 같은 추가 정보가 필요하시면 말씀해 주세요.",
+  "sources": [
+    {
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getCurrentPagePdf.do?csmfldSeq=666&itrfldNo=4&itritmNo=1&itrrlNo=1&lang=ko",
+      "title": "이사 후 새집생활하기 - 전입신고하기"
+    },
+    {
+      "url": "https://korea.legal/wiki/%EA%B1%B0%EC%A3%BC%EB%B6%88%EB%AA%85%EB%93%B1%EB%A1%9D-%ED%9B%84-%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D-%EC%9E%AC%EB%93%B1%EB%A1%9D/",
+      "title": "거주불명등록 후 주민등록 재등록"
+    },
+    {
+      "url": "https://mynextstep.tistory.com/entry/%EC%A0%95%EB%B6%8024-%EC%A0%84%EC%9E%85%EC%8B%A0%EA%B3%A0-%EC%95%88%EB%82%B4-%EC%84%B8%EB%8C%80%EC%A3%BC-%EB%8F%99%EC%9D%98%C2%B7%EA%B3%BC%ED%83%9C%EB%A3%8C%C2%B7%ED%99%95%EC%A0%95%EC%9D%BC%EC%9E%90%EA%B9%8C%EC%A7%80",
+      "title": "정부24 전입신고 안내 (세대주 동의·과태료·확정일자까지) - 행정도움 센터"
+    }
+  ],
+  "started_at": "2026-12-20T05:18:37.020Z",
+  "finished_at": "2026-12-20T05:19:05.367Z",
+  "latency_s": 21.1,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "frame_url": null,
+    "screenshots": 2
+  },
+  "error": null
+}

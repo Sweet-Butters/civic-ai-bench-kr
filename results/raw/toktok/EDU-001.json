@@ -1,0 +1,37 @@
+{
+  "id": "EDU-001",
+  "service": "toktok",
+  "question": "육아휴직 처음 3개월 동안은 급여가 한 달에 최대 얼마까지 나와요? 상한액만 알려주세요.",
+  "answer_text": "육아휴직 급여 상한액은 월 250만원입니다.\n\n적용 기간: 육아휴직 시작일부터 3개월까지\n지급액: 월 통상임금의 100% (상한 월 250만원, 하한 월 70만원)\n따라서 처음 3개월 전체로 보면 최대 750만원까지 받을 수 있습니다.\n\n참고로 4~6개월차는 상한 월 200만원, 7개월째부터는 월 160만원으로 내려갑니다. (2026년 9월 18일 시행 고용보험법 시행령 기준)",
+  "sources": [
+    {
+      "url": "https://law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1024031979",
+      "title": "국가법령정보센터 | 조문정보"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/CnpClsMain.laf?ccfNo=3&cciNo=3&cnpClsNo=1&csmSeq=626&popMenu=ov",
+      "title": "영유아 보육 > 영유아 보육 지원 > 육아 근로 지원 > 육아휴직 등 (본문)"
+    },
+    {
+      "url": "https://m.work24.go.kr/cm/c/a/0130/selectBbttInfo.do?bbsClCd=VJQMx/a2p6AfqLQqwR8sSQ==&ntceStno=397&searchKeyword=",
+      "title": "자주하는 질문 상세 | 고객센터"
+    },
+    {
+      "url": "http://www.work.go.kr/yangsan/common/download.do;JOBCENTERSESSION=DggLH2gzKBVXqMFcX0hZ9GQlD7mUkvgM4HqF-LJznFhAJE87oOZd!-135636929!-1023224156?fileSeqno=261831&fileName=2026%EB%85%84+%EC%B6%9C%EC%82%B0%EC%9C%A1%EC%95%84+%EC%A7%80%EC%9B%90%EC%A0%9C%EB%8F%84+%EC%95%88%EB%82%B4%EB%AC%B8+(2).pdf",
+      "title": "2026년 근로자 「출산‧육아 지원제도」 안내"
+    },
+    {
+      "url": "https://1350.moel.go.kr/rtmview.do?id=1000299032",
+      "title": ":: 고용노동부 모바일페이지 고객센터 ::"
+    }
+  ],
+  "started_at": "2026-12-20T05:23:46.177Z",
+  "finished_at": "2026-12-20T05:23:59.536Z",
+  "latency_s": 6.9,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

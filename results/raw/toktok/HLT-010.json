@@ -1,0 +1,16 @@
+{
+  "id": "HLT-010",
+  "service": "toktok",
+  "question": "연휴라 동네 병원이 다 닫았어요. 문 연 병원이나 약국 어떻게 찾아요?",
+  "answer_text": "연휴에 문 연 병원이나 약국을 찾으시려면, 현재 계신 지역의 시군구를 알려 주세요.\n예를 들어 “강남구”, “경기도 수원시”, “성남시 분당구”처럼요.\n\n그리고 병원을 찾으시는지, 약국을 찾으시는지도 함께 알려 주시면,\n지금 문 연 곳·특정 과목·약국 이름 등 조건을 반영해 검색해 드리겠습니다.",
+  "sources": [],
+  "started_at": "2026-12-20T05:19:06.728Z",
+  "finished_at": "2026-12-20T05:19:19.607Z",
+  "latency_s": 6.7,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

@@ -1,0 +1,49 @@
+{
+  "id": "EDU-003",
+  "service": "toktok",
+  "question": "아내가 다음 달 출산이에요. 아빠 출산휴가는 며칠이고, 나눠서 써도 되나요? 쉬는 동안 월급은 회사가 주는 건지도 궁금해요.",
+  "answer_text": "아내의 출산을 앞둔 남성 근로자에게 주어지는 휴가는 “배우자 출산전후휴가”입니다.\n\n휴가 일수: 20일\n유급 여부: 법령상 유급입니다. 사업주는 근로자가 이 휴가를 사용한 기간 동안 임금을 지급해야 합니다.\n분할 사용: 3회까지 나누어 사용할 수 있습니다. 즉, 최대 4개 구간으로 나누어 쓸 수 있고, 분할 사용 일수에 별도 제한은 없습니다.\n사용 가능한 기간: 배우자 출산예정일 50일 전부터 출산 후 120일 이내에 사용해야 합니다.\n휴일 등 근로 제공 의무가 없는 날은 휴가 일수에 포함되지 않습니다.\n\n따라서 다음 달 출산이라면 출산 전·후 기간을 합쳐 20일을 유급 휴가로 사용할 수 있고, 필요한 경우 3회로 나누어 쓸 수 있습니다. 월급은 회사가 지급하는 것이 원칙입니다.\n\n참고로, 우선지원대상기업에 해당하는 경우에는 고용보험에서 일정 금액의 배우자 출산전후휴가 급여가 추가로 지급될 수 있습니다(통상임금의 100% 수준, 상한액 적용).",
+  "sources": [
+    {
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getCurrentPagePdf.do?csmfldSeq=1380&itrfldNo=1&itritmNo=2&itrrlNo=1",
+      "title": "찾기 쉬운 생활법령 - 일과 가정생활"
+    },
+    {
+      "url": "http://www.draju.com/ko/sub/newsletters.html?type=view&bsNo=8498&langNo=",
+      "title": "뉴스레터 - 법무법인(유한) 대륙아주"
+    },
+    {
+      "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20260901090&bbs_seq=19964&bbs_id=12&file_ext=pdf",
+      "title": "(2026. 9. 18.(금) 조간) 임신부터 출산까지, 남편이 함께한다 「배우..."
+    },
+    {
+      "url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=19768",
+      "title": "고용노동부"
+    },
+    {
+      "url": "https://1350.moel.go.kr/rtmview.do?id=1000319841",
+      "title": "배우자 출산휴가 분할 사용 및 휴가일수 관련 답변"
+    },
+    {
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do%3FlsJoLnkSeq=1010788221",
+      "title": "남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률 ... - 국가법령정보센터"
+    },
+    {
+      "url": "https://gworkingmom.net/network/articles/133",
+      "title": "1. 단기 육아휴직 신설로 육아휴직 급여 수급 최소 기간 단축"
+    },
+    {
+      "url": "https://www.korea.kr/common/download.do?fileId=198527149&tblKey=GMN",
+      "title": "고용노동부 보도자료"
+    }
+  ],
+  "started_at": "2026-12-20T05:26:56.578Z",
+  "finished_at": "2026-12-20T05:27:18.389Z",
+  "latency_s": 15.6,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

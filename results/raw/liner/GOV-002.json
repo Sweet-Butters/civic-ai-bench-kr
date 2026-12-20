@@ -1,0 +1,30 @@
+{
+  "id": "GOV-002",
+  "service": "liner",
+  "question": "가족관계증명서 발급 수수료가 주민센터에서 뗄 때랑 무인발급기, 인터넷으로 뗄 때 각각 얼마인가요?",
+  "answer_text": "가족관계증명서 발급 수수료는 발급 방법에 따라 다릅니다.\n발급 방법 | 수수료\n인터넷 발급 | 무료 (0원)\n무인민원발급기 | 1통당 500원\n주민센터 방문 발급 | 1통당 1,000원\n참고 사항\n- 인터넷(모바일 포함) 발급 은 24시간 이용 가능하고 수수료가 무료입니다.[1]\n- 무인민원발급기 는 행정복지센터나 지하철역 등에 설치되어 있으며, 지자체 조례에 따라 수수료가 500원 외에 변동될 수 있습니다. 본인 증명서만 발급받을 수 있습니다.[2]\n- 주민센터(시·구청 방문) 발급 은 신분증 지참 후 신청서를 작성해야 하며, 1통당 1,000원입니다.[3]\n가장 부담이 적은 방법은 인터넷 발급으로, 무료에 24시간 이용하실 수 있습니다.",
+  "sources": [
+    {
+      "url": "https://law.go.kr/lsInfoP.do?lsiSeq=257203&lsId=010444&chrClsCd=010102&viewCls=lsPtnThdCmp&ancYnChk=",
+      "title": "가족관계의 등록 등에 관한 법률 > 법령 > 인용조문 3단비교"
+    },
+    {
+      "url": "https://news46706.tistory.com/11",
+      "title": "가족관계증명서 온라인 발급 수수료·일반상세 차이 (인터넷 무료·창구 ..."
+    },
+    {
+      "url": "https://www.sdm.go.kr/civil/kind/chargechart.do?sdmBoardSeq=141567",
+      "title": "수수료요율표"
+    }
+  ],
+  "started_at": "2026-12-20T05:17:52.204Z",
+  "finished_at": "2026-12-20T05:18:12.143Z",
+  "latency_s": 13,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "frame_url": null,
+    "screenshots": 2
+  },
+  "error": null
+}

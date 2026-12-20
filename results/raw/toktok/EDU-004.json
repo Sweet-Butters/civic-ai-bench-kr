@@ -1,0 +1,37 @@
+{
+  "id": "EDU-004",
+  "service": "toktok",
+  "question": "유치원 입학 신청은 아직도 '처음학교로'에서 하는 거 맞나요? 지금은 어디서 신청해요?",
+  "answer_text": "네, ‘처음학교로’는 예전 이름입니다.\n\n최근에는 유치원 입학과 어린이집 입소를 한 곳에서 처리할 수 있도록 유보통합포털(사이트 주소는 childinfo.go.kr, 유치원 입학 메뉴는 ‘유치원입학’)이 정식 신청 창구로 사용됩니다.\n\n검색 결과에서도 “처음학교로는 예전 창구 이름이고, 지금은 유보통합포털에서 신청한다”고 정리됩니다.\n\n2027학년도 기준 신청 흐름\n신청 시작: 2026년 11월 2일(월)\n우선모집: 11월 2일 ~ 4일\n일반모집: 11월 17일 ~ 23일\n지원 가능 수: 유아 1명당 최대 3곳까지 희망 순위 선택\n선발 방식: 선착순이 아니라 시스템 자동 추첨\n\n따라서 현재(2026년 12월)는 2027학년도 모집 기간이 끝났으므로, 추가모집이나 대기자를 확인하는 단계일 가능성이 높습니다.\n\n다음에 유치원 입학 신청을 다시 해야 한다면, 유보통합포털에 회원가입을 해 두고 해당 교육청이나 포털의 모집 공고를 확인하는 것이 가장 정확합니다.\n\n정리하면, ‘처음학교로’는 예전 명칭이고 실제 신청은 유보통합포털에서 합니다.",
+  "sources": [
+    {
+      "url": "https://info.diveinsight.net/kindergarten-admission-2027/",
+      "title": "2027학년도 유치원·어린이집 입학 신청, 11월 2일 우선모집부터 일정과 방법"
+    },
+    {
+      "url": "https://www.ice.go.kr/upload/ice/na/bbs_1482/2026/10/c86797d921974aefbb21e01880d1addc.pdf",
+      "title": "2027학년도 유치원 유아모집·선발 계획 공고"
+    },
+    {
+      "url": "https://www.todaydeals.co.kr/wiki/kindergarten-admission",
+      "title": "처음학교로 유치원 신청, 유보통합포털에서 하고 2027학년도는 11월 2일부터"
+    },
+    {
+      "url": "https://ppomi.com/kindergarten-firstschool-2027/",
+      "title": "처음학교로 2027학년도 유치원 입학 신청 방법 총정리 - 뽀미"
+    },
+    {
+      "url": "https://momnomad.com/firstschool-waitlist-vacancy-2026/",
+      "title": "처음학교로 대기번호와 유치원 결원정보 2026 — 공식 앱 없음과 12월 31일 기한"
+    }
+  ],
+  "started_at": "2026-12-20T05:28:28.003Z",
+  "finished_at": "2026-12-20T05:28:43.259Z",
+  "latency_s": 8.5,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

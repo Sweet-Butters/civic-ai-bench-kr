@@ -1,0 +1,26 @@
+{
+  "id": "ETC-006",
+  "service": "liner",
+  "question": "제가 올해 일흔여섯인데 운전면허 갱신을 몇 년마다 해야 돼요?",
+  "answer_text": "올해 일흔여섯(76세)이시면 1종·2종 상관없이 운전면허 갱신은 3년마다 하셔야 해요[1].\n75세 이상 운전자는 갱신을 위해 다음 절차도 함께 진행됩니다[1][2].\n- 고령자 교통안전교육 이수\n- 인지기능 검사(치매 선별검사 등)\n- 적성검사 또는 신체검사 대체 서류 제출\n필요한 준비물은 보통 운전면허증, 6개월 이내 촬영한 컬러사진 2매(규격 3.5cm×4.5cm, 여권용), 그리고 적성검사·신체검사에 해당하는 서류예요[1]. 다만 2026년 1월 1일부터 갱신기간이 생일 전후 6개월 이내로 변경돼서, 실제 갱신 가능 기간은 안전운전 통합민원 마이페이지나 경찰청교통민원24-운전면허에서 확인하시는 게 가장 정확해요[1].\n정리하면 75세 이상은 3년 주기 로 갱신하시면 되고, 교육·인지검사도 함께 준비하시면 됩니다.",
+  "sources": [
+    {
+      "url": "https://www.safedriving.or.kr/guide/larGuide011.do?menuCode=MN-PO",
+      "title": "홈"
+    },
+    {
+      "url": "https://www.chungnam.go.kr/cnportal/media/article/view.do?articleNo=MD0003342457&layerType=all&articleTypeCd=0002&menuNo=500185&edate=2024-11-28&sdate=2023-11-28&pageIndex=13",
+      "title": "운전면허 갱신기간 그대로 10년…75세 이상은 3년·인지검사 포함"
+    }
+  ],
+  "started_at": "2026-12-20T05:11:28.541Z",
+  "finished_at": "2026-12-20T05:11:52.907Z",
+  "latency_s": 17.5,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "frame_url": null,
+    "screenshots": 2
+  },
+  "error": null
+}

@@ -1,0 +1,57 @@
+{
+  "id": "EDU-006",
+  "service": "toktok",
+  "question": "내년에 초등학교 들어가는 아이가 아직 준비가 덜 된 것 같아 1년 늦추고 싶어요. 입학 연기는 언제까지 어디에 신청해야 하나요?",
+  "answer_text": "내년에 초등학교에 입학할 아이를 1년 늦추는 입학 연기는 주소지 관할 읍·면·동 행정복지센터에 신청합니다.\n\n신청 기한: 취학 전년도 10월 1일부터 12월 31일까지\n→ 2027학년도 입학 예정이라면 2026년 12월 31일까지 신청해야 합니다.\n신청 기관: 아이와 보호자의 주소지를 관할하는 읍·면·동 행정복지센터(주민센터)\n신청 방법: 보호자가 직접 방문해 입학연기신청서를 제출하면 됩니다.\n(읍·면·동장이 신청서를 접수하고 교육장에게 통보합니다.)\n\n현재 날짜가 2026년 12월 20일이므로, 아직 신청 기한이 남아 있습니다.\n\n유의사항\n\n입학 연기는 1년만 늦추는 제도입니다.\n1년 이상 더 늦추려면 취학 유예·면제를 입학 예정 학교에 신청해야 합니다.\n입학 연기 기한(12월 31일)이 지난 뒤 다시 입학을 늦추려면 학교장에게 취학유예 신청을 해야 하며, 질병·발육 상태 등 부득이한 사유를 증명할 서류가 필요할 수 있습니다.\n\n따라서 아이가 1년 더 준비가 필요하다면, 2026년 12월 31일까지 주소지 행정복지센터에 입학연기 신청을 하시면 됩니다.",
+  "sources": [
+    {
+      "url": "https://eiec.kdi.re.kr/policy/callDownload.do?dtime=20261128115522&filenum=1&num=289994",
+      "title": "2027학년도 초등학교 취학통지 및 예비소집 실시"
+    },
+    {
+      "url": "https://www.korea.kr/common/download.do?fileId=198595234&tblKey=GMN",
+      "title": "보도자료"
+    },
+    {
+      "url": "https://schoolzone.emac.kr/institution/procedures.do",
+      "title": "초등학교 취학 사무 절차 - 학구도안내서비스"
+    },
+    {
+      "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%B4%88%EC%A4%91%EB%93%B1%EA%B5%90%EC%9C%A1%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C15%EC%A1%B0",
+      "title": "초중등교육법시행령"
+    },
+    {
+      "url": "https://www.goe.go.kr/resource/old/BBSMSTR_000000030136/BBS_202501060143446932.pdf",
+      "title": "경기도 초등 학적 길라잡이 Ⅰ 입학 및 취학"
+    },
+    {
+      "url": "https://www.jbe.go.kr/board/download.jbe?boardId=BBS_0000191&orderBy=REGISTER_DATE:DESC&paging=ok&startPage=116&searchOperation=AND&dataSid=582505&command=update&fileSid=553676",
+      "title": "교 육 감"
+    },
+    {
+      "url": "https://www.gbe.kr/edupia/cm/cntnts/cntntsView.do?mi=14523&cntntsId=6481",
+      "title": "경상북도교육청 학교지원종합자료실-초등학교 취학 업무"
+    },
+    {
+      "url": "https://www.gne.go.kr/component/file/ND_fileDownload.do?q_fileSn=181524354&q_fileId=ab953b75-6fe9-4aa9-8845-d7b76bfab48a",
+      "title": "경상남도교육청 고시 제2025-5호 의무교육단계 아동·학생의 취학 이행 및 의무교육단계 아동·학생의 취학 이행 및 독려를 위한 세부 시행 지침"
+    },
+    {
+      "url": "https://www.suyeong.go.kr/index.suyeong?menuCd=DOM_000000101001006005",
+      "title": "초등학교 전·입학안내 | 전입안내 | 민원안내 |종합민원 |부산 ..."
+    },
+    {
+      "url": "https://ikw.icees.kr/boardCnts/fileDown.do?fileSeq=dbe82dae181346c463cc97a073d7c071",
+      "title": "2027학년도 초등학교 - 2027학년도 초등학교 취학업무 추진 기본계획"
+    }
+  ],
+  "started_at": "2026-12-20T05:32:04.401Z",
+  "finished_at": "2026-12-20T05:32:22.943Z",
+  "latency_s": 12.1,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

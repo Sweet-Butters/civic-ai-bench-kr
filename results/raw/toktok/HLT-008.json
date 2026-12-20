@@ -1,0 +1,49 @@
+{
+  "id": "HLT-008",
+  "service": "toktok",
+  "question": "회사 건강검진은 사무직이면 몇 년마다 받아야 해요?",
+  "answer_text": "사무직 근로자는 2년에 1회 이상 일반건강진단을 받으면 됩니다.\n\n근거와 세부 내용은 이렇게 정리됩니다.\n\n산업안전보건법 시행규칙 제197조: 사업주는 상시 사용하는 근로자 중 사무직에 대해서는 2년에 1회 이상, 그 밖의 근로자(비사무직)에는 1년에 1회 이상 일반건강진단을 실시해야 합니다.\n여기서 사무직이란 공장·공사현장과 같은 구역에 있지 않은 사무실에서 서무·인사·경리·판매·설계 등 사무업무에 종사하는 근로자를 말합니다(판매업무에 직접 종사하는 근로자는 제외).\n주기 계산은 입사일 기준으로 보는 것이 고용노동부 해석입니다. 중도 입사자도 입사일이 속한 해부터 기산해 2년이 되는 해 연말(12.31)까지 받으면 됩니다. (예: 2026년 10월 1일 입사 사무직 → 2028년 12월 31일까지)\n국민건강보험법에 따른 건강검진으로 대체가 가능하며, 미실시 시 사업주에게 근로자 1명당 과태료가 부과될 수 있습니다.\n\n참고로 검진 결과 2차(추가)검진 대상이 되면 그 결과에 따라 다시 검사를 받아야 합니다. 건강검진 대상자 조회나 검진기관 찾기가 필요하면 말씀해 주세요.",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0197&lsiSeq=286657&urlMode=lsScJoRltInfoR",
+      "title": "산업안전보건법 시행규칙 - 국가법령정보센터"
+    },
+    {
+      "url": "https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=154549",
+      "title": "국가법령정보센터 | 연계정보"
+    },
+    {
+      "url": "https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=693&SEQ_HISTORY=43522",
+      "title": "산업안전보건법 시행규칙 - 국민건강보험공단"
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20040514&joNo=009900&lnkJoNo=undefined&lsClsCd=L&lsId=prec20040514&lsNm=%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99&mode=11",
+      "title": "조문정보"
+    },
+    {
+      "url": "https://1350.moel.go.kr/rtmview.do?id=1000327344",
+      "title": ":: 고용노동부 모바일페이지 고객센터 ::"
+    },
+    {
+      "url": "https://1350.moel.go.kr/home/hp/data/faqView.do?faq_idx=1000000786",
+      "title": "일반건강진단 실시 주기 FAQ (고용노동부 고객상담센터)"
+    },
+    {
+      "url": "https://1350.moel.go.kr/rtmview.do?id=1000330201",
+      "title": ":: 고용노동부 모바일페이지 고객센터 ::"
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=42854",
+      "title": "산업안전보건법시행규칙 > 법령 > 본문 | 국가법령정보센터"
+    }
+  ],
+  "started_at": "2026-12-20T05:15:56.363Z",
+  "finished_at": "2026-12-20T05:16:07.242Z",
+  "latency_s": 4.5,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

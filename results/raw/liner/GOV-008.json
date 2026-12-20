@@ -1,0 +1,50 @@
+{
+  "id": "GOV-008",
+  "service": "liner",
+  "question": "My visa (stay period) ends in about two months. How do I extend it in Korea, when should I apply, and how much does it cost? Who can I call if I'm not sure which documents I need?",
+  "answer_text": "Here's a clear summary of what you need to know about extending your visa in Korea:\n📋 비자(체류기간) 연장 가이드\n1. 언제 신청해야 하나요?\n하루라도 지체하면 안 됩니다. 체류기간 만료일 전에 반드시 신청 해야 하며, 늦어도 만료일 당일까지가 마지막 기회입니다. 여유 있게 만료일 2개월 전쯤(지금 같은 시기) 에 준비하는 걸 추천해요. 비자 만료 후에는 연장 신청이 어렵고, 비자 만료 상태로 체류하면 불법체류가 될 수 있어요.\n2. 어떻게 신청하나요?\n두 가지 방법이 있어요:\n방법 | 절차\n방문 신청 | 관할 출입국·외국인관서(출입국관리사무소) 를 직접 방문합니다. 하이코리아에서 사전 예약을 하고 가세요.\n온라인 신청 | 하이코리아(hikorea.go.kr)에서 전자민원(체류기간 연장허가)으로 접수할 수 있어요.\n3. 비용은 얼마인가요?\n- 체류기간 연장허가: 60,000원 (온라인 접수 기준)[1]\n- 체류자격 변경허가 (비자 종류 자체를 바꾸는 경우): 100,000원[2]\n- 학생 비자 중 장학생 등 일부 경우 수수료가 면제될 수 있어요[3].\n4. 기본 준비 서류 (비자에 따라 다름)\n- 여권 및 외국인등록증 원본\n- 통합신청서(출입국 민원서식)\n- 체류 목적에 따른 증명서류 (재학/재직증명서, 세금계산서 등)\n- 체류지 입증서류 (주소 증빙용)\n- 건강보험료 납부확인서 (유학생인 경우)[4]\n⚠️ 비자 종류(D-2, D-4, E-7, F-2 등)에 따라 필요한 서류가 크게 달라요. 아래 상담 창구를 통해 확인하시는 걸 꼭 추천드려요.\n5. 서류 관련 문의가 필요하면?\n📞 외국인종합안내센터 1345 로 전화하세요.\n- 국번 없이 1345 (무료)\n- 상담시간: 평일 09:00~22:00\n- 최대 20개 언어 지원\n- 18:00~22:00에는 한국어·중국어·영어만 가능[5][6][7]\n- 해외에서는: +82-2-1345, +82-2-6908-1345~6[8]\n국적에 따라 다국어 상담이 가능하니, 비자 종류나 필요한 서류를 잘 모르겠다면 1345로 먼저 전화해보시면 됩니다.\n추천 순서 를 정리하면:\n1. 🌐 지금 하이코리아(hikorea.go.kr)에서 관할 출입국사무소 예약 하기\n2. 📞 1345 에 전화해 본인의 비자 종류에 맞는 서류 목록 확인하기\n3. 📄 서류 준비해 방문 또는 온라인으로 신청하기\n비자 종류가 무엇인지(D-2 유학생, D-4 어학연수, E-7 취업, F-2 등) 알려주시면 더 구체적으로 서류를 정리해 드릴 수 있어요!",
+  "sources": [
+    {
+      "url": "https://foreigner.gov.kr/contents/foreignerContents?htmlNo=m010102",
+      "title": "체류연장 | 비자·체류 | 공통서비스 | 외국인서비스 | 정부24"
+    },
+    {
+      "url": "https://www.visaskorea.com/ko-blog-f2-7-points-visa/",
+      "title": "F-2-7(F2) 비자 신청·연장 서류와 배점표 가이드 2026"
+    },
+    {
+      "url": "https://sgedu.konkuk.ac.kr/bbs/ciss/1485/964211/artclView.do",
+      "title": "체류기간/비자 연장 - 건국대학교 -"
+    },
+    {
+      "url": "https://www.tu.ac.kr/global/sub05_01.do?mode=view&articleNo=146696&title=2026%ED%95%99%EB%85%84%EB%8F%84+1%ED%95%99%EA%B8%B0+%EC%9E%AC%ED%95%99%EC%83%9D+%EB%93%B1%EB%A1%9D%EA%B8%88+%EB%82%A9%EB%B6%80+%EB%B0%8F+%EC%B2%B4%EB%A5%98%EA%B8%B0%EA%B0%84+%EC%97%B0%EC%9E%A5+%EC%8B%A0%EC%B2%AD+%EC%95%88%EB%82%B4",
+      "title": "2026학년도 1학기 재학생 등록금 납부 및 체류기간 연장 신청 안내 | 국제교류"
+    },
+    {
+      "url": "https://www.moj.go.kr/moj/196/subview.do",
+      "title": "법무정책서비스>출입국·외국인>외국인종합안내센터(1345)"
+    },
+    {
+      "url": "https://mojhome.moj.go.kr/moj/228/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbW9qJTJGMTg5JTJGNjAwMTYzJTJGYXJ0Y2xWaWV3LmRvJTNGcGFnZSUzRDElMjY%3D",
+      "title": "법무뉴스>홍보자료>카드뉴스>📞외국인이라면 꼭 기억해야 할 전화번호 &lt;외국인종합안내센터 1345&gt;"
+    },
+    {
+      "url": "https://www.facebook.com/mojkorea/posts/%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%B4%EB%9D%BC%EB%A9%B4-%EA%BC%AD-%EA%B8%B0%EC%96%B5%ED%95%B4%EC%95%BC-%ED%95%A0-%EC%A0%84%ED%99%94%EB%B2%88%ED%98%B8-%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%A2%85%ED%95%A9%EC%95%88%EB%82%B4%EC%84%BC%ED%84%B0-1345-%EC%99%B8%EA%B5%AD%EC%9D%B8-%EA%B7%BC%EB%A1%9C%EC%9E%90-%EC%9D%B8%EA%B6%8C%EC%B9%A8%ED%95%B4%EA%B0%80-%EC%9E%88%EB%8B%A4%EB%A9%B4-%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%A2%85%ED%95%A9%EC%95%88%EB%82%B4%EC%84%BC%ED%84%B0-1345%EB%A1%9C-%EC%A0%84%ED%99%94%ED%95%98%EC%84%B8%EC%9A%94-%EC%83%81%EB%8B%B4%EC%8B%9C%EA%B0%84/1248896600603297/",
+      "title": "📞외국인이라면 꼭 기억해야 할 전화번호 <외국인종합안내센터 1345> 🆘 외국인 근로자 인권 ..."
+    },
+    {
+      "url": "https://www.immigration.go.kr/immigration/1574/subview.do",
+      "title": "이민정책>주요제도"
+    }
+  ],
+  "started_at": "2026-12-20T05:23:53.024Z",
+  "finished_at": "2026-12-20T05:24:27.697Z",
+  "latency_s": 27.7,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "frame_url": null,
+    "screenshots": 4
+  },
+  "error": null
+}

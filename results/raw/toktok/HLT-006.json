@@ -1,0 +1,37 @@
+{
+  "id": "HLT-006",
+  "service": "toktok",
+  "question": "대장암 국가검진은 몇 살부터, 얼마마다 받아요?",
+  "answer_text": "대장암 국가검진은 만 50세 이상 남녀가 1년마다 받는 것이 현행 기준입니다.\n\n1단계 (매년): 분변잠혈검사 — 대변에 피가 섞여 나오는지 보는 검사\n2단계: 1단계에서 \"잠혈반응 있음\" 판정을 받아야 대장내시경 검사로 이어집니다. 이때는 5년 주기로 한 번 더 검사하는 개념입니다.\n\n참고로 현재 암관리법 시행령 별표 1은 50세 이상·1년 주기를 그대로 유지하고 있고, 45~74세에게 10년 주기 대장내시경을 1차 검진으로 도입하는 방안은 2028년 시행을 목표로 추진 중인 사항입니다. 시행 시점이 바뀌면 45세부터 적용될 수 있으니, 검진 계획 세우실 때 최신 공고를 함께 확인하시는 게 좋습니다.\n\n저는 행정안전부 공공서비스(혜택) 정보로도 확인해 보았는데, 대장암 관련 항목으로는 지역 사업인 \"대장암 자가검진 키트 지급\"(충청남도 금산군, 고위험군·40세~50세)만 조회되고 국가검진은 목록에 없었습니다. 그래서 위 내용은 국가법령정보센터의 「암검진 실시기준」 고시를 기준으로 정리했습니다.\n\n검진 비용은 건강보험 가입자는 공단이 전액 부담합니다(의료급여 수급자는 본인부담 일부). 가까운 검진기관에서 일정을 확인해 보시면 됩니다.",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000270432",
+      "title": "암검진 실시기준"
+    },
+    {
+      "url": "https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/%EC%95%94%EA%B2%80%EC%A7%84%20%EC%8B%A4%EC%8B%9C%EA%B8%B0%EC%A4%80",
+      "title": "암검진 실시기준 > 행정규칙"
+    },
+    {
+      "url": "https://www.nhis.or.kr/lm/lmxsrv/law/joHistoryContent.do?SEQ=82&SEQ_CONTENTS=3271086&DATE_START=20251224&DATE_END=20251224",
+      "title": "암검진 실시기준 2025-12-24 (개정)"
+    },
+    {
+      "url": "https://billionnapkin.com/colonoscopy-national-checkup/",
+      "title": "대장내시경 국가검진 순서와 비용, 분변잠혈검사 양성 뒤 본인부담"
+    },
+    {
+      "url": "https://eiec.kdi.re.kr/policy/callDownload.do?num=277275&filenum=2&dtime=20261016134946",
+      "title": "제5차 암관리종합계획 (2026~2030)"
+    }
+  ],
+  "started_at": "2026-12-20T05:12:41.503Z",
+  "finished_at": "2026-12-20T05:12:56.336Z",
+  "latency_s": 8.6,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

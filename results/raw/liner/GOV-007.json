@@ -1,0 +1,17 @@
+{
+  "id": "GOV-007",
+  "service": "liner",
+  "question": "Hi, I have ARC card. I moved to new apartment in Incheon last week. How many days I have to report my new address? Where I go?",
+  "answer_text": "Here's what you need to know:\n📅 Deadline: 15 days from your move-in date\nYou have 15 days from the day you moved into your new apartment in Incheon to report your change of address. Since you moved last week (around Dec 13–14), your deadline is around Dec 28–29. Don't miss it — a late report can result in a fine of up to 1 million won.\n📍 Where to go / How to report\nYou have two options:\nOption | How\nOnline (recommended) | Go to HiKorea (hikorea.go.kr) → \"Notification of Change of Residence\" and submit online. This is the easiest option if you're still within the 15-day window.\nIn person | Visit the Incheon Immigration Office that covers your address: 📍 393, Seohae-daero, Jemulpo-gu, Incheon (Hang-dong) 📞 032-890-6407\n📋 What to bring (if visiting in person)\n- Your passport\n- Your ARC card\n- Proof of your new address (e.g., rental contract / lease agreement, or a certificate of residence from your landlord)\n- Color photo (3.5×4.5 cm) — if they need to update the card\n💡 Tip: Since you're still within the 15-day window, doing it online via HiKorea is the quickest and easiest way. If you'd like, I can help you find the exact HiKorea page or check if your specific Incheon district falls under a different immigration branch. Just let me know!",
+  "sources": [],
+  "started_at": "2026-12-20T05:22:57.527Z",
+  "finished_at": "2026-12-20T05:23:26.681Z",
+  "latency_s": 22.1,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "frame_url": null,
+    "screenshots": 3
+  },
+  "error": null
+}
