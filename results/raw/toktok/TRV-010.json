@@ -1,0 +1,16 @@
+{
+  "id": "TRV-010",
+  "service": "toktok",
+  "question": "휠체어 타시는 아버지 모시고 국내 여행을 가고 싶어요. 휠체어로 다니기 편한 관광지는 어디서 찾을 수 있나요?",
+  "answer_text": "생각 중",
+  "sources": [],
+  "started_at": "2026-12-20T06:00:23.733Z",
+  "finished_at": "2026-12-20T06:00:34.323Z",
+  "latency_s": 4.1,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

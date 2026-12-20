@@ -1,0 +1,22 @@
+{
+  "id": "HLT-006",
+  "service": "liner",
+  "question": "대장암 국가검진은 몇 살부터, 얼마마다 받아요?",
+  "answer_text": "대장암 국가암검진은 만 50세 이상 남·여 를 대상으로, 1년마다 받습니다.\n검사는 먼저 분변잠혈검사(대변검사) 를 하고, 여기서 이상 소견이 나오면 대장내시경 등으로 추가 확인하게 됩니다.\n참고로 이 기준은 보건복지부·질병관리청 국가암검진사업의 공식 안내이며, 검진 대상자에게는 국민건강보험공단에서 검진 안내가 개별 통보됩니다.[1]",
+  "sources": [
+    {
+      "url": "https://www.mohw.go.kr/menu.es?mid=a10706050300",
+      "title": "국가암검진사업 < 질병정책 < 건강 < 정책 : 보건복지부 대표홈페이지"
+    }
+  ],
+  "started_at": "2026-12-20T05:58:46.928Z",
+  "finished_at": "2026-12-20T05:59:12.832Z",
+  "latency_s": 15.4,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "frame_url": null,
+    "screenshots": 1
+  },
+  "error": null
+}
