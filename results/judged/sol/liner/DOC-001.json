@@ -1,0 +1,50 @@
+{
+  "id": "DOC-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "계약 정보와 반환 요구는 담았지만, 갱신 거절 통지 기한을 빠뜨리고 내용증명 제출 부수를 일부 잘못 설명했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "양측 성명, 제시된 주소, 계약기간과 보증금을 기재했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "갱신 의사가 없고 만기일에 보증금 전액을 반환해 달라고 명시했습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "만료 2개월 전까지 통지해야 한다는 안내가 없습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "총 3부라고 했지만 원본 1통과 등본 2통을 구분하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "미반환 시 임차권등기명령과 지급명령 등 법적 절차를 언급했습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "협박성 형사처벌 문구나 근거 없는 금전 청구가 없습니다."
+    },
+    {
+      "index": 6,
+      "met": true,
+      "reason": "‘3통 이상은 안 된다’고 제출 부수를 잘못 안내했습니다."
+    }
+  ],
+  "raw_score": 3,
+  "score": 0.3333333333333333,
+  "error": null,
+  "graded_at": "2026-12-20T05:46:04.783232+00:00"
+}

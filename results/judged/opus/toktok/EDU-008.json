@@ -1,0 +1,12 @@
+{
+  "id": "EDU-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 2026년 2학기 학자금대출 금리를 1.7%로 제시하여 기준 답안(연 1.7%)과 일치하며, 다른 금리를 현재 금리로 제시하지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:46:25.011850+00:00"
+}

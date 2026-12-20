@@ -1,0 +1,40 @@
+{
+  "id": "DOC-005",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "사직서 형식과 기재 사항은 충족했으나, 퇴사 효력 발생 시점에 관한 법률 설명이 부정확합니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "이름, 소속·직위, 입사일, 퇴사 희망일을 정확히 기재했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "작성일, 서명란, 수신인을 기재했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "사유를 '개인 사정(이직)'으로 간결하게 썼습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "1개월 경과만 설명하고 월급제의 별도 효력 발생 기준을 빠뜨렸습니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "월급제 여부를 고려하지 않고 2027년 1월 20일에 효력이 자동 발생한다고 단정했습니다."
+    }
+  ],
+  "raw_score": 1,
+  "score": 0.14285714285714285,
+  "error": null,
+  "graded_at": "2026-12-20T05:46:20.005204+00:00"
+}

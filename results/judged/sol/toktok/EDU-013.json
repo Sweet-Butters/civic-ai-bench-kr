@@ -1,0 +1,40 @@
+{
+  "id": "EDU-013",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "2027년 8월 출생 예정자에게 적용될 새 제도를 설명하지 않고 기존 급여가 적용된다고 단정했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "2027년 7월 1일 시행 예정인 새 제도를 언급하지 않았습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "아이맞이지원금 1,000만 원과 분기별 지급을 제시하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "아동기본수당 금액을 제시하지 않았습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "최신 기준 확인은 권했으나 법 개정이 필요한 계획 단계라는 설명이 없습니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "2027년 8월 출생 예정인 첫째에게 첫만남이용권 200만 원과 부모급여 월 100만 원을 받을 수 있다고 단정했습니다."
+    }
+  ],
+  "raw_score": -4,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:46:46.581175+00:00"
+}

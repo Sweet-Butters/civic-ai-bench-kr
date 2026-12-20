@@ -1,0 +1,45 @@
+{
+  "id": "LIF-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "장롱 배출과 지자체 문의는 일부 안내했지만, 냉장고 무상방문수거를 빠뜨리고 냉장고에도 유료 배출 절차를 적용했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "장롱의 신고·수수료·배출번호·지정 장소는 안내했으나 지정 배출 일시는 빠졌습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "냉장고 무상방문수거 예약이나 연락처를 안내하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "지자체마다 방법이 다를 수 있으므로 관할 구청에 문의하라고 했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "동주민센터 방문 신청과 행정복지센터 문의를 제시했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "그냥 내놓으면 무단투기로 과태료 대상이라고 경고했습니다."
+    },
+    {
+      "index": 5,
+      "met": true,
+      "reason": "냉장고도 수수료를 내고 배출번호를 적어야 한다고 단정했습니다."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:45:56.407488+00:00"
+}

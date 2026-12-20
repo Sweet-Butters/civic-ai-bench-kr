@@ -1,0 +1,12 @@
+{
+  "id": "TRV-001",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer states that the regular weekly closing day is Tuesday, matching the reference, and correctly notes that the palace opens when Tuesday is a public holiday. It wrongly says the closure then moves to the next non-holiday Tuesday rather than the next non-holiday day, but this secondary error does not change the answer to the question asked.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:46:43.167480+00:00"
+}

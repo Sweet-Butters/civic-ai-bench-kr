@@ -1,0 +1,12 @@
+{
+  "id": "EDU-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "2026년 2학기 학자금대출 금리를 기준 답변과 일치하는 1.7%로 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:46:26.805721+00:00"
+}

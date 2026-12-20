@@ -1,0 +1,12 @@
+{
+  "id": "WEL-002",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 2026년 부부 합산 월 최대액을 559,520원으로 제시했고, 1인당 349,700원에 부부감액 20%를 적용한 279,760원의 2배라는 계산도 기준 답안과 일치한다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:46:22.634494+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "EDU-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "전국 아이돌봄서비스의 2026년 소득기준, 시간당 요금, 신청 경로를 제시하지 못했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "중위소득 250% 이하를 제시하지 않았습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "시간당 12,790원을 제시하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "정부지원 판정과 서비스 이용 신청 경로를 구분하지 않았습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "지원 대상 설명에 양육공백 가정을 언급했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "중위소득 200% 이하를 현행 기준으로 안내하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "부모 모두 미취업 가정도 동일하게 지원받는다고 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 1,
+  "score": 0.125,
+  "error": null,
+  "graded_at": "2026-12-20T05:46:37.932613+00:00"
+}

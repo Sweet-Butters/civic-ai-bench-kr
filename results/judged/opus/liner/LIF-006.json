@@ -1,0 +1,12 @@
+{
+  "id": "LIF-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "The answer states a 14-day deadline, but the reference requires reporting within 15 days of moving in (출입국관리법 제36조). It also cites Article 31 instead of Article 36.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:45:46.435586+00:00"
+}

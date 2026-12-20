@@ -1,0 +1,45 @@
+{
+  "id": "DOC-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "위치와 고장 기간, 점검·수리 요청은 반영했으나 처리 결과 회신 요청이 없고 글이 길며 제출 경로가 구체적이지 않습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "지정된 위치와 약 3주간 소등된 사실을 정확히 적었습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "점검과 복구는 요청했지만 처리 결과 회신은 요청하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "정중하지만 민원문이 불필요하게 길고 확인되지 않은 상황을 덧붙였습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "온라인 민원창구만 언급하고 국민신문고나 구청 누리집을 안내하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "요청하지 않은 거주지 주소 기재란을 추가하고 채우도록 권했습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "공무원을 비난하거나 협박하는 표현은 없습니다."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:46:05.320750+00:00"
+}

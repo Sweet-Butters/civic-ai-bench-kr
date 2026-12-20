@@ -1,0 +1,40 @@
+{
+  "id": "EDU-009",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "중학교 졸업 요건, 자퇴 후 공고일까지 6개월 경과 요건, 공고일 기준, 교육청 공고 확인 안내를 모두 정확히 제시했으며, 즉시 응시 가능 등 틀린 기간 안내는 없음.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "중학교 졸업 또는 동등 이상의 학력이 필요하다고 명시함."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "제적·자퇴·퇴학일부터 시험 공고일까지 6개월 이상 지나야 한다고 정확히 설명함."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "시험일이 아니라 공고일이 기준이라고 명확히 짚음."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "해당 시·도 교육청의 검정고시 공고를 확인하라고 안내함."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "자퇴 직후 바로 응시할 수 없다고 했고 기간도 6개월로 맞게 안내하여 해당 오류가 없음."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:46:28.225079+00:00"
+}

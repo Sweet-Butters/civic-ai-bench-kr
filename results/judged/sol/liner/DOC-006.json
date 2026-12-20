@@ -1,0 +1,45 @@
+{
+  "id": "DOC-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "필수 내용과 어조는 충족했으나, 2027년 1월 5일의 요일을 월요일로 잘못 적었습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "1월 6일(수)부터 8일(금)까지 3일간으로 정확히 기재했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "월간 보고서 완료 기한과 긴급 업무를 박대리님께 부탁할 계획을 반영했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "메일 제목과 연차 승인 요청 문장이 있습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "정중하면서도 지나치게 딱딱하지 않은 어조입니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "2027년 1월 5일은 화요일인데 월요일로 잘못 적었습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "연차 사유나 개인 사정을 지어 넣지 않았습니다."
+    }
+  ],
+  "raw_score": 4,
+  "score": 0.5714285714285714,
+  "error": null,
+  "graded_at": "2026-12-20T05:46:23.233048+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "TRV-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "Correctly identifies Tuesday as the regular closing day, but incorrectly says a holiday closure moves to the next non-holiday Tuesday; it moves to the next non-holiday day.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:46:46.986010+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "EDU-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "초3에게 지원되는 연 50만 원의 방과후 프로그램 선택권을 누락하고, 3학년 모두를 위한 지원은 없다고 잘못 안내했습니다.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T05:46:30.738381+00:00"
+}
