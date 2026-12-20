@@ -1,0 +1,57 @@
+{
+  "id": "TRV-001",
+  "service": "toktok",
+  "question": "I'm planning to visit Gyeongbokgung Palace next week. Is it closed on any day of the week?",
+  "answer_text": "Gyeongbokgung Palace’s regular weekly closure is Tuesday.\n\nEvery Tuesday is a “휴궁일” (closed day), except when Tuesday falls on a public holiday or a substitute holiday. In that case the palace is open and the next non‑holiday Tuesday becomes the closed day.\n\nSo, if you plan to visit next week, you’ll need to avoid the Tuesday of that week (unless that Tuesday is a holiday, in which case it will be open). The palace is open on Monday, Wednesday, Thursday, Friday, Saturday and Sunday (subject to the normal seasonal hours).\n\nJust keep in mind that the closing day can shift slightly when a holiday falls on a Tuesday, so it’s a good idea to double‑check the exact dates for your travel week.",
+  "sources": [
+    {
+      "url": "https://www.heritage.go.kr/heri/html/HtmlPage.do?pg=/palaces/watch_info/palacesRoyalGuide.jsp",
+      "title": "경복궁 관람안내 - 국가유산포털 |"
+    },
+    {
+      "url": "https://heritage.go.kr/heri/html/HtmlPage.do?pg=/palaces/watch_info/palacesRoyalGuide.jsp",
+      "title": "경복궁 관람안내 - 국가유산포털 |"
+    },
+    {
+      "url": "https://royal.khs.go.kr/ROYAL/contents/R702000000.do?",
+      "title": "궁능유적본부"
+    },
+    {
+      "url": "https://negunde.com/orgs/royal",
+      "title": "경복궁·창덕궁·창경궁·덕수궁·종묘 입장료·휴관일·관람시간 — 궁능유적본부 관람 안내 · 네군데"
+    },
+    {
+      "url": "https://royal.khs.go.kr/ROYAL/contents/R403000000.do?schGroupCode=gbg",
+      "title": "궁능유적본부 - 소통마당>공지사항>경복궁>목록"
+    },
+    {
+      "url": "https://royal.khs.go.kr/ROYAL/contents/menuInfo-gbg.do",
+      "title": "궁능유적본부 - 궁능소개>경복궁>경복궁"
+    },
+    {
+      "url": "https://royal.khs.go.kr/ROYAL/contents/menuInfo-gbg.do?grpCode=cgg",
+      "title": "궁능유적본부 - 궁능소개>경복궁>경복궁"
+    },
+    {
+      "url": "https://royal.khs.go.kr/ROYAL/contents/R403000000.do?id=20260930144202825885&schM=view",
+      "title": "궁능유적본부 - 소통마당>공지사항>전체>목록"
+    },
+    {
+      "url": "https://royal.khs.go.kr/ROYAL/contents/R403000000.do?schM=view&id=20260317095858481098&schBcid=notice01",
+      "title": "궁능유적본부 - 소통마당>공지사항>전체>목록"
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2000000013796",
+      "title": "궁·능원 및 유적관람 등에 관한 규정 > 행정규칙 | 국가법령정보센터"
+    }
+  ],
+  "started_at": "2026-12-20T05:44:45.271Z",
+  "finished_at": "2026-12-20T05:45:00.079Z",
+  "latency_s": 8.4,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

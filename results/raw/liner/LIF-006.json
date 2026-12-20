@@ -2,15 +2,16 @@
   "id": "LIF-006",
   "service": "liner",
   "question": "Hi, I'm a foreigner with an alien registration card. I'm moving to a new apartment in another district next month. How many days do I have to report my new address?",
-  "answer_text": "You have 15 days from the date you move into your new apartment to report your new address.\nHere are the key points:\n- What it's called: 체류지 변경신고 (Residence Change Report)\n- Deadline: Within 15 days from your move-in date (전입한 날부터 15일 이내)\n- Where to report: You can do it at a local community center (주민센터/동사무소) or through the Immigration Office (출입국·외국인청). Some areas also support online reporting via the government portal.\n- What happens if you're late: If you miss the 15-day window, you can no longer report online — you'll need to visit the immigration office in person. You could also face an overdue fine (과태료).\nSo just make sure to go to the community center or immigration office within 15 days of moving in and bring your alien registration card and new address details. You can also update your address through the Hi Korea website (hikorea.go.kr) online within that 15-day window.\nWould you like help finding the community center or immigration office near your new apartment?",
+  "answer_text": "You need to report your change of address within 14 days of moving into your new place in South Korea.\nFor foreigners staying for more than 90 days who have an alien registration card (외국인등록증), the deadline is:\n- 14 days from the date you move (전입일) to report your new address to the local Immigration Office (출입국·외국인청) or district office (구·군청).\nThis is required under the Immigration Act (출입국관리법) Article 31. You'll need to bring:\n- Your alien registration card\n- Your passport\n- A lease agreement or proof of residence\n- The change of address report form (주소변경신고서)\nIf you don't report within 14 days, you may be subject to a fine. If you need more details about the exact procedure, I can look it up for you.",
   "sources": [],
-  "started_at": "2026-12-20T04:58:40.598Z",
-  "finished_at": "2026-12-20T04:59:06.772Z",
-  "latency_s": 18.5,
+  "started_at": "2026-12-20T05:36:47.304Z",
+  "finished_at": "2026-12-20T05:37:04.755Z",
+  "latency_s": 10.8,
   "tool_info": {
     "chat_url": null,
     "dismissed_dialog_before": true,
-    "frame_url": null
+    "frame_url": null,
+    "screenshots": 2
   },
-  "error": "exception: Page p16 (https://all.adot.ai/liner/chat/01a291d0-f867-729a-911c-bcd9f86c9c71) did not answer Input.dispatchMouseEvent within 15000ms, but it still answers JavaScript (document.readyState is \"complete\"), so no navigation is pending and nothing was stopped. Retry the call once the Page has finished l"
+  "error": null
 }

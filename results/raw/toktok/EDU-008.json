@@ -1,0 +1,57 @@
+{
+  "id": "EDU-008",
+  "service": "toktok",
+  "question": "한국장학재단 학자금대출 이자율이 지금 몇 퍼센트예요?",
+  "answer_text": "현재(2026년 2학기) 한국장학재단 학자금대출 금리는 1.7%입니다.\n\n일반 상환 학자금대출: 고정금리 1.7%\n취업 후 상환 학자금대출: 변동금리 1.7%\n\n생활비대출도 2026년 2학기 기준 1.7% 변동금리로 안내되고 있습니다.\n\n위 내용은 한국장학재단이 2026년 2학기 기준으로 안내한 금리이며, 이후 변동될 수 있으니 정확한 최신 정보는 한국장학재단 홈페이지에서 확인하시는 것이 좋습니다.",
+  "sources": [
+    {
+      "url": "https://www.kosaf.go.kr/ko/tuition.do?pg=tuition13",
+      "title": "한국장학재단 - KOSAF"
+    },
+    {
+      "url": "https://www.moe.go.kr/sn3hcv/doc.html?fn=dd8149f998729468d7f845729b5e90b4&rs=/upload/synap/202611/",
+      "title": "2026학년도 2학기 학자금대출"
+    },
+    {
+      "url": "https://www.kosaf.go.kr/ko/tuition.do?pg=tuition17",
+      "title": "한국장학재단 - KOSAF"
+    },
+    {
+      "url": "https://www.ewha.ac.kr/ewha/news/notice.do?mode=download&articleNo=359800&attachNo=346484",
+      "title": "2026학년도 1학기 학자금대출 업무처리기준(안) 학자금대출부"
+    },
+    {
+      "url": "https://law.go.kr/LSW/lsInfoP.do?lsiSeq=246589&viewCls=lsRvsDocInfoR",
+      "title": "법령 > 제정·개정문 - 취업 후 학자금 상환 특별법"
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000270124&chrClsCd=010201",
+      "title": "2026학년도 1학기 취업 후 상환 학자금대출의 자격 요건 ..."
+    },
+    {
+      "url": "https://www.kosaf.go.kr/ko/tuition.do?pg=tuition05_01_01",
+      "title": "한국장학재단 - KOSAF"
+    },
+    {
+      "url": "https://www.kosaf.go.kr/PDA/goodsinfo/S_01_file18.pdf",
+      "title": "학자금대출 핵심설명서 (취업 후 상환 학자금대출용)"
+    },
+    {
+      "url": "https://www.gov.kr/portal/service/serviceInfo/GES000000110",
+      "title": "취업 후 상환 학자금대출 | 민원 안내 및 신청"
+    },
+    {
+      "url": "https://www.kosaf.go.kr/ko/tuition.do?pg=tuition04_04_01",
+      "title": "한국장학재단"
+    }
+  ],
+  "started_at": "2026-12-20T05:35:30.809Z",
+  "finished_at": "2026-12-20T05:35:44.087Z",
+  "latency_s": 6.7,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}
