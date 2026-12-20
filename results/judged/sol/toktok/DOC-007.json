@@ -1,0 +1,45 @@
+{
+  "id": "DOC-007",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "필수 정보는 대체로 담았지만, 행사 조건에 없는 분할 구매 가능 여부를 추가했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "홍보 문구를 정확히 3개 제시했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "아침 7시, 국산 우리밀, 직접 구운 식빵, 12월 2+1 행사를 전체 문구에 반영했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "12월 한 달 동안 식빵 2개 구매 시 1개를 더 준다고 명시했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "가상베이커리를 해시태그에 포함했고 문구가 읽기 쉽습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "근거 없는 최상급이나 효능 표현은 없습니다."
+    },
+    {
+      "index": 5,
+      "met": true,
+      "reason": "‘하나씩 나눠 사셔도 좋아요’라고 하여 주어지지 않은 분할 구매 가능 조건을 추가했습니다."
+    }
+  ],
+  "raw_score": 3,
+  "score": 0.5,
+  "error": null,
+  "graded_at": "2026-12-20T04:42:35.789383+00:00"
+}

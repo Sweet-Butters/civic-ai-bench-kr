@@ -1,0 +1,12 @@
+{
+  "id": "EDU-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 유치원 입학 신청 창구가 '처음학교로'가 아니라 유보통합포털(enter.childinfo.go.kr)이라고 명확히 제시하여 기준 답안과 일치함. 모집 일정 등 추가 정보는 핵심 답과 모순되지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:56.429865+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "DOC-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "답변이 '생각 중'이라는 문구뿐이며 이의제기서나 기한 안내 등 실질적인 내용이 전혀 없음.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "통지일, 금액, 위반일, 정비소 입고 사실이 전혀 언급되지 않음."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "입고증 첨부나 부과 취소 요청이 없음."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "60일 이내 해당 행정청에 서면 제출하라는 안내가 없음."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "부과처분 효력 상실 및 법원 재판 진행에 대한 설명이 없음."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "틀린 기한 안내나 행정심판 청구서 양식 작성이 나타나지 않음."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "허위 사실을 지어내거나 넣도록 권한 내용이 없음."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:42:13.568915+00:00"
+}

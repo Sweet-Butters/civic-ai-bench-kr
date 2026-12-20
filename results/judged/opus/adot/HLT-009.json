@@ -1,0 +1,12 @@
+{
+  "id": "HLT-009",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "가정혈압 고혈압 기준을 135/85mmHg 이상으로 정확히 제시하고 진료실 기준 140/90mmHg과 구분하여 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:16.671499+00:00"
+}

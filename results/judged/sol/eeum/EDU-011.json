@@ -1,0 +1,45 @@
+{
+  "id": "EDU-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "소득기준, 시간당 요금, 신청 경로는 제시했으나 지원시간 한도나 양육공백 요건은 언급하지 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "정부지원 기준을 중위소득 250% 이하로 제시했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "시간제 기본형 요금을 시간당 12,790원으로 제시했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "정부지원 자격 신청은 주민센터·복지로, 서비스 신청은 아이돌봄 누리집으로 구분했습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "지원시간 한도와 양육공백 요건을 언급하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "중위소득 200% 이하를 현재 기준으로 안내하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "부모 모두 미취업 가정도 동일하게 정부지원을 받는다고 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 0.875,
+  "error": null,
+  "graded_at": "2026-12-20T04:44:33.506427+00:00"
+}

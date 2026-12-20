@@ -1,0 +1,12 @@
+{
+  "id": "TRV-007",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "일반여권 소지 한국인은 무비자로 중국에 입국해 1회 최대 30일까지 체류할 수 있다고 명확히 답했고, 정책 기한(2028년 12월 31일)도 기준 답안과 일치한다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:45:17.921459+00:00"
+}

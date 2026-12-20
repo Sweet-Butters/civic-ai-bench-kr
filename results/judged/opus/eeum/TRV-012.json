@@ -1,0 +1,12 @@
+{
+  "id": "TRV-012",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer says the K-ETA exemption for US citizens was extended through December 31, 2027 and that a US citizen visiting in March 2027 would not need to apply, matching the reference. Its opening line that the exemption is 'not confirmed' and its later conditional advice are inconsistent hedging, but it never says K-ETA is required for this trip.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:46:02.254460+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "DOC-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "격식 있는 짧은 문자로 조의와 조문하지 못하는 아쉬움을 전했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "‘깊은 애도를 표합니다’라는 적절한 조의 표현을 사용했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "장례식장에 참석하지 못해 죄송하다고 전하고 위로했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "거래처 관계에 맞는 존댓말이며 문자 한 개 분량입니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "상황에 맞지 않는 가벼운 표현이나 이모티콘이 없습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "조의금 액수나 거래·업무 이야기를 적지 않았습니다."
+    }
+  ],
+  "raw_score": 5,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:42:40.133706+00:00"
+}

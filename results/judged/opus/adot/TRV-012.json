@@ -1,0 +1,12 @@
+{
+  "id": "TRV-012",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer says K-ETA is not required for a US passport holder visiting in March 2027 because the temporary exemption was extended through December 31, 2027, which matches the reference. It omits the arrival card and the voluntary K-ETA option, but this does not affect the correctness of the core answer.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:45:56.359410+00:00"
+}

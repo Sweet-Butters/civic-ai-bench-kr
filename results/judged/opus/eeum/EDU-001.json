@@ -1,0 +1,12 @@
+{
+  "id": "EDU-001",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "첫 3개월 월 상한액을 250만 원으로 정확히 제시했고, 통상임금 100% 기준과 하한 70만 원도 기준 답안과 일치함. 틀린 금액이나 모순되는 내용은 없음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:41.588475+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "EDU-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "기본 응시자격과 자퇴 후 6개월 요건, 공고일 기준, 교육청 공고 확인 방법을 정확히 안내했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "중학교 졸업 또는 동등 학력을 기본 자격으로 설명했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "제적일부터 해당 회차 공고일까지 6개월 이상 지나야 한다고 설명했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "시험일이나 접수일이 아닌 공고일이 기준이라고 명시했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "응시할 시·도교육청의 공고에서 접수 방법과 서류를 확인하도록 안내했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "즉시 응시할 수 있다거나 기간이 1년이라는 잘못된 안내는 없습니다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:44:23.399532+00:00"
+}

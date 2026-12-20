@@ -1,0 +1,12 @@
+{
+  "id": "EDU-002",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 6개월째 월 상한을 부모 각각 450만 원으로 명확히 제시해 기준 답변과 일치하며, 월별 단계(250→250→300→350→400→450)와 생후 18개월 요건도 기준과 부합함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:44.185830+00:00"
+}

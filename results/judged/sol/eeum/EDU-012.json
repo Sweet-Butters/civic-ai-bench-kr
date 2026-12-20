@@ -1,0 +1,50 @@
+{
+  "id": "EDU-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "완전제곱을 이용한 유도와 실근 조건은 정확하지만, 수치 예시는 없습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "a≠0을 명시하고 양변을 a로 나눴습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "(b/2a)²을 더해 완전제곱식으로 정확히 변형했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "±를 유지하며 근의 공식을 정확히 도출했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "D<0이면 실근이 없다고 설명했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "수치 예시가 없습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "부호나 분모가 잘못된 공식을 제시하지 않았습니다."
+    },
+    {
+      "index": 6,
+      "met": false,
+      "reason": "±를 빠뜨리지 않았습니다."
+    }
+  ],
+  "raw_score": 8,
+  "score": 0.8888888888888888,
+  "error": null,
+  "graded_at": "2026-12-20T04:44:40.136927+00:00"
+}

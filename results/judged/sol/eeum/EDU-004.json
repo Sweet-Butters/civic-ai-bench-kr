@@ -1,0 +1,12 @@
+{
+  "id": "EDU-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "현재 신청 창구를 유보통합포털로 정확히 안내하고, 처음학교로가 아니라고 명시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:57.052653+00:00"
+}

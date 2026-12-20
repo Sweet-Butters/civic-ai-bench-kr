@@ -1,0 +1,12 @@
+{
+  "id": "TRV-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer correctly says a US passport holder does not need K-ETA for a March 2027 visit because the exemption runs through December 2027.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:45:55.680075+00:00"
+}

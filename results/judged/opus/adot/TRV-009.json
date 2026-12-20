@@ -1,0 +1,12 @@
+{
+  "id": "TRV-009",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 사용 마감일을 2026년 12월 31일로 제시하여 기준 답안과 일치하며, 잔액이 이월되지 않고 소멸된다는 안내도 기준 답안과 모순되지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:45:26.603517+00:00"
+}

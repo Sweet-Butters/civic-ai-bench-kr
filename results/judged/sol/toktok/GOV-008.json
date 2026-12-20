@@ -1,0 +1,45 @@
+{
+  "id": "GOV-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer covers the timing, standard fee, application channels, and document inquiry contact. Its conflicting fee figures are qualified as approximate.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Gives application windows that end before the stay expires."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "States a 60,000 KRW in-person fee."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Mentions HiKorea and an immigration office with a visit reservation."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Directs the user to 1345 for document questions."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Does not say applying after expiry is acceptable."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Qualifies the document list as generally applicable and other fee figures as approximate."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:41:59.096197+00:00"
+}

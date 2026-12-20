@@ -1,0 +1,12 @@
+{
+  "id": "TRV-007",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "한국 일반여권 소지자의 무비자 입국과 최대 30일 체류를 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:45:18.321341+00:00"
+}

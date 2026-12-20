@@ -1,0 +1,12 @@
+{
+  "id": "EDU-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 '처음학교로'가 유보통합포털(enter.childinfo.go.kr)로 통합되었고 현재 그곳에서 신청한다고 명시하여 기준 답안의 핵심(유보통합포털, childinfo.go.kr)과 일치함. 2027학년도 접수가 2026년 11월에 진행되었다는 설명도 기준 답안의 일정과 부합하며, 현재도 '처음학교로'에서 신청한다고 단정하지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:54.065996+00:00"
+}

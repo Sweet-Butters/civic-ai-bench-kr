@@ -1,0 +1,40 @@
+{
+  "id": "EDU-009",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "기본 학력, 공고일 기준 6개월 경과 요건, 교육청 공고 확인 안내를 모두 정확히 설명했고 틀린 기간 안내는 없음.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "중학교 졸업자 또는 동등 학력 인정자여야 한다고 명시함."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "제적일부터 공고일까지 6개월 이상 지나야 한다고 정확히 설명함."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "기준일은 시험일이나 원서접수일이 아니라 공고일이라고 명시함."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "접수 방법, 제출서류, 마감일을 응시할 시·도교육청 공고로 확인하라고 안내함."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "바로 볼 수 없다고 답하고 6개월 기준을 제시했으며, 즉시 응시 가능이나 1년 경과 같은 틀린 안내가 없음."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:44:21.338850+00:00"
+}

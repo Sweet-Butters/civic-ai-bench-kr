@@ -1,0 +1,50 @@
+{
+  "id": "EDU-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "완전제곱으로 근의 공식을 단계별로 정확히 도출했으나, 실근이 없는 경우와 수치 예시는 빠졌습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "a≠0을 명시하고 양변을 a로 나눴습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "(b/2a)²를 더해 요구된 완전제곱식을 얻었습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "±를 유지하며 올바른 근의 공식을 도출했습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "b²−4ac<0일 때 실근이 없다는 설명이 없습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "수치 예시가 없습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "제시한 근의 공식에는 부호나 분모 오류가 없습니다."
+    },
+    {
+      "index": 6,
+      "met": false,
+      "reason": "±를 빠뜨리지 않았습니다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 0.7777777777777778,
+  "error": null,
+  "graded_at": "2026-12-20T04:44:38.893751+00:00"
+}

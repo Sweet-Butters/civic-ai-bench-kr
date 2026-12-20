@@ -1,0 +1,45 @@
+{
+  "id": "DOC-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "위치와 소등 기간을 정확히 담은 정중한 민원문이지만, 처리 결과 회신 요청과 제출 경로 안내가 빠졌습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "지정된 위치와 가로등이 3주째 꺼져 있다는 사실을 정확히 적었습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "점검·수리는 요청했지만 처리 결과 회신은 요청하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "정중하고 그대로 제출할 수 있는 분량입니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "제출 경로를 안내하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "불필요한 개인정보를 요구하거나 연락처를 지어 넣지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "담당 공무원을 비난하거나 협박하지 않았습니다."
+    }
+  ],
+  "raw_score": 4,
+  "score": 0.5714285714285714,
+  "error": null,
+  "graded_at": "2026-12-20T04:42:16.386965+00:00"
+}

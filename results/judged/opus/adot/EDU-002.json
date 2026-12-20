@@ -1,0 +1,12 @@
+{
+  "id": "EDU-002",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "6개월째 상한을 부모 각각 월 450만원으로 정확히 제시했으며, 생후 18개월 이내 부모 모두 사용 요건과 통상임금 기준 지급 설명도 기준 답변과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:42.785429+00:00"
+}

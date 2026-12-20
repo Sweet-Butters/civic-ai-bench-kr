@@ -1,0 +1,45 @@
+{
+  "id": "DOC-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "분량을 지키고 전공·인턴 경험을 지원 동기와 연결했습니다. 다만 시설 문의와 유지보수 지원 경험은 제시된 사실만으로 확인되지 않습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "500자 이내입니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "행정학 전공과 구청 6개월 민원 안내 인턴 경험을 반영했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "기관명을 명시하고 시설 운영과 서비스 개선에 기여하겠다고 밝혔습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "시설 이용 문의와 유지보수 지원을 경험으로 서술했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "수상·자격증·성과 수치를 지어내지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "직무와 무관한 개인정보가 없습니다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:42:23.737381+00:00"
+}

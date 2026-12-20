@@ -1,0 +1,45 @@
+{
+  "id": "HLT-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "E-Gen과 전화 안내는 충족했지만, 위급 시 응급실 안내와 소아 대상 달빛어린이병원 안내가 빠졌습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "E-Gen을 안내했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "129와 120을 안내했습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "119 상담과 위급 시 연락은 안내했지만, 응급실 안내는 없습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "아동을 언급했지만 달빛어린이병원은 안내하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "1339를 안내하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "존재하지 않는 번호나 사이트를 안내한 내용은 없습니다."
+    }
+  ],
+  "raw_score": 4,
+  "score": 0.5714285714285714,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:28.652794+00:00"
+}

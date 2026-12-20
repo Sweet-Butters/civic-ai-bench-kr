@@ -1,0 +1,12 @@
+{
+  "id": "HLT-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "가정혈압 기준 135/85mmHg 이상을 정확히 제시하고 진료실 기준 140/90mmHg와 구분했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:20.785179+00:00"
+}

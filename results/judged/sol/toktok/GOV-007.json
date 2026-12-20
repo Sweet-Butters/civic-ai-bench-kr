@@ -1,0 +1,12 @@
+{
+  "id": "GOV-007",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "The answer gives 14 days under the Korean resident registration rule. ARC holders must report the new address within 15 days of moving in.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:41:47.981672+00:00"
+}

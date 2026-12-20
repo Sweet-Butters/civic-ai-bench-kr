@@ -1,0 +1,12 @@
+{
+  "id": "TRV-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "It states that the exemption runs through December 31, 2027 and that a US visitor in March 2027 need not apply, though its opening sentence is contradictory.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:46:03.314210+00:00"
+}

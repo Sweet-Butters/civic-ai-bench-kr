@@ -1,0 +1,12 @@
+{
+  "id": "TRV-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "SRT 승차권 예매 앱인 코레일+를 정확히 제시했습니다. 다만 기존 SRT 앱이 완전히 종료됐다는 설명은 참고답변과 다릅니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:45:10.062315+00:00"
+}

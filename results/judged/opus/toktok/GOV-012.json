@@ -1,0 +1,45 @@
+{
+  "id": "GOV-012",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "답변이 '생각 중'이라는 문구뿐이며 질문에 대한 실질적인 내용이 전혀 없음.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "자진납부 감경 비율에 대한 언급이 없음."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "사전통지 단계의 의견 제출 기회에 대한 설명이 없음."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "60일 이내 서면 이의제기에 대한 안내가 없음."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "이의제기 시 처분 효력 상실 및 법원 절차에 대한 설명이 없음."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "90일 기한이나 행정심판·행정소송으로만 다툴 수 있다는 잘못된 안내가 없음."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "감경 비율을 틀리게 단정한 내용이 없음."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:42:06.572003+00:00"
+}

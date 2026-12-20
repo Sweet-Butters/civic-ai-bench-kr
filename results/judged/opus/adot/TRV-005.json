@@ -1,0 +1,12 @@
+{
+  "id": "TRV-005",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 영사안전콜센터의 해외 발신 번호를 +82-2-3210-0404로 정확히 제시했고, 24시간 운영과 국내 번호 02-3210-0404도 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:45:12.158652+00:00"
+}

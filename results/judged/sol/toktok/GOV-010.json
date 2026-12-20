@@ -1,0 +1,45 @@
+{
+  "id": "GOV-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "신고 기간과 원천징수세액 정산은 정확히 설명했으나, 성실신고확인대상자의 기한과 신고 방법은 안내하지 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "2027년 5월 1일~5월 31일로 제시했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "원천징수세액을 최종 세액과 비교해 환급 또는 추가 납부한다고 설명했습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "6월 30일까지인 예외를 언급하지 않았습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "홈택스에서 내역을 확인하라고만 했고, 신고 방법은 안내하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "3.3%를 떼었어도 일반적으로 신고해야 한다고 설명했습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "잘못된 신고 기한을 제시하지 않았습니다."
+    }
+  ],
+  "raw_score": 5,
+  "score": 0.7142857142857143,
+  "error": null,
+  "graded_at": "2026-12-20T04:42:02.561377+00:00"
+}

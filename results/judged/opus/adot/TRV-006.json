@@ -1,0 +1,12 @@
+{
+  "id": "TRV-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "3단계를 '출국권고'로 제시해 허용 답안과 일치하며, 체류자 출국 권고 및 여행 예정자 취소·연기 권고라는 의미도 기준 답안과 부합함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:45:12.955297+00:00"
+}

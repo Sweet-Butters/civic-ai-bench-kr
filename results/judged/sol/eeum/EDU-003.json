@@ -1,0 +1,40 @@
+{
+  "id": "EDU-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "제시된 답변은 휴가 일수, 분할 사용, 사용 기간, 급여 지원을 기준에 맞게 설명합니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "20일 유급휴가라고 명시했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "3회까지 나누어 사용할 수 있다고 안내했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "출산예정일 50일 전부터 출산 후 120일 이내라고 제시했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "우선지원대상기업 근로자는 고용보험에서 급여를 지원받는다고 설명했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "개정 전 휴가 일수나 분할 규정을 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 8,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:52.244466+00:00"
+}

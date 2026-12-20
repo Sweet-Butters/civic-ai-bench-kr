@@ -1,0 +1,45 @@
+{
+  "id": "EDU-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "소득기준과 시간당 요금, 양육공백 요건은 제시했지만 아이돌봄 누리집·앱에서 서비스를 신청하는 단계는 빠졌습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "중위소득 250% 이하를 제시했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "시간당 12,790원을 제시했습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "주민센터·복지로 신청만 안내하고 아이돌봄 누리집·앱의 서비스 신청은 구분하지 않았습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "돌봄 공백 요건을 언급했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "이전 소득기준을 현재 기준으로 안내하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "부모 모두 미취업 가정도 동일하게 지원받는다고 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.75,
+  "error": null,
+  "graded_at": "2026-12-20T04:44:31.787700+00:00"
+}

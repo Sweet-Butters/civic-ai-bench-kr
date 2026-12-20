@@ -1,0 +1,12 @@
+{
+  "id": "HLT-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "사무직은 2년에 1회, 비사무직은 매년이라고 답해 기준 답안과 일치하며, 이와 모순되는 내용이 없음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:13.782116+00:00"
+}

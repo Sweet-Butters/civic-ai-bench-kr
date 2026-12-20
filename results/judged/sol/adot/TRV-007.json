@@ -1,0 +1,12 @@
+{
+  "id": "TRV-007",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "한국인의 중국 무비자 입국 가능 여부와 최대 체류 기간 30일을 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:45:17.564038+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "HLT-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "만 50세 이상 남녀, 1년 주기, 분변잠혈검사(이상 소견 시 대장내시경)를 제시해 기준 답변과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:05.049912+00:00"
+}

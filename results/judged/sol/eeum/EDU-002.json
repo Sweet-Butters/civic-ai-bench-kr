@@ -1,0 +1,12 @@
+{
+  "id": "EDU-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "부모 각각의 6개월째 월 상한을 450만 원으로 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:46.183895+00:00"
+}

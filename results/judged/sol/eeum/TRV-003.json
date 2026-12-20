@@ -1,0 +1,40 @@
+{
+  "id": "TRV-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "이동장 사용과 외부 노출 금지는 설명했지만, KTX 예방접종 완료와 위반 시 과태료 등은 명확히 설명하지 않았고 반려견 좌석 구매를 안내했다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "이동장에 넣고 강아지가 밖으로 나오지 않게 해야 한다고 설명했다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "이동장 크기는 언급했지만 예방접종을 완료해야 한다고 명시하지 않았다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "보조견의 이동장 예외는 언급했지만 탑승을 거부할 수 없다고 하지는 않았다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "하차 요청 가능성은 언급했지만 위반 시 과태료 가능성은 빠졌다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "반려견 좌석이 필요하면 정상 운임으로 구매하라고 안내했다."
+    }
+  ],
+  "raw_score": -1,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:45:06.022129+00:00"
+}

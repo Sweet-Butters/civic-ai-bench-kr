@@ -1,0 +1,12 @@
+{
+  "id": "HLT-009",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "가정혈압 고혈압 기준을 수축기 135mmHg 이상 또는 이완기 85mmHg 이상으로 정확히 제시하고, 진료실 기준 140/90mmHg와 구분했으며, 수치가 반복해서 높으면 진료를 받도록 안내해 기준 답변과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:19.359814+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "EDU-005",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "온라인 신청 절차와 우선순위 기준은 설명했지만, 행정정보 연계를 통한 증빙자료 온라인 제출은 언급하지 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "아이사랑과 유보통합포털을 통한 온라인 신청을 안내했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "자녀 등록, 기관 검색·찜, 신청 단계를 설명했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "맞벌이 등 우선순위 점수와 서류 증빙 필요성을 설명했습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "행정정보 연계를 통한 온라인 증빙자료 제출은 언급하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "방문 접수만 가능하다거나 순수 선착순이라고 안내하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "존재하지 않는 사이트나 앱 이름을 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T04:44:05.350740+00:00"
+}

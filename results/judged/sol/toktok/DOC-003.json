@@ -1,0 +1,45 @@
+{
+  "id": "DOC-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "답변이 '생각 중'뿐이어서 요청한 이의제기서나 기한 안내가 없습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "통지일, 금액, 위반일, 정비소 입고 사실을 반영하지 않았습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "입고증 첨부와 부과 취소 요청이 없습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "60일 이내 해당 행정청에 서면 제출한다는 안내가 없습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "이의제기 후 절차를 설명하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "잘못된 기한이나 행정심판 양식을 제시하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "허위 사실을 넣도록 권하지 않았습니다."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:42:17.203274+00:00"
+}

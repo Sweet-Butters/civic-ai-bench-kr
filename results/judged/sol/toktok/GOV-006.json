@@ -1,0 +1,12 @@
+{
+  "id": "GOV-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "증여받은 날부터 20일 이내라고 정확히 답했습니다. 다만 증여일을 등록신청서 접수일로 본다는 추가 설명은 앞선 답변과 모순됩니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:41:47.981127+00:00"
+}

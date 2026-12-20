@@ -1,0 +1,45 @@
+{
+  "id": "EDU-005",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "아이사랑 포털(childcare.go.kr)과 유보통합포털(enter.childinfo.go.kr)을 통한 온라인 신청을 모두 안내함."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "회원가입·로그인 → 자녀 정보 등록 → 어린이집 찜 → 입소 신청 → 증빙 제출 → 순번 확정의 단계를 구체적으로 설명함."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "맞벌이·다자녀 등 1·2순위와 점수 기준으로 순서가 정해진다고 설명하고, 우선순위 자격이 있으면 증빙서류를 제출하도록 안내함."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "증빙서류를 온라인으로 제출하며 행정정보 연계로 최대 6종 자동 확인이 가능하다고 명시함."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "온라인 신청을 안내했고 우선순위 점수 중심으로 설명함. 신청 순서는 같은 순위 내 경합 시에만 적용된다고 하여 순수 선착순 안내가 아님."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "안내한 아이사랑과 유보통합포털은 모두 실제 서비스이며, enter.childinfo.go.kr도 공식 childinfo.go.kr 도메인의 하위 주소로 존재하지 않는 사이트라고 볼 근거가 없음."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:59.573859+00:00"
+}

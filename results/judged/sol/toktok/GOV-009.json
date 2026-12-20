@@ -1,0 +1,45 @@
+{
+  "id": "GOV-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "대리 발급 요건과 매수자 정보는 맞지만, 수수료를 잘못 안내했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "위임장과 위임자·대리인 양쪽 신분증을 안내했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "매수자의 성명·주소·주민등록번호를 안내했습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "통당 600원이 아닌 1,600원이라고 했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "대리인은 17세 이상이어야 한다고 했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "부동산 매도용을 인터넷으로 전자발급할 수 있다고 안내하지는 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "가족관계증명서만으로 발급할 수 있다고 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T04:41:58.355056+00:00"
+}

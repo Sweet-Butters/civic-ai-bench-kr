@@ -1,0 +1,40 @@
+{
+  "id": "EDU-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "자퇴 후 6개월 요건과 공고일 기준, 교육청 공고 확인은 안내했지만 기본 학력 요건은 빠졌습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "중학교 졸업 또는 동등 학력 요건을 설명하지 않았습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "제적일부터 공고일까지 6개월이 지나야 한다고 설명했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "6개월의 기준을 공고일로 명시했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "시·도교육청 홈페이지에서 공고와 접수 일정을 확인하라고 안내했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "자퇴 직후 응시 가능하거나 1년 경과가 필요하다고 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 5,
+  "score": 0.7142857142857143,
+  "error": null,
+  "graded_at": "2026-12-20T04:44:21.835349+00:00"
+}

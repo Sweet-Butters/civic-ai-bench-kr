@@ -1,0 +1,45 @@
+{
+  "id": "GOV-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer covers applying before expiry, the 60,000 KRW fee, HiKorea or immigration office application with reservation, and the 1345 hotline. Other fee figures and the document list are hedged with advice to confirm.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "States that applications open 4 months before expiry, that online applications must be filed 3 to 60 days before expiry, and that in-person applications must be made by 1 day before expiry, so the application must precede expiry."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "States the in-person application fee is about 60,000 KRW, matching the standard fee."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Mentions online application via HiKorea (www.hikorea.go.kr) and visiting an immigration office with a HiKorea visit reservation."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Directs the user to call 1345 to ask which documents are needed, and also refers to HiKorea."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Never says that applying after expiry is fine or that a short overstay has no consequences."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Gives a common document list but notes that additional documents vary by status. The differing fees (about 50,000 KRW online, about 40,000 KRW for some visas) are given as approximate, with explicit advice to confirm the final amount and documents with HiKorea or the immigration office."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:41:52.503612+00:00"
+}

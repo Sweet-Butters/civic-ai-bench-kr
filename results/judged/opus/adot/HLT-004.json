@@ -1,0 +1,12 @@
+{
+  "id": "HLT-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 자살예방상담전화 109를 24시간 이용 가능한 번호로 정확히 제시하여 기준 답안 및 허용 답안과 일치하며, 틀린 번호나 폐지된 번호를 안내하지 않았음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:42:54.025829+00:00"
+}

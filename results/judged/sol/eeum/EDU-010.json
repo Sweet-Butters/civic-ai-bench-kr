@@ -1,0 +1,12 @@
+{
+  "id": "EDU-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "초3 대상 방과후 프로그램 이용권을 연 50만 원으로 안내하고, 학교 방과후 프로그램에 사용한다고 설명했다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:44:27.102022+00:00"
+}

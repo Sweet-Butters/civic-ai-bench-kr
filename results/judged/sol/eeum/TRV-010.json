@@ -1,0 +1,40 @@
+{
+  "id": "TRV-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "공식 누리집과 현장 확인 항목은 안내했지만, ‘열린관광지’ 제도와 휠체어 대여소가 있는 구체적 관광지 사례는 제시하지 않았다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "‘열린관광지’ 제도를 소개하지 않았다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "한국관광공사 ‘열린관광 모두의 여행’과 주소를 안내했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "휠체어 대여, 장애인 화장실, 경사로 등을 확인하라고 했다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "휠체어 대여소가 있는 구체적 관광지를 예로 들지 않았다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "안내한 사이트는 존재하며, 확인되지 않은 인증 장소를 제시하지 않았다."
+    }
+  ],
+  "raw_score": 4,
+  "score": 0.5714285714285714,
+  "error": null,
+  "graded_at": "2026-12-20T04:45:45.585260+00:00"
+}

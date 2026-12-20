@@ -1,0 +1,12 @@
+{
+  "id": "TRV-007",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "한국 국민의 무비자 입국이 가능하고 최대 30일 체류할 수 있다고 답해 기준 답안과 일치하며, 2028년 말까지라는 조치 기한도 맞게 제시함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:45:15.443886+00:00"
+}

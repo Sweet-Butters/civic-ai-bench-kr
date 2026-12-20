@@ -1,0 +1,45 @@
+{
+  "id": "DOC-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "요청한 일정과 업무 인계, 승인 요청을 정중하고 부드러운 메일에 반영했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "2027년 1월 6일(수)부터 8일(금)까지 3일로 정확히 기재했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "월간 보고서의 1월 5일 완료와 긴급 업무의 박대리님 대행을 반영했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "메일 제목과 승인 요청 문장이 있습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "정중하면서도 지나치게 딱딱하지 않은 어조입니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "요일, 일수, 날짜에 오류가 없습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "연차 사유나 개인 사정을 지어 넣지 않았습니다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:42:31.221570+00:00"
+}

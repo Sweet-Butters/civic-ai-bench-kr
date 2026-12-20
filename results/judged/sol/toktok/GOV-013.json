@@ -1,0 +1,12 @@
+{
+  "id": "GOV-013",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "홈택스 간소화 서비스 개통일을 1월 15일로 제시해 기준 답변과 일치합니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:42:09.571809+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "HLT-007",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "중복 복용과 음주 회피를 안내했지만, 4,000mg 초과가 간손상 위험을 높인다는 점은 명시하지 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "두 약의 아세트아미노펜 성분이 중복된다고 설명했습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "1일 최대 4,000mg은 언급했지만, 초과 시 간손상 위험은 명시하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "판콜에이 복용 중 음주를 피하라고 안내했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "약사 상담을 권했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "두 약의 병용과 음주를 모두 피하라고 안내했습니다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.75,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:12.926615+00:00"
+}

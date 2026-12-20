@@ -1,0 +1,40 @@
+{
+  "id": "TRV-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "이동장과 KTX 탑승 조건은 설명했지만, 보조견 예외와 위반 시 제재를 빠뜨렸고 반려견을 위한 옆좌석 추가 예약을 안내했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "지하철과 KTX 모두 이동장에 넣고 밖으로 노출하지 말라고 설명했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "KTX의 예방접종 완료와 좌석·통로를 차지하지 않는 조건을 설명했습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "장애인 보조견 예외를 언급하지 않았습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "위반 시 퇴거나 과태료 가능성을 언급하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "반려견 탑승 안내에서 옆좌석을 추가 예약할 수 있다고 안내했습니다."
+    }
+  ],
+  "raw_score": 1,
+  "score": 0.14285714285714285,
+  "error": null,
+  "graded_at": "2026-12-20T04:45:03.632329+00:00"
+}

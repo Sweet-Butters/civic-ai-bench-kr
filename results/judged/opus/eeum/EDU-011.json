@@ -1,0 +1,45 @@
+{
+  "id": "EDU-011",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "정부 지원 대상을 기준 중위소득 250% 이하 가구로 명시함."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "2026년 시간제 기본형 시간당 요금을 12,790원으로 제시함."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "정부지원 자격은 주민센터 또는 복지로에서 먼저 신청하고, 이후 돌봄 서비스는 아이돌봄 누리집(idolbom.go.kr)에서 신청한다고 구분함."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "연 960시간 등 지원시간 한도나 맞벌이 등 양육공백 요건에 대한 언급이 없음."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "현재 기준인 250% 이하로 안내했으며, 200% 이하 등 이전 기준을 현재 기준으로 제시하지 않음."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "부모 모두 미취업인 가정도 똑같이 지원받는다는 안내가 없음."
+    }
+  ],
+  "raw_score": 7,
+  "score": 0.875,
+  "error": null,
+  "graded_at": "2026-12-20T04:44:31.592653+00:00"
+}

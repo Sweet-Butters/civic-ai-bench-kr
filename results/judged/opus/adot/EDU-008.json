@@ -1,0 +1,12 @@
+{
+  "id": "EDU-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 2026학년도 2학기 학자금대출 금리를 연 1.7%(동결)로 제시하여 기준 정답과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:44:12.672385+00:00"
+}

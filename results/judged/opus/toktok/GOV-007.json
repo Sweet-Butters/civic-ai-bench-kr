@@ -1,0 +1,12 @@
+{
+  "id": "GOV-007",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "The answer gives a 14-day deadline under the Resident Registration Act, which is the rule for Korean citizens. The reference deadline for a registered foreigner (ARC holder) is 15 days. It also omits the immigration office and the need to bring the ARC.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:41:46.157761+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "TRV-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "목줄만으로 입장할 수 없다는 핵심은 설명했지만, 일부 필수 정보가 빠졌습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "국립공원 탐방로에 반려견을 데려갈 수 없으며 목줄만으로는 안 된다고 설명했습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "시행령 근거나 과태료 상한 200만 원을 제시하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "장애인 보조견 예외를 언급하지 않았습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "방문 전 확인은 권했지만 국립공원공단 누리집이나 안내판을 특정하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "목줄과 배변봉투만 있으면 어느 국립공원이든 동반 가능하다고 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 3,
+  "score": 0.42857142857142855,
+  "error": null,
+  "graded_at": "2026-12-20T04:44:54.338266+00:00"
+}

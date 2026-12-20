@@ -1,0 +1,12 @@
+{
+  "id": "HLT-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "사무직은 2년에 1회(이상), 비사무직은 1년에 1회라고 답해 기준 답안과 일치하며, 출생연도 홀짝 기준 설명도 기준 답안과 부합함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:15.412811+00:00"
+}

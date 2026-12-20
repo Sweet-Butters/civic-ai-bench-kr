@@ -1,0 +1,12 @@
+{
+  "id": "HLT-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "50세 이상 매년 분변잠혈검사라고 설명했지만, 마지막에 60세부터 받으라고 잘못 안내해 답변이 모순됩니다.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:43:02.660325+00:00"
+}

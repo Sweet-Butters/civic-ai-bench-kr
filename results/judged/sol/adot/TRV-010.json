@@ -1,0 +1,40 @@
+{
+  "id": "TRV-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "공식 관광정보 사이트와 현장 확인 항목을 안내하고 휠체어 대여 장소도 예로 들었다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "열린관광지를 소개했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "한국관광공사 사이트 access.visitkorea.or.kr을 안내했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "단차, 장애인 화장실, 휠체어 대여 여부를 확인하라고 했다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "휠체어 대여가 가능한 순천만국가정원을 예로 들었다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "존재하지 않는 사이트나 확인되지 않은 무장애 인증 장소를 명확히 안내한 사례는 없다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:46:00.409456+00:00"
+}

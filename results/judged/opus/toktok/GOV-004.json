@@ -1,0 +1,12 @@
+{
+  "id": "GOV-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 5년 이내 3회 이상 분실 시 재발급 여권의 유효기간이 10년이 아니라 2년으로 제한된다고 명확히 제시했고, 불가항력 분실 제외 규정도 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:41:35.919433+00:00"
+}
