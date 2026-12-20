@@ -2,15 +2,32 @@
   "id": "TRV-001",
   "service": "eeum",
   "question": "I'm planning to visit Gyeongbokgung Palace next week. Is it closed on any day of the week?",
-  "answer_text": "Gyeongbokgung Palace is closed on Tuesdays. The place listing shows its regular opening hours as 09:00–17:00 on Mon, Wed, Thu, Fri, Sat, Sun, and several visitor accounts also note that it is closed every Tuesday. \n출처 4건\n\nFor a visit next week, check the official site for the exact date and any temporary changes, since operating schedules can vary. If your planned day falls on a Tuesday, you would need to choose another day or adjust the plan. ",
-  "sources": [],
-  "started_at": "2026-12-20T04:21:35.166Z",
-  "finished_at": "2026-12-20T04:21:43.969Z",
-  "latency_s": 7.7,
+  "answer_text": "Gyeongbokgung Palace is closed on Tuesdays as its regular day off. If your visit falls on a Tuesday, you would need to go on another day to avoid a wasted trip. \n출처 2건\n\nA few practical points for next week:\n\nOperating hours in winter (November–February): generally 09:00–17:00, with last entry earlier than closing time. \n출처 2건\nHoliday exception: if Tuesday is a public holiday or substitute holiday, the palace may open that Tuesday and close on the next non-holiday instead. \nAdmission: adult admission is around 3,000 KRW, and wearing a hanbok is commonly noted as a way to enter for free. \n출처 2건\n\nSince hours and any temporary changes can vary, it is safest to confirm the exact date and time on the palace or Royal Heritage site before you go. \n\n30m",
+  "sources": [
+    {
+      "url": "https://search.daum.net/search?w=tot&q=%EA%B2%BD%EB%B3%B5%EA%B6%81&rtmaxcoll=L7T%2CMOU%2CGG2%2CGG3&DA=MOI",
+      "title": "다음 검색 경복궁"
+    },
+    {
+      "url": "https://m.blog.naver.com/moonlog732/224479580283",
+      "title": "문로그의 별별리뷰 2026.11.16 [서울 단풍구경] 경복궁 국립고궁박물관 옆 장엄한 은행나무 (26.11.14 방문)"
+    },
+    {
+      "url": "https://m.blog.naver.com/dailytopick/224461224883",
+      "title": "오늘뭐지 2026.11.03 경복궁 단풍, 화요일은 쉬는 날이라 수요일부터 가야 헛걸음 안 해요"
+    },
+    {
+      "url": "https://m.blog.naver.com/daily_checklog/224472921772",
+      "title": "생활 속 꿀팁 정리노트 2026.11.11 궁궐 무료입장 11월 15일까지! 경복궁·창덕궁·종묘·조선왕릉 관람료와 휴관일 정리"
+    }
+  ],
+  "started_at": "2026-12-20T04:40:57.520Z",
+  "finished_at": "2026-12-20T04:41:12.810Z",
+  "latency_s": 9,
   "tool_info": {
     "chat_url": null,
     "dismissed_dialog_before": true,
     "screenshots": 3
   },
-  "error": "action_flow"
+  "error": null
 }

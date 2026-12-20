@@ -1,0 +1,26 @@
+{
+  "id": "LIF-011",
+  "service": "liner",
+  "question": "Is there a phone number I can call to ask about visas and living in Korea, in English?",
+  "answer_text": "Here's the main number for visa and living-in-Korea inquiries in English:\nImmigration Contact Center (HiKorea) — 1345\n- 📞 From inside Korea: Dial 1345 (no area code needed)\n- 📞 From overseas: +82-1345\n- 🌐 Languages: 20 languages including English\n- ⏰ Hours: Weekdays 09:00–22:00\n- After 18:00, English, Korean, and Chinese are available\n- 📋 Services: Visa status inquiry, immigration office locations & hours, foreigner registration, and daily life information for foreign residents\nTo reach a live representative, dial 1345, follow the ARS prompts, select your language, then press *.\nThere's also a 24/7 support line for daily-life and crisis issues:\nDanuri Call Center — 1577-1366\n- 13 languages, 24 hours a day, 365 days a year\nFor quick reference:\n- Visa/immigration matters → 1345\n- Labor/employment issues (unpaid wages, etc.) → 1350 (Ministry of Employment and Labor)\n- Daily-life crises / counseling → 1577-1366 (Danuri, 24/7)\nAll numbers can be dialed directly without an area code from within Korea[1][2].",
+  "sources": [
+    {
+      "url": "https://www.seogu.go.kr/eng/sub04_05.do",
+      "title": "Immigration Contact Center > Travel Guide >"
+    },
+    {
+      "url": "https://lacha.co.kr/korea-guide/en/korea-foreigner-labor-help/",
+      "title": "Labor & Residency Problems in Korea: Where to Get Help — A Complete Guide to Official Support Hotlines for Foreigners"
+    }
+  ],
+  "started_at": "2026-12-20T05:04:24.570Z",
+  "finished_at": "2026-12-20T05:04:51.497Z",
+  "latency_s": 19.6,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "frame_url": null,
+    "screenshots": 3
+  },
+  "error": null
+}

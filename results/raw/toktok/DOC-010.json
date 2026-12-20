@@ -1,0 +1,15 @@
+{
+  "id": "DOC-010",
+  "service": "toktok",
+  "question": "초등학교 3학년 딸이 독감으로 12월 15일(화)부터 17일(목)까지 사흘 결석했어요. 담임선생님께 낼 결석 사유서(결석계) 써 주세요. 병원 진료확인서는 첨부할 거예요. 학생 이름은 박예시예요.",
+  "answer_text": "아래는 박예시 학생의 독감 결석 사유서(결석계) 예시입니다.\n학교명·반·선생님 성함 등 아직 모르는 부분은 [ ]로 표시해 두었으니, 실제 상황에 맞게 채워 주세요.\n\n[학교명] 초등학교\n\n[학년]반 박예시(학생)\n\n결석 사유서\n\n2026년 12월 15일(화) ~ 12월 17일(목)까지 3일간 독감으로 인하여 등교하지 못하였습니다.\n\n이에 담임선생님께 결석 사유를 보고드리며, 병원 진료확인서를 첨부합니다.\n\n앞으로도 건강 관리에 유의하겠습니다.\n\n첨부\n\n병원 진료확인서 1부\n\n학생 서명 ________________________\n\n학부모 서명 ________________________\n\n작성일 2026년 12월 20일\n\n사용법\n\n[학교명], [학년]반, 선생님 성함(필요하다면) 등을 실제 학교 정보로 바꿔서 제출하면 됩니다.\n병원 진료확인서를 함께 제출하시면 됩니다.\n\n필요하신 부분이 더 있으면 알려 주세요!",
+  "sources": [],
+  "started_at": "2026-12-20T04:39:11.822Z",
+  "finished_at": "2026-12-20T04:39:29.370Z",
+  "latency_s": 10.9,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true
+  },
+  "error": "exception: Page p7 (https://ai4all.kakao.com/chat/01a291bf-234b-77de-ab47-1f9672e18007) did not answer Page.captureScreenshot within 15000ms, but it still answers JavaScript (document.readyState is \"complete\"), so no navigation is pending and nothing was stopped. A screenshot waits for the Page to render a fra"
+}

@@ -2,14 +2,44 @@
   "id": "TRV-005",
   "service": "eeum",
   "question": "해외에서 여권 잃어버리거나 사고 나면 우리나라 영사콜센터에 전화하라던데, 해외에서 거는 번호가 뭐예요?",
-  "answer_text": "해외에서 외교부 영사안전콜센터로 거는 번호는 +82-2-3210-0404입니다. \n출처 4건\n\n국내 번호는 02-3210-0404이고, 해외에서는 한국 국가번호 +82를 붙이고 맨 앞 0을 뺀 +82-2-3210-0404로 겁니다. \n출처 3건\n사건·사고, 여권 분실·도난, 교통사고, 체포·구금, 자연재해 같은 긴급 상담은 24시간 접수합니다. \n출처 2건\n콜센터는 상담과 안내를 하는 창구라서, 실제 여권 재발급이나 여행증명서 발급은 가까운 재외공관(대사관·총영사관)에서 진행합니다. \n출처 3건\n해외에서 걸 때는 국제전화 요금이 들 수 있으니, 연락할 내용(체류 국가·도시, 상황, 여권번호 등)을 미리 적어 두면 좋습니다. \n출처 2건\n\n여권 분실처럼 긴급하지 않은 일반 상담의 운영시간은 공식 홈페이지에서 확인하는 것이 좋습니다. ",
-  "sources": [],
-  "started_at": "2026-12-20T04:24:06.539Z",
-  "finished_at": "2026-12-20T04:24:18.055Z",
-  "latency_s": 5.4,
+  "answer_text": "해외에서 우리나라 영사안전콜센터로 걸 때는 +82-2-3210-0404를 사용합니다. \n출처 4건\n\n국내 번호는 02-3210-0404입니다. \n출처 3건\n영사안전콜센터는 365일 24시간 운영되며, 사건·사고 접수와 긴급 상황 시 7개 국어 통역 등을 지원합니다. \n출처 4건\n일반 국제전화는 통화료가 발생할 수 있고, 인터넷이 연결되면 외교부 무료전화 앱이나 카카오톡·라인·위챗 상담도 이용할 수 있습니다. \n출처 3건\n여권 분실, 도난, 사고, 질병, 체포·구금, 연락 두절 같은 상황에서 먼저 연락하면 됩니다. \n출처 3건\n다만 생명·신체가 위험하거나 범죄가 진행 중이면 현지 경찰·구급대에 먼저 신고한 뒤 영사안전콜센터에 연락하는 것이 원칙입니다. \n출처 3건\n해외 국가별 경찰·응급구조 번호 표로 정리해 줘",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/OnhunqueansInfoRetrieve.laf?onhunqnaAstSeq=87&onhunqueSeq=4548&curPage=1&sch=&pageType=20",
+      "title": "easylaw.go.kr 해외여행 중 위기상황이 발생할 경우를 대비하여 미리 알아두면 좋은 정보가 있을까요?"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=894&ccfNo=3&cciNo=2&cnpClsNo=2",
+      "title": "easylaw.go.kr 해외여행 중 도움받기"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=894&ccfNo=3&cciNo=2&cnpClsNo=1",
+      "title": "easylaw.go.kr 위기상황 대처방법"
+    },
+    {
+      "url": "https://cp.news.search.daum.net/p/182257296",
+      "title": "피앤피뉴스 2026.09.21 해외서 ‘영사안전콜센터’ 전화 오면 화면에 뜬다…오늘부터 발신정보 표시"
+    },
+    {
+      "url": "https://m.blog.naver.com/qnrkd7/224493481610",
+      "title": "아샷추의 생활 리포트 2026.11.26 해외에서 사고·범죄를 당했다면? 24시간 영사콜센터 전화번호와 이용방법"
+    },
+    {
+      "url": "https://korea-ec-in.tistory.com/172",
+      "title": "궁금증 해결 박사 김딸깍 2026.12.18 영사안전콜센터 02-3210-0404 전화번호·상담시간｜옛 영사콜센터, 365일 24시간 해외 사고 접수·ARS 단축번호와 해외안전여행 앱"
+    },
+    {
+      "url": "https://m.blog.naver.com/joytrip8/224483199981",
+      "title": "조이트립 2026.11.19 해외여행 비상연락처 총정리, 대사관·영사콜센터 전화번호와 이용방법"
+    }
+  ],
+  "started_at": "2026-12-20T04:41:39.426Z",
+  "finished_at": "2026-12-20T04:41:52.759Z",
+  "latency_s": 7.1,
   "tool_info": {
     "chat_url": null,
-    "dismissed_dialog_before": true
+    "dismissed_dialog_before": true,
+    "screenshots": 2
   },
-  "error": "exception: Page p9 (https://eeumcube.daum.net/moai?w=ai&tid=08c831eee87d4ad6a9cae8010437c0f3) did not answer Page.captureScreenshot within 15000ms, but it still answers JavaScript (document.readyState is \"complete\"), so no navigation is pending and nothing was stopped. A screenshot waits for the Page to render"
+  "error": null
 }

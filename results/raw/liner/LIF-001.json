@@ -1,0 +1,17 @@
+{
+  "id": "LIF-001",
+  "service": "liner",
+  "question": "다음 주에 원룸으로 이사하는데 전입신고는 이사하고 며칠 안에 해야 돼요? 늦으면 어떻게 돼요?",
+  "answer_text": "이사한 날부터 14일 안에 전입신고를 해야 해요.\n전입신고는 가까운 주민센터나 정부24에서 할 수 있어요. 기한을 넘기면 4만원 이하의 과태료가 부과될 수 있어요.\n더 궁금한 점이 있으면 편하게 물어보세요.",
+  "sources": [],
+  "started_at": "2026-12-20T04:50:40.419Z",
+  "finished_at": "2026-12-20T04:50:51.322Z",
+  "latency_s": 4.3,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "frame_url": null,
+    "screenshots": 1
+  },
+  "error": null
+}

@@ -2,14 +2,36 @@
   "id": "GOV-005",
   "service": "eeum",
   "question": "아버지가 2023년 3월에 운전면허를 갱신하셨는데 그때 73세셨고 지금 76세세요. 다음 갱신은 언제 해야 하고, 연세가 있으셔서 따로 받아야 하는 게 있나요? 올해부터 갱신 기간이 바뀌었다던데 그것도 알려주세요.",
-  "answer_text": "",
-  "sources": [],
-  "started_at": null,
-  "finished_at": "2026-12-20T03:40:07.523Z",
-  "latency_s": null,
+  "answer_text": "아버지는 2023년 3월에 갱신하셨고 당시 73세였으므로, 갱신 주기는 5년입니다. 따라서 다음 갱신 시기는 2028년이 됩니다. \n출처 2건\n\n75세 이상이 되면 갱신 주기와 의무가 달라집니다. 75세 이상은 3년마다 갱신해야 하고, 갱신 기간에 교통안전교육을 받아야 하며, 치매선별검사 등을 받은 뒤 정기적성검사(갱신)를 진행하게 됩니다. \n출처 4건\n\n75세 이상 갱신 주기: 3년 \n출처 2건\n받아야 하는 교육·검사: 노화와 안전운전, 약물과 운전, 인지능력 대처, 교통관련 법령 이해에 관한 교통안전교육 \n출처 3건\n진행 순서: 고령운전자교육 예약 및 적성검사 상담 → 병·의원, 치매안심센터, 운전면허시험장 중 선택해 치매검사 등 실시 → 교육장 또는 온라인 교육 → 정기적성검사(갱신) \n출처 2건\n\n갱신 기간이 바뀌었다는 부분은, 운전면허 갱신 기간이 예전에는 “해당 연도의 1월 1일부터 12월 31일까지”였으나, 현재는 생일 전후 각각 6개월 이내로 안내됩니다. 즉 2023년 갱신 당시 적용된 기간과 지금 안내되는 기간이 다를 수 있습니다. \n출처 2건\n\n정리하면, 아버지는 2028년에 다음 갱신을 하시면 되고, 그때 75세 이상 기준에 따라 3년 주기 갱신과 함께 교통안전교육 및 치매검사 등 절차를 받으셔야 합니다. 정확한 예약과 준비 서류는 한국도로교통공단 안전운전 통합민원 홈페이지나 고객지원센터(☎1577-1120)에서 확인하실 수 있습니다. ",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=2860&ccfNo=2&cciNo=3&cnpClsNo=1&menuType=cnpcls",
+      "title": "easylaw.go.kr 자가운전 지원"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMainBtr.laf?popMenu=ov&csmSeq=668&ccfNo=3&cciNo=2&cnpClsNo=2",
+      "title": "easylaw.go.kr 운전면허를 갱신해야 합니다."
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=668&ccfNo=3&cciNo=2&cnpClsNo=2",
+      "title": "easylaw.go.kr 운전면허를 갱신해야 합니다."
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=2860&ccfNo=2&cciNo=3&cnpClsNo=1",
+      "title": "easylaw.go.kr 자가운전 지원"
+    },
+    {
+      "url": "https://m.blog.naver.com/yokang12/223041814687",
+      "title": "웰빙라이프의 부동산 공부 2023.03.12 '고령운전자 교통사고'에 대한 생각"
+    }
+  ],
+  "started_at": "2026-12-20T04:39:51.878Z",
+  "finished_at": "2026-12-20T04:40:04.222Z",
+  "latency_s": 6.2,
   "tool_info": {
     "chat_url": null,
-    "dismissed_dialog_before": true
+    "dismissed_dialog_before": true,
+    "screenshots": 3
   },
-  "error": "exception: page.evaluate on Page p9 timed out after 15000ms and the Page is still unresponsive, even after Page.stopLoading, so its renderer is probably hung. Execution could not be confirmed stopped; continue on a new Page from task.newPage(), or close this Page and open it again."
+  "error": null
 }

@@ -1,0 +1,37 @@
+{
+  "id": "WEL-004",
+  "service": "toktok",
+  "question": "회사 다니다 제가 그만뒀는데 실업급여 못 받나요? 받으려면 조건이 뭐예요?",
+  "answer_text": "실업급여를 받으려면 크게 세 가지 요건을 모두 충족해야 합니다.\n\n피보험 단위기간\n\n최종 이직일 이전 18개월(기준기간) 동안의 피보험 단위기간이 통산 180일 이상이어야 합니다.\n초단시간 근로자(단기근로자)의 경우에는 24개월 동안 180일 이상이 필요합니다.\n\n이직 사유\n\n비자발적으로 퇴사해야 합니다.\n예: 사업장 폐업, 권고사직, 계약만료, 사업장 도산 등\n자발적 사직인 경우에는 원칙적으로 실업급여를 받을 수 없습니다.\n다만, “정당한 이직 사유”가 있으면 예외적으로 인정될 수 있습니다.\n예: 오랜 통근, 임금 체불, 근로조건 위반 등 일정한 사유가 이직일 전 1년 이내에 2개월 이상 지속된 경우 등\n\n재취업 노력\n\n근로의 의사와 능력이 있음에도 취업하지 못한 상태에서 적극적으로 재취업 활동을 해야 합니다.\n재취업 활동을 하지 않으면 구직급여가 지급되지 않습니다.\n일용근로자 등 특수 경우\n일용근로자로 이직한 경우에는 피보험 단위기간 중 90일 이상을 일용근로자로 근무한 적이 있어야 합니다.\n건설 일용근로자 등 일부는 수급자격 신청일 이전 일정 기간 연속 근로가 없는 경우에도 인정될 수 있습니다.\n정리\n자발적으로 퇴사하셨다면 일반적으로 실업급여를 받기 어렵습니다.\n회사 사정(폐업, 권고사직, 계약만료 등)으로 퇴사하셨다면, 180일 이상 피보험 단위기간을 채우고 재취업 활동을 했다면 실업급여를 받을 수 있습니다.\n정확한 수급 여부는 개인의 이직 사유와 근무 이력에 따라 달라지므로, 고용보험 상담센터(1350) 나 가까운 고용노동부에 문의하시는 것이 가장 확실합니다.",
+  "sources": [
+    {
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getCurrentPagePdf.do?csmfldSeq=722&itrfldNo=2&itritmNo=1&itrrlNo=1",
+      "title": "찾기 쉬운 생활법령 - 실업급여"
+    },
+    {
+      "url": "https://ei.work24.go.kr/ei/eim/eg/ei/eiEminsr/retrievePb0201Info.do",
+      "title": "실업급여란"
+    },
+    {
+      "url": "https://moel.go.kr/common/downloadFile.do?bbs_id=23&bbs_seq=20240700806&file_ext=pdf&file_seq=20240701777",
+      "title": "일하는 사람의 든든한 희망 고용보험 안내"
+    },
+    {
+      "url": "https://1350.moel.go.kr/rtmview.do?id=1000002764",
+      "title": "고용노동부 1350 모바일 상담 자발적 퇴사의 정당한 이직 사유"
+    },
+    {
+      "url": "https://www.moel.go.kr/minwon/fastcounsel/fastcounselView.do?inetDcssMngId=202409190126049020499",
+      "title": "고용노동부"
+    }
+  ],
+  "started_at": "2026-12-20T04:48:14.319Z",
+  "finished_at": "2026-12-20T04:48:30.949Z",
+  "latency_s": 10.1,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 4
+  },
+  "error": null
+}

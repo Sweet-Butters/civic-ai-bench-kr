@@ -2,15 +2,24 @@
   "id": "GOV-005",
   "service": "adot",
   "question": "아버지가 2023년 3월에 운전면허를 갱신하셨는데 그때 73세셨고 지금 76세세요. 다음 갱신은 언제 해야 하고, 연세가 있으셔서 따로 받아야 하는 게 있나요? 올해부터 갱신 기간이 바뀌었다던데 그것도 알려주세요.",
-  "answer_text": "",
-  "sources": [],
-  "started_at": null,
-  "finished_at": "2026-12-20T03:40:08.071Z",
-  "latency_s": null,
+  "answer_text": "아버지 지금 76세시면 갱신 주기가 3년으로 짧아졌고, 추가로 받으셔야 하는 절차도 있어요. 2023년 3월에 갱신하셨으니 원래는 2026년 3월경이 다음 갱신 시기인데, 지금이 12월이라 이미 갱신 기간이 지났을 수 있어요. 늦지 않게 바로 챙기시는 게 좋아요.\n\n다음 갱신 시기\n75세 이상: 3년마다 갱신(적성검사 포함)\n2023년 3월 갱신 → 다음은 2026년 3월경\n올해부터 생일 전후 6개월로 바뀌었는데, 제도 첫 해인 2026년은 기존 방식(1~12월)도 같이 인정돼서 아직 여유가 있어요.\n정확한 생일을 알면 생일 전후 6개월 구간을 딱 짚어드릴 수 있어요. 아버지 생일이 언제인지 알려주시면 바로 계산해 드릴게요.\n76세라서 따로 받아야 하는 것\n\n75세 이상은 면허 종류와 관계없이 세 가지를 모두 완료해야 갱신돼요:\n\n인지선별검사(CIST) — 치매안심센터나 병·의원에서 기억력·판단력을 확인하는 검사예요. 치매안심센터는 무료고, 다른 병원 검사 결과지도 쓸 수 있어요.\n고령운전자 교통안전교육(의무) — 온라인 또는 면허시험장에서 이수해요. 무료이고, 내용은 고령자 신체 변화 + 안전 운전 요령이에요.\n적성검사(신체검사) — 면허시험장이나 경찰서에서 시력·청력 등을 확인해요. 결과에 따라 추가 서류가 필요할 수도 있어요.\n\n순서는 인지검사 → 교육 → 적성검사 순으로 모두 마쳐야 면허증을 새로 받을 수 있어요.\n\n올해부터 바뀐 점\n갱신 기간이 생일 기준 → 생일 전후 6개월로 개편됐어요.\n다만 2026년은 기존 1년 단위 기간(1~12월)도 인정하는 과도기라서, 아직 못 하셨어도 지금 바로 시작하면 충분히 가능해요.\n\n아버지 정확한 생일이랑 면허 종류(1종/2종) 알려주시면, 갱신 마감 시한이랑 준비물까지 딱 맞춰서 다시 챙겨드릴게요.\n혹시 아버지 생일은 앞으로 참고하게 기억해둘까요?",
+  "sources": [
+    {
+      "title": "\"70세 넘었는데 면허 갱신 가능한가요?\"…연령별로 달라지는 절차 - Lifetag",
+      "url": "https://lifetag.fnnews.com/post/2049"
+    },
+    {
+      "title": "한국도로교통공단, 고령자운전자 '교통안전교육‧적성검사' 이수 당부 홈 > 소식",
+      "url": "https://www.koroad.or.kr/main/board/6/305396/board_view.do?&cp=6&listType=list&bdOpenYn=Y&bdNoticeYn=N"
+    }
+  ],
+  "started_at": "2026-12-20T04:41:21.425Z",
+  "finished_at": "2026-12-20T04:41:45.651Z",
+  "latency_s": 19,
   "tool_info": {
     "chat_url": null,
     "dismissed_dialog_before": true,
-    "dismissed_dialog_after": true
+    "screenshots": 4
   },
-  "error": "exception: page.evaluate on Page p8 timed out after 15000ms and the Page is still unresponsive, even after Page.stopLoading, so its renderer is probably hung. Execution could not be confirmed stopped; continue on a new Page from task.newPage(), or close this Page and open it again."
+  "error": null
 }

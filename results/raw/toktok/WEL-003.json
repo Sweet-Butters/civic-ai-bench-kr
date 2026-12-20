@@ -1,0 +1,37 @@
+{
+  "id": "WEL-003",
+  "service": "toktok",
+  "question": "올해 퇴사했는데 실업급여 하루 최소 금액이 얼마야? 하루 8시간 일했어",
+  "answer_text": "2026년 기준으로, 하루 8시간 근무한 사람의 실업급여(구직급여) 하루 최소 금액은 66,048원입니다.\n\n실업급여는 보통 이직 전 평균임금의 60%를 기준으로 산정합니다.\n다만 계산된 금액이 법으로 정한 하한액보다 적으면 하한액인 66,048원을 받게 됩니다.\n같은 해 8시간 기준 상한액은 68,100원입니다.\n\n따라서 하루 8시간 일했다면, 평균임금의 60%가 66,048원보다 적을 경우에도 하루 66,048원을 받을 수 있습니다.\n정확한 지급액은 이직 전 평균임금과 고용보험 가입기간 등에 따라 달라질 수 있습니다.",
+  "sources": [
+    {
+      "url": "https://1350.moel.go.kr/rtmview.do?id=1000329198",
+      "title": ":: 고용노동부 모바일페이지 고객센터 ::"
+    },
+    {
+      "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20260201644&bbs_seq=20260200945&bbs_id=23&file_ext=pdf",
+      "title": "고용보험 안내"
+    },
+    {
+      "url": "https://www.moel.go.kr/common/downloadFile.do?bbs_id=23&bbs_seq=20260200945&file_ext=pdf&file_seq=20260201644",
+      "title": "고용보험 안내 - 고용노동부"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/FileDownload.do?flType=epub&onhunqnaYn=N&csmfldSeq=722",
+      "title": "실업급여"
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/LsiJoLinkP.do?lsNm=%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95",
+      "title": "고용보험법 > 법령 > 본문 | 국가법령정보센터"
+    }
+  ],
+  "started_at": "2026-12-20T04:46:19.723Z",
+  "finished_at": "2026-12-20T04:46:36.546Z",
+  "latency_s": 10.5,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

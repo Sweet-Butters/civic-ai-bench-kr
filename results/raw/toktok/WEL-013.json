@@ -1,0 +1,16 @@
+{
+  "id": "WEL-013",
+  "service": "toktok",
+  "question": "기초연금 받을 수 있는지 복지로 모의계산 해보라는데 소득인정액은 어떻게 계산돼요? 저는 월급 200만 원, 국민연금 30만 원 받아요",
+  "answer_text": "생각 중",
+  "sources": [],
+  "started_at": "2026-12-20T05:03:29.390Z",
+  "finished_at": "2026-12-20T05:03:44.545Z",
+  "latency_s": 8.8,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

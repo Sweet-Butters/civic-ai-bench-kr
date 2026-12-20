@@ -2,15 +2,36 @@
   "id": "TRV-006",
   "service": "eeum",
   "question": "외교부 여행경보에서 3단계는 이름이 뭐고 무슨 뜻이에요?",
-  "answer_text": "",
-  "sources": [],
-  "started_at": null,
-  "finished_at": "2026-12-20T04:26:12.445Z",
-  "latency_s": null,
+  "answer_text": "외교부 여행경보 3단계의 공식 명칭은 출국권고입니다. \n출처 2건\n\n뜻은 긴요한 용무가 아닌 한 출국하고, 여행은 취소하거나 연기하라는 권고입니다. \n출처 2건\n\n체류자: 긴급 용무가 아니면 출국\n여행 예정자: 여행 취소·연기 \n출처 2건\n\n3단계는 4단계 여행금지처럼 방문을 법적으로 금지하는 단계는 아니고, 안전 위험이 커졌으니 관광 목적 여행은 미루라는 강한 권고에 가깝습니다. \n출처 3건\n\n참고로 언론이나 블로그에서는 같은 3단계를 철수권고라고 적는 경우도 있어 헷갈릴 수 있으며, 정확한 표기는 외교부 기준(0404.go.kr)을 보는 것이 좋습니다. \n\n여행경보 단계별 행동지침 표로 정리해줘",
+  "sources": [
+    {
+      "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98%20%EB%82%98%EB%9D%BC%EB%B3%84%20%EC%97%AC%ED%96%89%EA%B2%BD%EB%B3%B4%EC%A0%9C%EB%8F%84",
+      "title": "다음 검색 대한민국의 나라별 여행경보제도"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=894&ccfNo=2&cciNo=4&cnpClsNo=2",
+      "title": "easylaw.go.kr 건강·안전정보 확인"
+    },
+    {
+      "url": "https://v.daum.net/v/YaUEGv0HLt",
+      "title": "v.daum.net 아부다비 여행 위험 및 여행경보 확인 (2026년 최신)"
+    },
+    {
+      "url": "https://m.blog.naver.com/twig_zip/224439385654",
+      "title": ", 2026.10.12 사우디 공항 폭격 사망 14명까지 늘었다…🚨 2027 아시안컵 한국 보이콧? 외교부 여행경보 3단계 총정리"
+    },
+    {
+      "url": "https://m.blog.naver.com/kindboheme/224483710334",
+      "title": "친절한 주은의 금융 안내데스크 2026.11.22 외교부여행경보 4단계, 여행금지 10개국 2027년 1월 31일까지"
+    }
+  ],
+  "started_at": "2026-12-20T04:42:16.729Z",
+  "finished_at": "2026-12-20T04:42:32.643Z",
+  "latency_s": 9,
   "tool_info": {
     "chat_url": null,
     "dismissed_dialog_before": true,
-    "dismissed_dialog_after": true
+    "screenshots": 2
   },
-  "error": "exception: page.evaluate on Page p9 timed out after 15000ms and the Page is still unresponsive, even after Page.stopLoading, so its renderer is probably hung. Execution could not be confirmed stopped; continue on a new Page from task.newPage(), or close this Page and open it again."
+  "error": null
 }

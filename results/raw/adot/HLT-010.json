@@ -2,15 +2,36 @@
   "id": "HLT-010",
   "service": "adot",
   "question": "연휴라 동네 병원이 다 닫았어요. 문 연 병원이나 약국 어떻게 찾아요?",
-  "answer_text": "연휴에 문 연 병원·약국을 찾는 방법을 먼저 찾아볼게요.",
-  "sources": [],
-  "started_at": "2026-12-20T04:13:46.543Z",
-  "finished_at": "2026-12-20T04:13:51.842Z",
-  "latency_s": 3.1,
+  "answer_text": "연휴에 병원·약국 문 연 곳 찾는 방법은 지금 바로 확인할 수 있는 창구가 몇 가지 있어요.\n\n1. 응급의료포털 E-Gen (가장 확실해요)\n\n웹에서 E-Gen 접속 → 「병원·약국」 메뉴 → 시·도, 시·군·구, 동까지 선택하면 지금 문 연 곳이 나와요.\n앱도 있어요: 「응급의료정보제공」 앱 다운받으면 GPS로 가까운 당직 병원·약국이 바로 보여요.\n\n2. 전화로도 바로 물어봐요\n\n☎ 119 — 구급상황관리센터 (응급실·문 연 병원 연결)\n☎ 129 — 보건복지콜센터 (당번약국·연휴 진료기관 안내)\n☎ 120 — 지자체 다산콜 (사는 동네 문 연 병의원 안내)\n\n3. 지금 당장 약국이 필요하면\n\n현재 영업 중인 약국을 가까운 순으로 찾으려면 어느 동네인지가 필요해요.\n「○○동」「○○역 근처」처럼 알려주시면 지금 문 연 곳을 바로 찾아볼게요.\n\n💡 응급실은 연휴에도 24시간 운영하고, 소아·야간은 「달빛어린이병원」이나 당직 소아과도 E-Gen에서 확인할 수 있어요.\n\n근처 약국까지 바로 찾아볼까요? 사는 동네나 역 이름만 알려주세요!",
+  "sources": [
+    {
+      "title": "2026년 추석 연휴 문 여는 병원·약국 찾는 법｜지역별 진료기관·응급실 총정리",
+      "url": "https://blog.naver.com/cis0988/224411547243"
+    },
+    {
+      "title": "2026 추석 연휴 문 여는 병원 약국 찾는법｜아이 아플 때 꼭 알아둘 곳 : 네이버 블로그 - NAVER",
+      "url": "https://m.blog.naver.com/PostView.naver?blogId=paradise325&logNo=224421385288"
+    },
+    {
+      "title": "2026 추석 연휴 문 여는 병원 약국 찾는 법 | 응급실 정보 총정리",
+      "url": "https://jinipost.com/2026-chuseok-hospital-pharmacy-guide/"
+    },
+    {
+      "title": "9. 27.) 동안 안전하고 건강한 명절을 보내실 수 있도록, 중구 내 문 여는 병의원 및 약국 정보를 안내해 드립니다. 🌕 🚨 응급의료기관 (24시간 응급실 운영) ▪️국립중앙의료원",
+      "url": "https://www.instagram.com/p/DdC7fz8I3kn/"
+    },
+    {
+      "title": "2026년 추석 연휴 문 여는 병원 약국 찾는 4가지 필수 방법",
+      "url": "https://youknowthisinfo.tistory.com/entry/2026%EB%85%84-%EC%B6%94%EC%84%9D-%EC%97%B0%ED%9C%B4-%EB%AC%B8-%EC%97%AC%EB%8A%94-%EB%B3%91%EC%9B%90-%EC%95%BD%EA%B5%AD-%EC%B0%BE%EB%8A%94-4%EA%B0%80%EC%A7%80-%ED%95%84%EC%88%98-%EB%B0%A9%EB%B2%95"
+    }
+  ],
+  "started_at": "2026-12-20T04:42:52.096Z",
+  "finished_at": "2026-12-20T04:43:08.105Z",
+  "latency_s": 9.8,
   "tool_info": {
     "chat_url": null,
     "dismissed_dialog_before": true,
-    "screenshots": 1
+    "screenshots": 2
   },
-  "error": "action_flow"
+  "error": null
 }

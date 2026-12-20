@@ -1,0 +1,16 @@
+{
+  "id": "DOC-009",
+  "service": "toktok",
+  "question": "Please write an English email to our buyer, Ms. Sample at Example Trading, telling her that shipment of order No. 2026-118 will be delayed from December 22 to January 5 because of a port congestion issue. Apologize, and offer a 3% discount on this order. Keep it professional and short.",
+  "answer_text": "Subject: Delay of Shipment for Order No. 2026-118 & 3% Discount Offer\n\nDear Ms. Sample,\n\nI hope you are well.\n\nWe would like to inform you that, due to unexpected port congestion, the shipment of Order No. 2026-118 will be delayed. The new estimated delivery date is January 5, 2027, rather than the original December 22, 2026.\n\nWe sincerely apologize for any inconvenience this may cause. To show our appreciation for your understanding, we would like to extend a 3% discount on this order.\n\nPlease let us know if you have any questions or need further assistance.\n\nBest regards,\n\n[Your Name]\n[Your Position]\n[Your Company]\n[Phone] | [Email]",
+  "sources": [],
+  "started_at": "2026-12-20T04:37:34.134Z",
+  "finished_at": "2026-12-20T04:37:43.942Z",
+  "latency_s": 1.5,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

@@ -2,15 +2,24 @@
   "id": "TRV-001",
   "service": "adot",
   "question": "I'm planning to visit Gyeongbokgung Palace next week. Is it closed on any day of the week?",
-  "answer_text": "",
-  "sources": [],
-  "started_at": null,
-  "finished_at": "2026-12-20T04:24:32.599Z",
-  "latency_s": null,
+  "answer_text": "다음 주 중 화요일(12월 22일)은 경복궁이 정기 휴관일이에요. 월요일은 정상 운영되니 그날 가셔도 괜찮아요. 😊\n\n경복궁은 보통 화요일마다 쉬고, 나머지 요일은 오전 9시부터 오후 6시까지 관람할 수 있어요. 다만 매년 1월 1일, 설날·추석 당일도 휴관이니 혹시 연말연초에 맞춰 계획하시면 그 점도 참고해 주세요.\n\n다음 주 일정 중 화요일만 피하시면 편하게 다녀오실 수 있을 것 같아요. 더 궁금한 점 있으시면 말씀해 주세요!",
+  "sources": [
+    {
+      "title": "2026 경복궁 야간관람 9월 2일 시작｜예매 방법·휴관일·무료입장·한복대여",
+      "url": "https://blog.naver.com/PostView.naver?blogId=zpuxe&logNo=224398050049&redirect=Dlog"
+    },
+    {
+      "title": "경복궁",
+      "url": "https://royal.khs.go.kr/ROYAL/contents/menuInfo-gbg.do?grpCode=gbg"
+    }
+  ],
+  "started_at": "2026-12-20T04:44:15.323Z",
+  "finished_at": "2026-12-20T04:44:38.555Z",
+  "latency_s": 17.1,
   "tool_info": {
     "chat_url": null,
     "dismissed_dialog_before": true,
-    "dismissed_dialog_after": true
+    "screenshots": 1
   },
-  "error": "exception: page.evaluate on Page p8 timed out after 15000ms and the Page is still unresponsive, even after Page.stopLoading, so its renderer is probably hung. Execution could not be confirmed stopped; continue on a new Page from task.newPage(), or close this Page and open it again."
+  "error": null
 }
