@@ -1,5 +1,6 @@
 """Replace names listed in collect/.redact_names (local, untracked) in collected answers."""
 import glob
+import re
 from pathlib import Path
 
 names_file = Path(__file__).with_name(".redact_names")
@@ -9,5 +10,6 @@ for f in glob.glob("results/raw/*/*.json"):
     t = s
     for n in names:
         t = t.replace(n, "[이름 가림]")
+    t = re.sub(r'"(chat_url|frame_url)": "[^"]*"', r'"\1": null', t)
     if t != s:
         open(f, "w", encoding="utf-8").write(t)
