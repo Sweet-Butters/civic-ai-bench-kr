@@ -1,0 +1,45 @@
+{
+  "id": "EDU-005",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "아이사랑 온라인 신청과 신청 절차, 우선순위 및 증빙 필요성을 설명했다. 행정정보 연계를 통한 온라인 증빙 제출은 명시하지 않았다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "아이사랑 포털을 통한 온라인 신청을 안내했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "아동 등록, 어린이집 검색, 입소대기 신청 순서를 설명했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "맞벌이 등 우선순위 점수와 관련 서류 확인을 설명했다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "자격의 자동 연계는 언급했지만 증빙서류의 온라인 제출은 안내하지 않았다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "주민센터 방문만 가능하거나 순수 선착순이라고 안내하지 않았다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "존재하지 않는 사이트나 앱 이름을 안내하지 않았다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T06:52:25.078401+00:00"
+}

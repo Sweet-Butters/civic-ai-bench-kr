@@ -1,0 +1,12 @@
+{
+  "id": "WEL-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "2026년 기준 어린이집 이용 시 현금 차액을 월 41만 6천 원으로 정확히 제시했다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:52:07.575474+00:00"
+}

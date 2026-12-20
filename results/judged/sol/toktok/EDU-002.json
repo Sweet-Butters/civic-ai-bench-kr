@@ -1,0 +1,12 @@
+{
+  "id": "EDU-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "6개월째 월 상한을 부모 각각 450만 원으로 정확히 제시했다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:52:18.383947+00:00"
+}

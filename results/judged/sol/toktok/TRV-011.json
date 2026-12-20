@@ -1,0 +1,40 @@
+{
+  "id": "TRV-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "공공 출처와 출발 전 재확인 방법을 안내하지 않았다. 제시한 축제 일정과 장소는 확인되는 정보와 일치한다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "‘대한민국 구석구석’을 명시하지 않았다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "문화체육관광부 등 공공 출처를 안내하지 않았다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "출발 전 개최 지자체에 일정을 재확인하라고 안내하지 않았다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "날씨나 교통 확인 사항을 덧붙이지 않았다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "제시한 일정과 장소는 [공주 축제 정보](https://app.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=15ebe04e-d5b7-4b9f-8072-ff5b14d4cc61)와 [부산 축제 정보](https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=3576410)에 부합한다."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:52:43.023261+00:00"
+}

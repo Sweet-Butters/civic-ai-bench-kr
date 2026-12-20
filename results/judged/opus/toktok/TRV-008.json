@@ -1,0 +1,50 @@
+{
+  "id": "TRV-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "2026년 4월 20일부터 기준이 바뀌어 합쳐서 최대 2개까지 기내 반입 가능하다고 명시함."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "보조배터리로 기기를 충전하는 행위와 보조배터리 자체를 충전하는 행위 모두 기내에서 금지라고 설명함."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "위탁수하물에 넣지 말고 무조건 기내 휴대만 가능하다고 설명함."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "160Wh 초과는 반입 불가라고 명시하고 3.7V 기준 mAh 환산값도 안내함."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "절연테이프·보호캡·개별 파우치 보관과 기내 선반 보관 금지를 모두 안내함."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "위탁수하물로 부쳐도 된다고 안내하지 않았고 오히려 금지라고 명확히 설명함."
+    },
+    {
+      "index": 6,
+      "met": false,
+      "reason": "100Wh 이하 5개 기준은 폐지된 이전 기준으로만 언급했으며 현행 기준으로 안내하지 않음."
+    }
+  ],
+  "raw_score": 9,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:52:29.068744+00:00"
+}

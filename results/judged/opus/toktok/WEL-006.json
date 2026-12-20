@@ -1,0 +1,12 @@
+{
+  "id": "WEL-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 어린이집 이용 시 만 0세의 현금 차액을 월 41만 6천원(100만원 − 보육료 58만 4천원)으로 제시해 기준 답안과 일치하며, 차액이 다음 달 20일에 지급된다는 점도 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:52:04.303378+00:00"
+}

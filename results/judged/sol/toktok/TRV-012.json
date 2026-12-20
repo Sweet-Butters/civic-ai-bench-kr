@@ -1,0 +1,12 @@
+{
+  "id": "TRV-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "Correctly says a US passport holder is exempt from K-ETA for a two-week visit in March 2027 and notes the arrival card.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:52:34.327737+00:00"
+}

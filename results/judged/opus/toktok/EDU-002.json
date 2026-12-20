@@ -1,0 +1,12 @@
+{
+  "id": "EDU-002",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "6개월째 상한을 450만원으로 명확히 제시했고, 월별 단계(250→300→350→400→450)와 생후 18개월 요건도 기준 답변과 일치한다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:52:15.556754+00:00"
+}

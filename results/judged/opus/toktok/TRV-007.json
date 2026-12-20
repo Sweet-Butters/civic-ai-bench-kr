@@ -1,0 +1,12 @@
+{
+  "id": "TRV-007",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "일반여권 한국인은 무비자로 30일 이내 체류 가능하며 2028년 12월 31일까지 시행되는 한시적 일방 조치라고 답해 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:52:24.682424+00:00"
+}

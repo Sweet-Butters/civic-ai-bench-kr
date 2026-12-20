@@ -1,0 +1,50 @@
+{
+  "id": "TRV-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "답변이 개수·용량 제한과 주요 안전 수칙을 설명하며, 이전 기준은 현행 기준으로 제시하지 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "2026년 4월 20일부터 1인당 최대 2개라고 설명했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "기내에서 보조배터리 충전과 사용이 금지된다고 설명했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "위탁수하물에 넣을 수 없고 기내에 직접 휴대해야 한다고 설명했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "160Wh 초과 제품은 반입할 수 없다고 설명했습니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "단자 절연·개별 포장과 기내 선반 보관 금지를 안내했습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "위탁수하물로 부쳐도 된다고 안내하지 않았습니다."
+    },
+    {
+      "index": 6,
+      "met": false,
+      "reason": "100Wh 이하 5개는 폐지된 이전 기준으로 명시했습니다."
+    }
+  ],
+  "raw_score": 9,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:52:32.622399+00:00"
+}
