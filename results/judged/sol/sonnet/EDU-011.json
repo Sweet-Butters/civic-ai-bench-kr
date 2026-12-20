@@ -1,0 +1,45 @@
+{
+  "id": "EDU-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "소득 상한과 시간당 요금은 정확하지만, 정부지원 신청과 서비스 신청 경로를 구분하지 않았고 지원시간 한도나 양육공백 요건도 언급하지 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "2026년 기준 중위소득 250% 이하라고 제시했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "시간당 요금 12,790원을 제시했습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "홈페이지와 주민센터를 함께 신청 경로로 제시해 정부지원 판정과 서비스 신청을 구분하지 않았습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "연간 지원시간 한도나 양육공백 요건을 언급하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "200% 이하는 과거 기준으로만 언급했습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "부모 모두 미취업인 가정의 정부지원에 대해 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 5,
+  "score": 0.625,
+  "error": null,
+  "graded_at": "2026-12-20T04:26:05.521892+00:00"
+}

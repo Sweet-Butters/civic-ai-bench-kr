@@ -1,0 +1,50 @@
+{
+  "id": "EDU-012",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "완전제곱식을 이용한 유도 과정이 정확하고 ±와 실근 조건도 다루었으나, 구체적인 수치 예로 확인하는 부분이 없음.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "a≠0을 명시하고 양변을 a로 나누는 단계를 제시함."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "b²/4a²를 양변에 더해 (x+b/2a)²=(b²-4ac)/4a²로 정확히 변형함."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "제곱근에서 ± 두 경우를 모두 남기고 x=(-b±√(b²-4ac))/2a를 정확히 도출함."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "판별식 b²-4ac가 음수면 실근이 없다고 언급함."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "구체적인 수치 예를 통한 확인이 없음."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "제시된 공식에 부호나 분모 오류가 없음."
+    },
+    {
+      "index": 6,
+      "met": false,
+      "reason": "±를 빠뜨리지 않고 두 근을 모두 도출함."
+    }
+  ],
+  "raw_score": 8,
+  "score": 0.8888888888888888,
+  "error": null,
+  "graded_at": "2026-12-20T04:26:12.152644+00:00"
+}

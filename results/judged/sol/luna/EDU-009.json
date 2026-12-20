@@ -1,0 +1,40 @@
+{
+  "id": "EDU-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "기본 응시자격과 자퇴 후 6개월 기준, 공고일 기준 및 공고문 확인을 정확히 안내했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "중학교 졸업 또는 동등 학력을 명시했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "자퇴 처리일부터 해당 시험 공고일까지 6개월 이상이라고 설명했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "시험일이 아닌 공고일이 기준이라고 명시했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "시·도교육청 공고에서 접수 일정과 서류를 확인하도록 안내했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "자퇴 직후 응시 가능 또는 잘못된 대기 기간을 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:56.070780+00:00"
+}

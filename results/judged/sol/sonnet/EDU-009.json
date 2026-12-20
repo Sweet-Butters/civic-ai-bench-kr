@@ -1,0 +1,40 @@
+{
+  "id": "EDU-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "중졸 학력과 교육청 공고 확인은 안내했지만, 자퇴 후 6개월 요건을 부정해 핵심 응시 조건을 잘못 설명했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "중학교 졸업 또는 중졸 검정고시 합격을 응시 자격으로 설명했습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "자퇴일부터 공고일까지 6개월 이상 지나야 한다는 요건을 설명하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "6개월 요건의 기준일이 시험일이 아닌 공고일임을 짚지 않았습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "접수 전 시·도교육청 공고문을 확인하라고 안내했습니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "자퇴 후 기다릴 필요 없이 바로 응시할 수 있다고 잘못 안내했습니다."
+    }
+  ],
+  "raw_score": -1,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:54.484308+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "EDU-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "답변이 2026년 소득기준, 요금, 신청 경로, 지원 요건을 충족하며 감점 항목은 없습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "기준 중위소득 250% 이하를 제시했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "시간제 기본형 요금 12,790원을 제시했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "정부 지원 판정은 주민센터·복지로, 서비스 신청은 아이돌봄 누리집으로 구분했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "연 960시간 한도와 양육 공백 요건을 언급했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "200% 이하를 현행 기준으로 안내하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "부모 모두 미취업 가정도 동일하게 지원받는다고 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 8,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:26:07.481868+00:00"
+}

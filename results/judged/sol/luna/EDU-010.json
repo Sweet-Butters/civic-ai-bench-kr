@@ -1,0 +1,12 @@
+{
+  "id": "EDU-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "초등 3학년의 학교 방과후 프로그램 이용권 지원액을 연간 50만 원으로 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:26:00.272543+00:00"
+}
