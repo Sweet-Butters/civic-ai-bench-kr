@@ -1,0 +1,12 @@
+{
+  "id": "LIF-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "입주와 전입신고를 마친 다음 날부터 대항력이 생긴다고 정확히 답했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:11:25.122602+00:00"
+}

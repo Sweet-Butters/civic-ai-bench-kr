@@ -1,0 +1,12 @@
+{
+  "id": "GOV-007",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer states the address change must be reported within 15 days of moving in, matching the reference, and correctly directs the user to the local community center, 시·군·구 office, or immigration office. It omits bringing the ARC, but this does not contradict the reference.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:31.498460+00:00"
+}

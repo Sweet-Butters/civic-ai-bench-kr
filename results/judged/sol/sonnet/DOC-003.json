@@ -1,0 +1,45 @@
+{
+  "id": "DOC-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "핵심 사실과 서면 제출 기한을 반영한 이의제기서다. 다만 부과처분의 효력 상실을 이의제기가 ‘받아들여지면’ 발생하는 것으로 잘못 설명했다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "통지일, 8만 원, 위반일, 정비소 입고 사실을 반영했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "정비소 입고증 첨부와 부과 취소 요청을 명시했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "수령일부터 60일 이내 부과 행정청에 서면으로 이의제기하도록 안내했다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "부과처분의 효력 상실을 이의제기 시점이 아닌 ‘이의제기가 받아들여지면’으로 설명했다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "기한을 잘못 안내하거나 행정심판 양식으로 작성하지 않았다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "차량 도난 등 허위 사실을 지어내 넣도록 권하지 않았다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 0.875,
+  "error": null,
+  "graded_at": "2026-12-20T04:18:56.159285+00:00"
+}

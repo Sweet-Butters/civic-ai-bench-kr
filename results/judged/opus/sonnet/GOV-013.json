@@ -1,0 +1,12 @@
+{
+  "id": "GOV-013",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 2027년 1월 15일(금)을 개통일로 제시해 기준 답안과 일치함. 예년 일정에 근거한 추정이라고 단서를 달았으나, 제시한 날짜는 하나이며 정확하고 모순되는 날짜를 개통일로 제시하지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:17:58.465711+00:00"
+}

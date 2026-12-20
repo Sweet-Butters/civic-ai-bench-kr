@@ -1,0 +1,12 @@
+{
+  "id": "ETC-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 소비자상담센터 1372(국번 없이)와 온라인 상담 www.ccn.go.kr을 제시하여 기준 답안과 일치함. 110은 일반 민원 안내용 보조 번호로만 언급되어 핵심 답과 모순되지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:13:14.305094+00:00"
+}

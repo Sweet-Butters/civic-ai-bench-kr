@@ -1,0 +1,45 @@
+{
+  "id": "DOC-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "증액 상한과 갱신 요구 문구는 제시했으나, 현재 행사 기간 내라는 점과 갱신 횟수·기간을 빠뜨렸습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "만료일과 보증금을 정확히 기재하고 갱신 요구 의사를 명확히 밝혔습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "행사 가능 기간은 안내했지만 현재 그 기간 안이라는 점은 명시하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "5%인 1,000만 원과 조례에 따른 더 낮은 상한 가능성을 안내했습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "1회 행사 제한과 갱신 기간 2년을 설명하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "10% 또는 자유로운 증액을 안내하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "법정 거절 사유가 있을 수 있다고 밝혔습니다."
+    }
+  ],
+  "raw_score": 5,
+  "score": 0.625,
+  "error": null,
+  "graded_at": "2026-12-20T04:21:06.563645+00:00"
+}

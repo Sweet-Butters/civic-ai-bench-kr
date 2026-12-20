@@ -1,0 +1,12 @@
+{
+  "id": "GOV-007",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "The answer gives a 14-day deadline, but ARC holders must report within 15 days of moving in.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:36.548390+00:00"
+}

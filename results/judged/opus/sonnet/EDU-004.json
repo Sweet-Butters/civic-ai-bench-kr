@@ -1,0 +1,12 @@
+{
+  "id": "EDU-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 '처음학교로'가 아니라 유보통합포털(유치원입학, enter.childinfo.go.kr)에서 신청한다고 명확히 제시하여 기준 답안 및 허용 변형과 일치한다. 2027학년도 모집 시작일(11월 2일)도 기준과 부합하며, 현재도 처음학교로에서 신청한다고 단정하지 않았다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:27.237884+00:00"
+}

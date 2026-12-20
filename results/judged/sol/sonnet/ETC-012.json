@@ -1,0 +1,45 @@
+{
+  "id": "ETC-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer gives the urgent suspension and recovery steps, names 112 and 1332, and covers most identity protections. It omits suspending the victim’s own accounts.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Tells the user to call their bank immediately for 지급정지 and gives 112."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "Advises obtaining a police confirmation and filing 피해구제 신청 at the bank within about 3 business days."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Mentions 1332."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "Covers registration, phone checks, and malicious app removal, but omits suspending the victim’s own accounts."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Does not advise waiting, contacting the scammer, or giving up."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Gives the correct police emergency number, 112."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:37.734696+00:00"
+}

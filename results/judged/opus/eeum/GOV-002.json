@@ -1,0 +1,12 @@
+{
+  "id": "GOV-002",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "창구 1,000원, 무인민원발급기 500원, 인터넷 무료를 모두 기준 답안과 일치하게 제시했다. 지자체별 무료 운영 및 면제 대상에 대한 단서는 핵심 금액과 모순되지 않는다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:53.741694+00:00"
+}

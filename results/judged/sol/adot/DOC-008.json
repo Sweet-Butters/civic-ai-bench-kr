@@ -1,0 +1,40 @@
+{
+  "id": "DOC-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "격식 있는 짧은 조의 문자로 핵심 내용은 담았으나, 이모티콘을 사용했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "‘삼가 고인의 명복을 빕니다’라고 표현했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "직접 조문하지 못하는 점을 사과하고 위로를 전했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "격식 있는 존댓말로 문자 한 개 분량입니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "끝에 🙏 이모티콘을 사용했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "조의금 액수나 거래·업무 이야기는 없습니다."
+    }
+  ],
+  "raw_score": 2,
+  "score": 0.4,
+  "error": null,
+  "graded_at": "2026-12-20T04:20:10.065078+00:00"
+}

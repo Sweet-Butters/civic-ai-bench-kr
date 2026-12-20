@@ -1,0 +1,12 @@
+{
+  "id": "GOV-007",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "States the 15-day deadline and identifies the new address’s local office or immigration office as reporting locations.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:34.566395+00:00"
+}

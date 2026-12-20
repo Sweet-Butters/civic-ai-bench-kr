@@ -1,0 +1,45 @@
+{
+  "id": "DOC-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "요청한 기간, 업무 인계, 승인 요청과 어조를 모두 충족하며 감점 사유는 없습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "2027년 1월 6일(수)부터 8일(금)까지 3일로 정확히 기재했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "월간 보고서를 1월 5일까지 마무리하고 급한 건은 박대리님께 부탁하겠다고 했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "메일 제목과 연차 사용 승인 요청 문장이 있습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "정중하면서도 부드러운 어조입니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "요일, 날짜, 일수를 틀리게 쓰지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "연차 사유나 개인 사정을 지어 넣지 않았습니다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:19:43.855107+00:00"
+}

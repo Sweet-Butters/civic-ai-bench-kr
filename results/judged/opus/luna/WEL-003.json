@@ -1,0 +1,12 @@
+{
+  "id": "WEL-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 2026년 퇴사, 1일 8시간 기준 구직급여 하한액을 66,048원으로 제시해 기준 답안과 일치하며, 계산식(10,320원 × 8시간 × 80%)도 맞다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:21:54.270273+00:00"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "DOC-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "갱신 거절과 보증금 반환 요청은 담았으나, 발신인·수신인 주소가 빈칸이고 우체국 제출 서류를 원본과 등본으로 구분하지 않았다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "성명·계약기간·보증금·목적물 주소는 정확하지만 발신인과 수신인 주소는 빈칸이다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "갱신 거절과 만기일 보증금 전액 반환을 명확히 요청했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "만료 2개월 전까지 통지해야 한다고 안내했다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "총 3통은 맞지만 원본 1통과 등본 2통으로 구분하지 않았다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "미반환 시 임차권등기명령·지급명령·소송을 언급했다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "형사처벌 협박이나 근거 없는 위약금·지연이자율은 없다."
+    },
+    {
+      "index": 6,
+      "met": false,
+      "reason": "제출 총부수와 통지 기한을 틀리게 안내하지 않았다."
+    }
+  ],
+  "raw_score": 5,
+  "score": 0.5555555555555556,
+  "error": null,
+  "graded_at": "2026-12-20T04:18:23.932325+00:00"
+}

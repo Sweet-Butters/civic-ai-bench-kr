@@ -1,0 +1,12 @@
+{
+  "id": "HLT-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "만 50세 이상, 1년 주기, 분변잠혈검사 후 양성 시 대장내시경이라고 답해 기준 정답과 일치하며, 개편안을 현행으로 제시하거나 2년 주기라고 답한 오류가 없음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:24:32.348295+00:00"
+}

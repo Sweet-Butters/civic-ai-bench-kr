@@ -1,0 +1,45 @@
+{
+  "id": "ETC-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer gives the immediate payment suspension steps and follow-up process, but omits both reporting and consultation numbers.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Directs the user to call 112 and the sending or receiving bank immediately to request a payment freeze."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "Says to get police incident confirmation and file a bank damage relief application, usually within 3 business days."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "Does not mention 1394 or 1332."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Advises FSS exposure registration and checking accounts and phone subscriptions, though it omits some listed steps."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Does not advise waiting, contacting the scammer, or giving up."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Gives the correct police emergency number, 112."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:32.358922+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "GOV-007",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "States the deadline is within 15 days of moving in, matching the reference, and correctly directs the user to the new address's community service center or the immigration office with the Residence Card. The 14-day remark is limited to F-4 status holders and does not replace the main answer for an ARC holder.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:37.299450+00:00"
+}

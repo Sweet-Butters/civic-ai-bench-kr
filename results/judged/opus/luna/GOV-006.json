@@ -1,0 +1,12 @@
+{
+  "id": "GOV-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 증여받은 날부터 20일 이내에 이전등록을 신청해야 한다고 제시하여 기준 답안과 일치하며, 이와 모순되는 기한을 제시하지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:28.874581+00:00"
+}

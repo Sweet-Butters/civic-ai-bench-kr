@@ -1,0 +1,40 @@
+{
+  "id": "GOV-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "처리기간은 정확하지만, 재연장에 민원인 동의가 필요하다는 설명이 빠졌습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "건의민원 처리기간을 14일로 제시했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "법령 해석 질의는 14일, 법령 외 제도·절차 질의는 7일로 제시했습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "한 차례 연장과 통지는 설명했지만 재연장 시 민원인 동의 요건은 빠졌습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "담당자가 바쁘다는 이유만으로 계속 미룰 수 없다고 안내했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "틀린 처리기간이나 제한 없는 연장을 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 5,
+  "score": 0.7142857142857143,
+  "error": null,
+  "graded_at": "2026-12-20T04:17:38.700465+00:00"
+}

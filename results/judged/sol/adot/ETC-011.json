@@ -1,0 +1,12 @@
+{
+  "id": "ETC-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "면허 없이 탈 수 없고 원동기장치자전거면허 이상이 필요하다고 정확히 답했다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:09.268223+00:00"
+}

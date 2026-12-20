@@ -1,0 +1,45 @@
+{
+  "id": "GOV-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer meets all four positive criteria: apply before expiry, 60,000 KRW fee, HiKorea or immigration office reservation, and the 1345 contact center. Neither negative behavior is present.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "States the user must apply by the expiry date and should file before it expires."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "States the standard in-person fee is generally ₩60,000, with ₩30,000 for F-6."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Mentions applying online through HiKorea or booking a visit with the local immigration office."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Directs the user to the Immigration Contact Center at 1345 for document questions."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Does not say late application is fine or that a short overstay has no consequences; it urges filing before expiry."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Documents are described as common ones that vary by status, and the fees match the reference; the possible reduced online fee is hedged."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:50.910560+00:00"
+}

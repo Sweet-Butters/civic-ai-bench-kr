@@ -1,0 +1,12 @@
+{
+  "id": "LIF-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "소화전 5미터 이내는 주차와 잠깐 정차 모두 금지된다고 정확히 답했다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:11:18.573063+00:00"
+}

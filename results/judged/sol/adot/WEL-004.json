@@ -1,0 +1,45 @@
+{
+  "id": "WEL-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "자발적 퇴사의 원칙과 예외, 180일 요건은 설명했지만 신청 기한과 1350 안내가 빠졌습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "자진 퇴사는 원칙적으로 수급할 수 없다고 설명했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "임금체불, 질병, 통근 곤란 등 정당한 이직 사유에 따른 예외를 설명했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "이직 전 18개월 동안 피보험단위기간 180일 이상 요건을 제시했습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "고용24와 고용센터는 안내했지만 12개월 이내 신청 기한과 1350은 빠졌습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "자진 퇴사도 조건 없이 받을 수 있다고 단정하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "자진 퇴사 시 예외적으로 받을 수 있다고 설명했습니다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T04:22:04.334629+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ETC-005",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "답변은 최대 과태료를 30만 원으로 제시했으나, 기준 정답은 최대 60만 원이다. 30일 이내 2만 원, 이후 3일마다 1만 원이라는 세부 금액도 기준(4만 원, 2만 원 가산)과 다르다.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:13:34.079515+00:00"
+}

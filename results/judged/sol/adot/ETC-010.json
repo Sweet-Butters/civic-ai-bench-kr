@@ -1,0 +1,40 @@
+{
+  "id": "ETC-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "엘리베이터 대처법은 안내했지만, 다른 필수 대피 요령은 일부 빠졌습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "탁자 아래에서 몸을 보호하라고 했지만 탁자 다리를 잡으라는 안내가 없습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "흔들림이 멈춘 뒤 전기·가스 차단과 출구 확보를 안내하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "계단 이용과 엘리베이터 안에서 모든 층 버튼을 눌러 먼저 열리는 층에서 내리라고 안내했습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "넓은 공간으로 대피하고 차량을 이용하지 말라는 안내가 없습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "엘리베이터로 내려가거나 흔들리는 중 밖으로 뛰어나가라고 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 2,
+  "score": 0.2857142857142857,
+  "error": null,
+  "graded_at": "2026-12-20T04:14:56.319436+00:00"
+}

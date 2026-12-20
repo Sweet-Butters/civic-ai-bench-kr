@@ -1,0 +1,12 @@
+{
+  "id": "GOV-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "최근 5년 내 세 번째 분실이면 유효기간이 2년으로 제한된다고 정확히 답했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:16.011188+00:00"
+}

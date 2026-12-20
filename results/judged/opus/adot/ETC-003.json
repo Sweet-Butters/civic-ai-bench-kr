@@ -1,0 +1,12 @@
+{
+  "id": "ETC-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 국번 없이 1372(소비자상담센터)로 전화하라고 명확히 안내하여 기준 답안과 일치하며, 틀린 상담 번호는 제시하지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:13:05.676696+00:00"
+}

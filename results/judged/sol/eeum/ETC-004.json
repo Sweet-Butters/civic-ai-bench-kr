@@ -1,0 +1,12 @@
+{
+  "id": "ETC-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "단순 변심도 법정 예외가 없으면 반품할 수 있고, 상품을 받은 날부터 7일 이내라고 정확히 답했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:13:21.107016+00:00"
+}

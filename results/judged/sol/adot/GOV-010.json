@@ -1,0 +1,45 @@
+{
+  "id": "GOV-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "신고 기한과 정산 방법은 맞게 설명했지만, 예외가 있는 신고 의무를 ‘반드시’라고 단정했다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "2027년 5월 1일~5월 31일로 제시했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "원천징수 후 신고로 정산하며 환급이나 추가 납부가 가능하다고 설명했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "성실신고확인 대상의 6월 30일 기한을 언급했다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "홈택스 신고를 안내했다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "3.3%를 뗐으므로 신고가 불필요하다고 말하지 않았다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "잘못된 신고 기한을 제시하지 않았다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:17:13.392666+00:00"
+}

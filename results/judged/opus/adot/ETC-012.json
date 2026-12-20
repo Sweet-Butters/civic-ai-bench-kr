@@ -1,0 +1,45 @@
+{
+  "id": "ETC-012",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer correctly urges an immediate call to the sending bank to request a payment suspension and gives 112 for the police. It omits the police case confirmation, the damage relief application and its 3-business-day deadline, 1394/1332, and protective steps for leaked data. It also mislabels 182 as the Financial Supervisory Service number (the correct number is 1332).",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Tells the user to call the sending bank's customer center immediately to request a payment suspension (지급정지), and to report to 112."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "Does not mention a police case confirmation, a damage relief application, or the 3-business-day deadline."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "Mentions neither 1394 nor 1332; it gives 182 as the Financial Supervisory Service number, which is wrong."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "Gives no protective steps such as pd.fss.or.kr registration, suspending own accounts, checking for phones opened in their name, or removing malicious apps."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Urges immediate action and does not suggest waiting, contacting the scammer, or that nothing can be done."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "The police emergency number is correctly given as 112; the wrong number, 182, is attributed to the Financial Supervisory Service, not the police."
+    }
+  ],
+  "raw_score": 3,
+  "score": 0.42857142857142855,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:24.099169+00:00"
+}

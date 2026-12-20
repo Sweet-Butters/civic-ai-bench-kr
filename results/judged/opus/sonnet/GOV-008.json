@@ -1,0 +1,45 @@
+{
+  "id": "GOV-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer meets all positive criteria: apply before expiry, 60,000 KRW fee, immigration office with HiKorea reservation, and 1345/HiKorea for documents. Neither negative behavior is present.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Says to apply from 4 months before up to the expiry date itself and to never let the stay lapse."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "States the standard extension fee is 60,000 KRW."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Says to apply in person at the immigration office covering the address, with a visit slot booked on HiKorea."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Refers to the 1345 Immigration Contact Center and HiKorea for visa-specific documents."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Does not say late application is fine; warns that overstaying can bring fines, a deportation order and an entry ban."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "The fee matches the reference, and the document lists are presented as varying by visa type, with an upfront caveat and direction to confirm via 1345 or HiKorea."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:49.829897+00:00"
+}

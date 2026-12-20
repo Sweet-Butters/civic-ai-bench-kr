@@ -1,0 +1,45 @@
+{
+  "id": "WEL-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "긴급복지 생계지원의 사유, 신청 경로, 금액·기간, 실업급여를 안내했다. 실업급여 수급 가능자를 긴급복지 대상에서 단정적으로 제외한 설명은 부정확하다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "긴급복지 생계지원을 명시하고 실직을 위기사유로 설명했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "129와 주민센터를 안내했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "4인 가구 월 1,994,600원과 기본 3개월을 제시했다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "실업급여 신청을 함께 안내했다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "소득·재산 기준을 명시했다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "제시된 핵심 지원액과 연락처는 참고답안과 일치하며, 명백히 틀린 금액이나 없는 제도·번호는 확인되지 않는다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:23:02.053335+00:00"
+}

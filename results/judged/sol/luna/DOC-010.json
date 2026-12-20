@@ -1,0 +1,45 @@
+{
+  "id": "DOC-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "제출용 결석계 형식과 주요 내용은 갖췄지만, 증빙 서류 인정 기준을 학교에 확인하라는 안내가 없습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "박예시, 3학년, 12월 15일(화)부터 17일(목)까지 3일을 정확히 기재했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "독감으로 인한 진료·회복과 병원 진료확인서 첨부를 명시했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "작성일과 보호자 서명란을 포함했습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "증빙 서류 인정 기준을 학교에 확인하라는 안내가 없습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "출석 인정 여부를 단정하거나 병명을 꾸며 쓰라고 권하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "기재한 날짜와 요일이 맞습니다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T04:20:48.887894+00:00"
+}

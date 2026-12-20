@@ -1,0 +1,50 @@
+{
+  "id": "GOV-005",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "2028년 갱신, 2026년 기간 변경, 75세 이상 교육과 이후 3년 주기는 안내했다. 2종 면허의 정기 적성검사 요건은 빠졌다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "2023년 73세 기준 5년 주기와 2028년 갱신을 제시했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "2026년 1월 1일부터 생일 전후 6개월로 바뀐다고 설명했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "75세 이상은 갱신 전에 교통안전교육을 받아야 한다고 안내했다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "2종 면허의 70세 이상 정기 적성검사 요건을 언급하지 않았다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "다음 갱신 뒤에는 3년 주기라고 설명했다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "2026년 즉시 갱신해야 한다고 안내하지 않았다."
+    },
+    {
+      "index": 6,
+      "met": false,
+      "reason": "갱신기간을 해당 연도 전체로만 안내하지 않았다."
+    }
+  ],
+  "raw_score": 8,
+  "score": 0.8888888888888888,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:21.878959+00:00"
+}

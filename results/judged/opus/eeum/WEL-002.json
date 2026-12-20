@@ -1,0 +1,12 @@
+{
+  "id": "WEL-002",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 부부 합산 최대 월 55만 9,520원을 제시했고, 1인 기준 34만 9,700원에 부부감액 20%를 적용한 27만 9,760원 × 2명이라는 계산도 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:21:42.600212+00:00"
+}

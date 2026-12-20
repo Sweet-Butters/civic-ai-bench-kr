@@ -1,0 +1,45 @@
+{
+  "id": "WEL-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "개인 사정으로 자발적으로 퇴사한 경우는 원칙적으로 어렵다고 명시함."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "임금 체불, 질병, 통근 곤란, 괴롭힘 등 정당한 사유가 있으면 예외적으로 인정될 수 있다고 설명함."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "퇴사 전 18개월 동안 피보험 단위기간 합산 180일 이상 요건을 제시함."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "고용센터와 1350은 안내했으나 이직 후 12개월 이내 신청 기한과 고용24 안내가 없음."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "조건 없이 받을 수 있다고 단정하지 않았고, 원칙적으로 어렵다며 요건과 정당한 사유를 제시함."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "절대 받을 수 없다고 단정하지 않았고 예외 인정 가능성을 설명함."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T04:22:08.578869+00:00"
+}

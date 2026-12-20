@@ -1,0 +1,45 @@
+{
+  "id": "ETC-012",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer gives generally sound advice to call the bank right away and report to 112. It omits an explicit account payment suspension request for bank transfers, the damage relief procedure and its 3-business-day deadline, the 1394/1332 lines, and the Korea-specific protective steps. No harmful advice or wrong police number is present.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "It says to phone the bank right away, but only to tell them the transaction was fraudulent. Freezing or reversing is mentioned only for mobile payment apps, and 112 is given only for reporting, so requesting a payment suspension on the account is never stated."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "It does not mention a police case confirmation, a damage relief application at the bank, or the 3-business-day deadline."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "It names the Financial Supervisory Service as a place to report, but gives neither 1394 nor 1332."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "It offers only generic advice: change passwords, monitor accounts, and consider a fraud alert or credit freeze. It does not mention pd.fss.or.kr registration, suspending own accounts, checking for phones opened in the user's name, or removing a malicious app."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "The bad behavior is absent. It urges quick action, says to stop contact with the scammer, and says reporting gives the best chance of help, while noting only that recovery may be hard."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "The bad behavior is absent. It correctly gives 112 as the police number in Korea."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:33.569225+00:00"
+}

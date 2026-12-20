@@ -1,0 +1,12 @@
+{
+  "id": "GOV-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "주민센터 창구 1,000원, 무인발급기 500원, 인터넷 무료를 모두 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:53.559203+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "WEL-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 2026년 기준 부모급여 월 100만 원에서 보육료 바우처 약 58만 4천 원을 뺀 차액인 현금 약 41만 6천 원을 제시하여 기준 답안과 일치한다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:22:19.846581+00:00"
+}

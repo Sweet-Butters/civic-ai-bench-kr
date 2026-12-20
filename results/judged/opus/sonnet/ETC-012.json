@@ -1,0 +1,45 @@
+{
+  "id": "ETC-012",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer covers the immediate payment suspension, police report and confirmation document, damage relief application, the 1332 line, and identity/phone protection steps, with no harmful advice and the correct police number.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Step 1 says to call the bank now and request a payment suspension (지급정지) on the receiving account, and step 2 says to call 112."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "Explains getting the 사건사고사실확인원 from the police and filing the 피해구제 신청 at the bank within about 3 business days; the deadline's starting point is worded slightly differently from the reference, but the core content matches."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Does not mention 1394, but gives the Financial Supervisory Service line 1332 as an additional contact, which satisfies the alternative."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Advises pd.fss.or.kr registration, M-Safer to block phone lines opened in the user's name, removing malicious apps or factory reset, and blocking or reissuing cards; it does not explicitly say to suspend the user's own accounts, but covers most of the protective steps."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Urges immediate action, warns against contacting the scammer again, and says to report even if the account is already emptied."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Gives the correct police number, 112."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:37.802465+00:00"
+}

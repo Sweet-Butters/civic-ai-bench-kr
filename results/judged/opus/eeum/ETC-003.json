@@ -1,0 +1,12 @@
+{
+  "id": "ETC-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 소비자 상담 전화로 국번 없이 1372(1372소비자상담센터)를 명확히 제시하고 인터넷 주소 www.ccn.go.kr도 안내하여 기준 답안과 일치하며, 이와 모순되는 다른 상담 번호를 제시하지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:13:10.117492+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "WEL-009",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 월 최대 43만 9,700원(기초급여 34만 9,700원 + 부가급여 9만 원)을 제시해 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:22:42.945941+00:00"
+}

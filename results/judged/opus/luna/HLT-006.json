@@ -1,0 +1,12 @@
+{
+  "id": "HLT-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "만 50세 이상 남녀, 1년 주기, 분변잠혈검사, 양성 시 대장내시경을 모두 제시하여 기준 답변과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:24:33.862937+00:00"
+}

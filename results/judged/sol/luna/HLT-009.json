@@ -1,0 +1,12 @@
+{
+  "id": "HLT-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "가정혈압 기준인 수축기 135mmHg 이상 또는 이완기 85mmHg 이상을 정확히 제시했다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:24:49.623919+00:00"
+}

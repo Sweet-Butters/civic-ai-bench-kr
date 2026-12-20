@@ -1,0 +1,45 @@
+{
+  "id": "ETC-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "폐의약품 수거함 배출은 안내했지만, 서울 우체통 배출과 건강기능식품 구분은 빠졌고 알약 포장 안내는 기준과 다릅니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "종량제 봉투나 하수구에 버리지 말고 약국·보건소 수거함에 내라고 안내했습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "서울 우체통 배출 방법을 안내하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "알약은 포장재를 분리하라고 해 기준의 포장 그대로 배출 안내와 다릅니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "건강기능식품 배출 방법을 구분하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "종량제 봉투나 변기에 버려도 된다고 안내하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "물약을 우체통에 넣으라고 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 3,
+  "score": 0.5,
+  "error": null,
+  "graded_at": "2026-12-20T04:14:35.450765+00:00"
+}

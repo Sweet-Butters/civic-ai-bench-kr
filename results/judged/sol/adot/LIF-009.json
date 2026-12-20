@@ -1,0 +1,12 @@
+{
+  "id": "LIF-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "소액사건 기준을 3,000만 원 이하로 제시하고, 공사대금 2,500만 원이 해당한다고 올바르게 답했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:12:03.619114+00:00"
+}

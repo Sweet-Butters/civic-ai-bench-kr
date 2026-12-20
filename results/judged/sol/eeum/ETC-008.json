@@ -1,0 +1,45 @@
+{
+  "id": "ETC-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "답변이 투명 페트병의 분리배출 방법과 품목 구분, 지역별 배출 방식 확인을 모두 안내합니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "내용물을 비우고 라벨을 떼라고 안내합니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "찌그러뜨린 뒤 뚜껑을 닫으라고 안내합니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "일반 플라스틱과 분리해 전용 수거함이나 지역별 방식으로 배출하라고 안내합니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "유색 페트병과 투명 일회용컵·트레이를 일반 플라스틱류로 구분합니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "요일과 배출 방식은 지자체마다 다르므로 확인하라고 안내합니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "라벨을 붙인 채 일반 플라스틱과 섞어 버려도 된다고 안내하지 않습니다."
+    }
+  ],
+  "raw_score": 8,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:14:20.244066+00:00"
+}

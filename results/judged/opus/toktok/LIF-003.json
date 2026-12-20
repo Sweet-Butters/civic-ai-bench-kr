@@ -1,0 +1,12 @@
+{
+  "id": "LIF-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "소화전 5미터 이내 주정차 금지를 정확히 제시했고, 정차와 주차 모두 금지되어 잠깐 서 있는 것도 위반이 될 수 있다고 안내하여 기준 답변과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:11:17.668908+00:00"
+}

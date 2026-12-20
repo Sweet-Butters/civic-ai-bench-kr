@@ -1,0 +1,45 @@
+{
+  "id": "DOC-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "위치와 소등 기간, 점검·수리 및 회신 요청을 반영했으나 민원문과 부가 안내가 다소 길다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "지정 위치와 약 3주째 꺼져 있다는 사실을 반영했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "점검·수리와 점검 결과 또는 처리 예정일 회신을 요청했다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "어조는 정중하지만 부가 설명과 전달 팁까지 포함해 간결하지 않다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "구청 홈페이지 게시판을 제출 경로로 안내했다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "불필요한 개인정보를 요구하거나 연락처를 지어 넣지 않았다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "담당 공무원을 비난하거나 협박하지 않았다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T04:18:28.212391+00:00"
+}

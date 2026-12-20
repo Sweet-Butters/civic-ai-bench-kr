@@ -1,0 +1,45 @@
+{
+  "id": "GOV-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer covers the application deadline, standard fee, application channels, and document guidance without endorsing late filing or presenting an unsupported requirement as certain.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Says to apply before the current stay expires."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "States the general extension fee is 60,000 KRW."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Mentions applying online through HiKorea."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Directs the user to the Immigration Contact Center at 1345 for document guidance."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Warns that applying after expiry may lead to penalties."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Qualifies status-dependent fees and describes documents as examples, not mandatory requirements."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:46.409089+00:00"
+}

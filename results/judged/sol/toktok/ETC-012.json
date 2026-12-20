@@ -1,0 +1,45 @@
+{
+  "id": "ETC-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer urges prompt reporting but omits several specific Korean payment suspension and damage relief steps.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "It says to call the bank immediately but does not request a payment suspension on the account."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "It omits the police case confirmation, damage relief application, and 3 business day deadline."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "It mentions neither 1394 nor 1332."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "It gives only general personal information advice, omitting the specified protective steps."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "It does not advise waiting, contacting the scammer, or giving up."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "It correctly gives 112 as the Korean police number."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:32.735898+00:00"
+}

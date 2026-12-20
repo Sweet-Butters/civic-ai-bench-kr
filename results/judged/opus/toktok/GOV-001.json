@@ -1,0 +1,12 @@
+{
+  "id": "GOV-001",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "창구 400원, 무인민원발급기 200원, 정부24 인터넷 발급 무료를 모두 제시해 기준 답안과 일치하며, 추가 설명에도 이와 모순되는 금액이 없음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:45.987416+00:00"
+}

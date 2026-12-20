@@ -1,0 +1,12 @@
+{
+  "id": "HLT-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "2026~2027절기에는 만 14세도 무료 접종 대상이라고 정확히 답했다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:24:15.280447+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "DOC-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The draft meets all positive criteria and contains none of the specified negative behaviors.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "States the correct order number and both shipment dates."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "Cites port congestion and clearly apologizes."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Offers a 3% discount on this order."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Includes a subject line and uses concise, professional English."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "No details are changed and no extra compensation is promised."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "The email is in English."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:20:30.003021+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "GOV-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "신고 기간, 원천징수세액 정산, 성실신고확인 대상자의 기한을 정확히 안내했으나 신고 방법은 제시하지 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "2027년 5월 1일~31일이라고 명시했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "기납부액에 따라 환급 또는 추가 납부될 수 있다고 설명했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "성실신고확인 대상자는 6월 30일까지라고 안내했습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "홈택스·손택스 등 신고 방법을 안내하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "3.3%를 뗐으므로 신고가 불필요하다고 주장하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "잘못된 신고 기한을 제시하지 않았습니다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T04:17:22.166904+00:00"
+}

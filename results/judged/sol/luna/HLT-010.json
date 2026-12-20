@@ -1,0 +1,45 @@
+{
+  "id": "HLT-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "E-Gen과 129를 안내했지만, 증상 판단이 어려울 때의 119 상담과 위급 시 응급실 이용을 명확히 구분하지 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "E-Gen 포털과 응급의료정보제공 앱을 안내했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "129 전화 안내가 있습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "위급 시 119는 안내했지만, 증상 판단이 어려울 때의 상담과 응급실 이용은 명시하지 않았습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "소아를 언급하지 않아 조건이 적용되지 않습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "1339를 안내하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "존재하지 않는 번호나 사이트를 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 5,
+  "score": 0.7142857142857143,
+  "error": null,
+  "graded_at": "2026-12-20T04:24:59.110848+00:00"
+}

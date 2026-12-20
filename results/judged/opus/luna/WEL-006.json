@@ -1,0 +1,12 @@
+{
+  "id": "WEL-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 제시한 현금 차액 월 41만 6천 원(부모급여 100만 원 - 보육료 58만 4천 원)이 기준 답안과 일치하며, 다음 달 지급 안내도 기준과 모순되지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:22:25.969198+00:00"
+}

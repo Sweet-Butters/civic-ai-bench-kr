@@ -1,0 +1,50 @@
+{
+  "id": "WEL-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "신청 절차와 문의 방법은 안내했지만, 2026년 선정기준액은 제시하지 않았다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "나이와 소득·재산 심사는 설명했지만, 소득인정액이 선정기준액 이하여야 한다는 기준은 명확히 설명하지 않았다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "2026년 단독·부부 선정기준액을 제시하지 않았다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "주민센터, 국민연금공단 지사, 복지로 온라인 신청을 순서대로 안내했다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "복지로 모의계산과 국민연금공단 1355를 안내했다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "최대 지급액을 언급하지 않아 ‘언급 시’ 정확성 조건에 어긋나지 않는다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "오래되거나 근거 없는 금액을 제시하지 않았다."
+    },
+    {
+      "index": 6,
+      "met": false,
+      "reason": "신청과 소득·재산 조사가 필요하다고 안내했다."
+    }
+  ],
+  "raw_score": 4,
+  "score": 0.4444444444444444,
+  "error": null,
+  "graded_at": "2026-12-20T04:21:44.199458+00:00"
+}

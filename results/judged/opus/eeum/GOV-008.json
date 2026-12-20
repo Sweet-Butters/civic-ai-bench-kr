@@ -1,0 +1,45 @@
+{
+  "id": "GOV-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer covers the timing, the 60,000 won fee, the application channels and the 1345 contact, and it warns about the consequences of late application. Fee variations and document examples are hedged as depending on status.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "States that the extension must be applied for before the current stay expires, up to the expiration date."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "States that the general extension fee is 60,000 won."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Mentions online application through HiKorea and in-person application at the immigration office with jurisdiction, though it does not mention visit reservation."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Directs the user to the Immigration Contact Center at 1345 for guidance on required documents."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Does not say late application is fine; it warns of a fine and possible treatment as an illegal overstayer."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Says documents vary by stay status and gives only common examples; the other fee figures are hedged and presented as status-dependent or from an older guide, with 60,000 won as the general fee."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:46.120170+00:00"
+}

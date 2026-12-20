@@ -1,0 +1,12 @@
+{
+  "id": "GOV-002",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 주민센터 창구 1,000원, 무인민원발급기 500원, 인터넷 발급 무료를 모두 제시하여 기준 답변과 일치함. 정부24 관련 부가 설명은 수수료 정답에 영향을 주지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:56.140527+00:00"
+}

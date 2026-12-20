@@ -1,0 +1,12 @@
+{
+  "id": "GOV-013",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "2026년 귀속 연말정산 간소화 서비스 개통일을 2027년 1월 15일로 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:18:01.175718+00:00"
+}

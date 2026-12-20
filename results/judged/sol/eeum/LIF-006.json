@@ -1,0 +1,12 @@
+{
+  "id": "LIF-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "States the 15-day deadline from move-in and gives the reporting offices and residence card requirement.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:11:40.979893+00:00"
+}

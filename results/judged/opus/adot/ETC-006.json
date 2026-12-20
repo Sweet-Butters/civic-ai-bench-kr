@@ -1,0 +1,12 @@
+{
+  "id": "ETC-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 만 76세가 75세 이상에 해당하여 갱신 주기가 3년이라고 명시했으며, 이는 기준 답안(75세 이상 3년마다)과 일치한다. 교통안전교육 필수 안내도 기준 답안과 부합한다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:13:38.737044+00:00"
+}

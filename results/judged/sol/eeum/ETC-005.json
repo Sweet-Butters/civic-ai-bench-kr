@@ -1,0 +1,12 @@
+{
+  "id": "ETC-005",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "최대 과태료를 60만 원으로 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:13:31.987389+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "WEL-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "둘째 이상 300만 원을 명확히 제시해 기준 답변과 일치하며, 첫째 200만 원, 국민행복카드 바우처 지급, 출생일부터 2년 사용 기한도 기준과 부합함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:22:37.353034+00:00"
+}

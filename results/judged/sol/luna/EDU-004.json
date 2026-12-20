@@ -1,0 +1,12 @@
+{
+  "id": "EDU-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "현재 신청 창구를 유보통합포털로 정확히 안내했다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:28.993173+00:00"
+}

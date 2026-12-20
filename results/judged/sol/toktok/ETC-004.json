@@ -1,0 +1,12 @@
+{
+  "id": "ETC-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "단순 변심으로도 반품할 수 있고, 물건을 받은 날부터 7일 이내라는 핵심 내용과 훼손 등 예외를 맞게 안내했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:13:23.763732+00:00"
+}

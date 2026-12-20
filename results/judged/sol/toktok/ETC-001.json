@@ -1,0 +1,12 @@
+{
+  "id": "ETC-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "통합 신고번호 1394를 정확히 제시했고, 금전 피해 시 112와 금융회사에 지급정지를 요청하라고 안내했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:12:54.776837+00:00"
+}

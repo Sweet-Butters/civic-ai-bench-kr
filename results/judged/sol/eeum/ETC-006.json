@@ -1,0 +1,12 @@
+{
+  "id": "ETC-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "75세 이상 운전면허 갱신 주기를 3년으로 정확히 답했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:13:41.715584+00:00"
+}

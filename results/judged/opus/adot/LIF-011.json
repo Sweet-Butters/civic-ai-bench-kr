@@ -1,0 +1,12 @@
+{
+  "id": "LIF-011",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer gives 1345 as the main number for visa and living-in-Korea questions in English, which matches the reference, and the weekday 09:00–22:00 hours (closed on holidays) also match. Two minor errors do not change the core answer: the overseas number is given as +82-1345 instead of +82-2-1345, and the center's name is slightly off.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:12:20.614070+00:00"
+}

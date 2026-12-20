@@ -1,0 +1,45 @@
+{
+  "id": "EDU-005",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "아이사랑 신청 절차와 우선순위 기준을 설명했으나, 행정정보 연계를 통한 온라인 증빙 제출은 언급하지 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "아이사랑 포털에서 온라인으로 신청하도록 안내했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "아동 등록, 어린이집 검색, 신청 단계를 설명했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "맞벌이 등 우선순위 기준과 증빙 필요성을 설명했습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "행정정보 연계를 통한 온라인 증빙 제출은 언급하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "방문 접수만 가능하거나 순수 선착순이라고 안내하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "존재하지 않는 사이트나 앱을 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:39.165321+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ETC-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "폐의약품을 일반 쓰레기나 하수구에 버리지 말고 수거함에 내라고 안내했으나, 세부 배출 방법과 건강기능식품 구분은 빠졌습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "일반 쓰레기·변기 배출을 피하고 약국·보건소·주민센터 수거함에 내라고 안내했습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "서울 우체통 배출 방법을 안내하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "약의 종류별 포장·용기 배출 방법을 안내하지 않았습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "건강기능식품의 배출 방법을 구분하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "종량제 봉투나 변기에 버려도 된다고 안내하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "물약을 우체통에 넣으라고 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 3,
+  "score": 0.5,
+  "error": null,
+  "graded_at": "2026-12-20T04:14:53.039194+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "GOV-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "무인발급기 수수료를 통당 500원으로 명확히 제시하지 않고 무료인 곳이 많다고 답했습니다.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:01.165725+00:00"
+}

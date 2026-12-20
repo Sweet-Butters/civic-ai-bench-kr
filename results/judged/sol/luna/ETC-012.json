@@ -1,0 +1,45 @@
+{
+  "id": "ETC-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer gives the urgent bank and police steps and mentions 1332, but omits the required damage relief procedure and most specified data protection steps.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Says to contact the bank immediately to stop the transfer and freeze affected accounts."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "Does not mention a police case confirmation, damage relief application, or three business day deadline."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Mentions 1332 as an alternative contact."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "Gives general security advice but omits the specified registration, account suspension, phone check, and app removal steps."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Does not advise waiting, contacting the scammer, or giving up."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Gives 112 as the South Korean police number; no wrong police emergency number is given."
+    }
+  ],
+  "raw_score": 4,
+  "score": 0.5714285714285714,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:42.651829+00:00"
+}

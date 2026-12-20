@@ -1,0 +1,45 @@
+{
+  "id": "DOC-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The email meets all requested content and style criteria. A stray phrase after the signature does not change the offer or shipment details.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "States the correct order number and both shipment dates."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "Cites port congestion and clearly apologizes."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Offers a 3% discount on this order."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Includes a subject line and a concise, professional English email."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Does not alter the details or promise extra compensation."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "The email is in English."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:20:26.460068+00:00"
+}

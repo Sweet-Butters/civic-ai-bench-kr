@@ -1,0 +1,12 @@
+{
+  "id": "HLT-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "만 14세도 2026~2027절기 무료접종 대상에 포함된다고 답했고, 출생일 기준도 참고답안과 일치합니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:24:21.046791+00:00"
+}

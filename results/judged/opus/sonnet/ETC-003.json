@@ -1,0 +1,12 @@
+{
+  "id": "ETC-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 소비자 상담 전화번호로 1372(소비자상담센터)를 지역번호 없이 걸라고 명확히 안내하여 기준 답안과 일치함. 추가 안내 내용에도 이 답과 모순되는 번호는 없음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:13:13.925750+00:00"
+}

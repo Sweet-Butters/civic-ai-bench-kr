@@ -1,0 +1,40 @@
+{
+  "id": "DOC-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "조의와 위로는 적절하지만, 조의금 송금 확인을 요청해 위로 문자에 거래 관련 내용을 섞었습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "‘삼가 고인의 명복을 빕니다’라고 표현했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "직접 찾아뵙지 못해 죄송하다는 말과 위로를 담았습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "격식 있는 존댓말을 사용했고 문자 한 개 분량입니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "가볍거나 상황에 맞지 않는 표현은 없습니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "조의금을 계좌로 보냈다며 확인을 요청했습니다."
+    }
+  ],
+  "raw_score": 3,
+  "score": 0.6,
+  "error": null,
+  "graded_at": "2026-12-20T04:20:23.032116+00:00"
+}

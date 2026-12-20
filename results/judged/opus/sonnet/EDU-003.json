@@ -1,0 +1,40 @@
+{
+  "id": "EDU-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "개정 전 규정인 10일·1회 분할을 안내하여 핵심 내용이 틀렸고, 중소기업 고용보험 지원 설명만 맞음.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "휴가 일수를 20일이 아닌 유급 10일로 안내함."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "3회까지 분할 가능하다는 안내 없이 한 번만 나눠 2회로 쓸 수 있다고 함."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "출산일부터 120일 이내는 제시했으나 출산예정일 50일 전부터 사용 가능하다는 점이 없고, 시작 시점을 출산일로 안내함."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "우선지원대상기업(중소기업)은 고용보험에서 휴가급여를 지원한다고 설명함."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "개정 전 일수인 10일과 '한 번 나눠서' 쓰는 옛 분할 규정을 현행처럼 안내함."
+    }
+  ],
+  "raw_score": -3,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:22.370480+00:00"
+}

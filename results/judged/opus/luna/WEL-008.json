@@ -1,0 +1,12 @@
+{
+  "id": "WEL-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "둘째 아이 300만 원을 국민행복카드 포인트로 지급하고 2년 안에 사용한다고 답해 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:22:40.650186+00:00"
+}

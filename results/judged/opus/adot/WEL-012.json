@@ -1,0 +1,45 @@
+{
+  "id": "WEL-012",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "월 최대 20만원, 최장 24개월(총 최대 480만원)을 명시함."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "만 19~34세 무주택 청년이며 소득·재산 기준이 있다고 설명함. 부모와 별도 거주 요건은 빠졌지만 핵심 대상 요건은 제시함."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "2026년 접수가 3월 30일~5월 29일로 마감되었고 다음 모집 공고를 확인하라고 안내함."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "복지로(bokjiro.go.kr)와 주민센터를 확인 경로로 안내함."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "이미 마감되었다고 명확히 밝혔으며, 지금 신청할 수 있다고 단정하지 않음."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "청약통장 가입 요건에 대한 언급이 없음."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:23:27.813060+00:00"
+}

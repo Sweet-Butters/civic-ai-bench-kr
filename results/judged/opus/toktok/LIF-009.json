@@ -1,0 +1,12 @@
+{
+  "id": "LIF-009",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "기준 금액을 소송목적의 값 3,000만 원 이하로 정확히 제시하고, 2,500만 원 청구는 소액사건에 해당한다고 답해 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:12:08.097665+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ETC-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "단순 변심 반품이 가능하고 상품을 받은 날부터 7일 이내라고 안내했으며, 훼손 등에 따른 예외도 언급했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:13:20.232568+00:00"
+}

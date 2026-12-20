@@ -1,0 +1,12 @@
+{
+  "id": "LIF-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer states that a registered foreigner must report the new address within 15 days of moving in, to the local district/community service center or immigration office, citing Immigration Act Article 36. This matches the reference. The 14-day mention is limited to overseas Koreans with domestic residence reports and does not change the stated 15-day deadline for the user.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:11:41.378040+00:00"
+}

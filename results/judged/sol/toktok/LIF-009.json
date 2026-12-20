@@ -1,0 +1,12 @@
+{
+  "id": "LIF-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "소액사건 기준을 3,000만 원 이하로 제시하고, 2,500만 원 청구가 해당한다고 정확히 답했다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:12:10.118273+00:00"
+}

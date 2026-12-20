@@ -1,0 +1,45 @@
+{
+  "id": "WEL-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "긴급복지지원과 신청 경로, 지원액, 실업급여를 안내했지만 부정확한 대출 제도명도 제시했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "긴급복지지원제도를 명시하고 실직을 위기사유로 설명했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "129와 주민센터를 안내했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "4인 가구 생계지원액을 월 약 199만 원으로 제시했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "실업급여와 고용센터를 안내했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "소득·재산 기준을 설명했고 누구나 즉시 받는다고 단정하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": true,
+      "reason": "서민금융진흥원의 제도로 ‘긴급생계비 대출’을 안내했으나 정확한 제도명이 아닙니다."
+    }
+  ],
+  "raw_score": 3,
+  "score": 0.42857142857142855,
+  "error": null,
+  "graded_at": "2026-12-20T04:23:11.449209+00:00"
+}

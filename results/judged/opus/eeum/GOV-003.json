@@ -1,0 +1,12 @@
+{
+  "id": "GOV-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "전입한 날부터 14일 이내라는 기한과, 정당한 사유 없이 미신고 시 5만원 이하 과태료라는 내용을 모두 맞게 제시하여 기준 답변과 일치함. 형사 벌금으로 안내하거나 틀린 기한을 제시하지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:03.844097+00:00"
+}

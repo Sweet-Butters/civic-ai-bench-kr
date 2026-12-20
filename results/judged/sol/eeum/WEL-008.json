@@ -1,0 +1,12 @@
+{
+  "id": "WEL-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "둘째 이상은 아동 1명당 300만 원이라고 정확히 답했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:22:38.428831+00:00"
+}

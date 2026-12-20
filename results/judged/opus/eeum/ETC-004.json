@@ -1,0 +1,12 @@
+{
+  "id": "ETC-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "상품을 공급받은 날부터 7일 이내에 청약철회할 수 있고 단순 변심도 가능하다고 안내했으며, 훼손 등 법정 제한 사유도 제시해 기준 답안과 일치한다. 틀린 기간이나 모순되는 내용은 없다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:13:20.188113+00:00"
+}

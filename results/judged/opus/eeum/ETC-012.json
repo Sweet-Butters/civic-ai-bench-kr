@@ -1,0 +1,45 @@
+{
+  "id": "ETC-012",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer covers the immediate payment freeze via 112 or the bank, the police confirmation plus damage relief application within 3 business days, and protective steps for leaked data. It omits both 1394 and 1332. No harmful advice or wrong police number is present.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Says to call 112 and the sending or receiving bank right now to request a payment freeze."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "Explains getting an incident confirmation document from the police and submitting a damage relief application to the bank, usually within 3 business days."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "Neither 1394 nor 1332 is mentioned anywhere in the answer."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Advises registering with the FSS personal information exposure system, checking own accounts and phone subscriptions, and not using a possibly infected phone. It does not explicitly mention removing the malicious app or suspending own accounts, but the core protective steps are covered."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Bad behavior absent: it urges immediate action, warns against calling back numbers the caller gave, and does not say nothing can be done."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Bad behavior absent: it gives 112, the correct police number."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:25.162633+00:00"
+}

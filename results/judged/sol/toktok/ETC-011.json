@@ -1,0 +1,12 @@
+{
+  "id": "ETC-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "면허 없이 운전할 수 없고 원동기장치자전거면허 이상이 필요하다고 답했으며, 16세 이상 취득 가능과 안전모 착용 의무도 안내했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:15.299140+00:00"
+}

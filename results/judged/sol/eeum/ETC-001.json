@@ -1,0 +1,12 @@
+{
+  "id": "ETC-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "통합 신고 대표번호 1394를 정확히 제시했고, 이미 송금한 경우 112 신고와 금융회사 지급정지도 안내했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:12:53.721606+00:00"
+}

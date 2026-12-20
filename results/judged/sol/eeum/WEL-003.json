@@ -1,0 +1,12 @@
+{
+  "id": "WEL-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "2026년 퇴사자의 8시간 기준 1일 하한액 66,048원을 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:21:51.116582+00:00"
+}

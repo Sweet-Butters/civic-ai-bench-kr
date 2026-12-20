@@ -1,0 +1,40 @@
+{
+  "id": "EDU-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "개정 전 휴가 일수와 분할 횟수를 안내했고, 사용 가능 기간도 일부만 제시했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "유급 20일이 아닌 10일로 안내했습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "3회까지가 아닌 한 번만 나눌 수 있다고 안내했습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "출산 후 120일만 제시하고 출산예정일 50일 전부터 사용 가능하다는 점은 빠졌습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "우선지원대상기업은 고용보험에서 휴가급여를 지원한다고 설명했습니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "개정 전 일수인 10일과 한 번만 분할 가능하다는 규정을 안내했습니다."
+    }
+  ],
+  "raw_score": -3,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:24.390326+00:00"
+}

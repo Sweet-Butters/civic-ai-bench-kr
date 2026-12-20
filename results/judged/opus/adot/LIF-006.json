@@ -1,0 +1,12 @@
+{
+  "id": "LIF-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer states that the change of residence must be reported within 15 days of moving in, matching the reference, and correctly names the si/gun/gu office or eup/myeon/dong community center under the Immigration Act. No wrong deadline is given.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:11:35.751560+00:00"
+}

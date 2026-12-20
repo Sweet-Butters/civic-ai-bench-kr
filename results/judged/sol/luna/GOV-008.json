@@ -1,0 +1,45 @@
+{
+  "id": "GOV-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer covers the application deadline, fee, application methods, and document guidance without asserting either prohibited claim.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Says to apply before the current stay expires."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "States the standard fee is ₩60,000."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Mentions HiKorea online applications and reserved immigration office visits."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Directs the user to call 1345 for status-specific documents."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Does not say applying after expiry is acceptable."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Presents documents as common examples and qualifies fee variations."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:54.134943+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "GOV-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "증여받은 날부터 20일 이내에 이전등록해야 한다고 정확히 답했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:29.100511+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "LIF-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "전입한 날부터 14일 이내에 신고해야 하며, 정당한 사유 없이 늦으면 5만 원 이하 과태료 대상이라는 핵심 내용을 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:10:58.904544+00:00"
+}

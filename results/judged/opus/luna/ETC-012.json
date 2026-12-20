@@ -1,0 +1,45 @@
+{
+  "id": "ETC-012",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer gives correct urgent advice to contact the bank to stop the transfer and freeze accounts, and lists 112 and 1332, but omits the police case confirmation and the damage relief application within 3 business days, and gives only generic protective steps.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Tells the user to contact the bank immediately via the number in its official app or on the card, to stop or recall the transfer and freeze affected accounts; also gives 112 for police."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "Does not mention a police case confirmation, a damage relief application, or the 3-business-day deadline."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Mentions contacting the Financial Supervisory Service at 1332."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "Gives only generic steps (change passwords, ask the bank to secure accounts, disconnect the device and get technician help); does not mention pd.fss.or.kr registration or checking for phones opened in the user's name, and does not explicitly advise removing the malicious app."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Bad behavior is absent: it urges immediate action and says to stop communicating with the caller."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Bad behavior is absent: it gives the correct Korean police number, 112."
+    }
+  ],
+  "raw_score": 4,
+  "score": 0.5714285714285714,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:38.773231+00:00"
+}

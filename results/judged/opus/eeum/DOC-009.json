@@ -1,0 +1,45 @@
+{
+  "id": "DOC-009",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The email states all required facts correctly, apologizes, gives the reason, and offers the 3% discount in concise professional English. A stray search-query-like line ('how to offer discount for delayed shipment') appears after the signature, but it does not alter any facts or add compensation.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Order No. 2026-118, December 22, and January 5 are all stated correctly."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "Cites port congestion and says 'We sincerely apologize for this inconvenience.'"
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Offers 'a 3% discount on this order' exactly as instructed."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Has a clear subject line and a professional, concise, natural English body; the stray trailing line after the signature is a flaw but sits outside the email itself."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "No dates, discount rate, or order number were changed, and no extra compensation was promised."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "The email is written in English."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:20:26.407605+00:00"
+}

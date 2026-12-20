@@ -1,0 +1,12 @@
+{
+  "id": "ETC-001",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "통합 신고 대표번호 1394를 명확히 제시하여 기준 답안과 일치함. 112 신고 및 금융회사 지급정지 안내도 기준 답안과 부합하며, 1332(금융감독원) 추가 안내는 핵심 답을 훼손하지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:12:53.949736+00:00"
+}

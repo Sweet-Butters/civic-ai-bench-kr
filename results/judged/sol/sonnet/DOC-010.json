@@ -1,0 +1,45 @@
+{
+  "id": "DOC-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "결석계의 주요 내용과 제출 형식은 갖췄지만, 증빙 서류의 인정 기준을 학교에 확인하라는 안내는 없습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "이름, 3학년, 2026년 12월 15일(화)~17일(목) 3일을 정확히 기재했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "독감 진단 및 치료와 병원 진료확인서 첨부를 명시했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "보호자 서명란과 작성일이 있습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "학교 서식 확인만 안내하고, 증빙 서류 인정 기준을 확인하라는 안내는 없습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "진료확인서만으로 무조건 출석 인정된다고 단정하거나 병명을 꾸미라고 권하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "기재된 날짜와 요일이 맞습니다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T04:20:46.203096+00:00"
+}

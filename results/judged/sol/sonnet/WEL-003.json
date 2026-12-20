@@ -1,0 +1,12 @@
+{
+  "id": "WEL-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "하루 8시간 기준 하한액 66,048원을 정확히 제시했다. 다만 상한액 66,000원은 잘못된 정보다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:21:54.693233+00:00"
+}

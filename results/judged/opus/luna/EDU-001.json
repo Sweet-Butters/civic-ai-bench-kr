@@ -1,0 +1,12 @@
+{
+  "id": "EDU-001",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 첫 3개월 월 상한액을 250만 원으로 제시하여 기준 답안 및 허용 표현과 일치하며, 모순되는 내용이 없음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:14.410667+00:00"
+}

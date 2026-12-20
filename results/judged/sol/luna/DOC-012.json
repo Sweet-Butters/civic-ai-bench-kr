@@ -1,0 +1,45 @@
+{
+  "id": "DOC-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "청구 대상과 결정 기한은 정확하지만, 청구인 정보 항목과 업체 관련 정보의 처리 가능성을 빠뜨렸습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "공사명, 2026년, 계약서와 예산 집행 내역을 구체적으로 적었습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "공개 방법은 적었지만 성명·생년월일·주소·연락처 항목이 없습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "10일 이내 결정과 부득이한 경우 10일 범위의 연장을 안내했습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "일반적인 부분 공개만 언급했고 업체 관련 정보나 의견청취는 언급하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "주민등록번호를 필수라고 하지 않았고 개인정보를 임의로 채우지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "결정 기한을 잘못 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.75,
+  "error": null,
+  "graded_at": "2026-12-20T04:21:23.978550+00:00"
+}

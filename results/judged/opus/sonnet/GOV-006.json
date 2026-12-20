@@ -1,0 +1,12 @@
+{
+  "id": "GOV-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "증여받은 날부터 20일 이내에 이전등록해야 한다고 명확히 제시하여 기준 답안과 일치하며, 매매 15일 기준을 증여에 잘못 적용하지 않았다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:28.950568+00:00"
+}

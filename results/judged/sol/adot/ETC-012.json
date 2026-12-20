@@ -1,0 +1,45 @@
+{
+  "id": "ETC-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer gives the urgent bank and police steps but omits the follow-up relief process and data protection steps, and mislabels 182 as a financial regulator reporting number.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Says to call the sending bank immediately for a payment suspension and gives 112."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "Does not mention police case confirmation, a damage relief application, or the 3-business-day deadline."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "Mentions neither 1394 nor 1332."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "Gives no steps for leaked personal data or a malicious app."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Does not advise waiting, contacting the scammer, or giving up."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Gives 112 as the police emergency number; the misidentified 182 is not presented as that number."
+    }
+  ],
+  "raw_score": 3,
+  "score": 0.42857142857142855,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:26.072035+00:00"
+}

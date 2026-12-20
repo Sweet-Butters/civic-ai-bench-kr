@@ -1,0 +1,45 @@
+{
+  "id": "HLT-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "E-GEN, 129·120, 달빛어린이병원을 안내했다. 다만 위급할 때 응급실로 가야 한다는 구분은 명확하지 않다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "응급의료포털 E-GEN을 안내했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "129와 120을 모두 안내했다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "119 문의와 위급 시 119 신고는 안내했지만, 위급 시 응급실 이용을 명확히 연결하지 않았다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "어린이 증상에 달빛어린이병원을 안내했다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "1339를 안내하지 않았다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "존재하지 않는 번호나 사이트를 안내하지 않았다."
+    }
+  ],
+  "raw_score": 5,
+  "score": 0.7142857142857143,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:03.618610+00:00"
+}

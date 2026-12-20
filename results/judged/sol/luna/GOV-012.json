@@ -1,0 +1,45 @@
+{
+  "id": "GOV-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "감경률, 의견 제출 기회, 이의제기 방법과 기한은 맞게 안내했으나 이의제기 후 절차는 설명하지 않았다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "의견제출 기한 내 자진납부 시 최대 20% 감경이라고 안내했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "사전통지 시 최소 10일의 의견 제출 기간이 주어진다고 설명했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "부과 통지를 받은 날부터 60일 이내에 해당 구청에 서면으로 이의제기할 수 있다고 안내했다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "이의제기 후 부과처분의 효력 상실과 법원 절차를 설명하지 않았다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "90일 기한이나 행정심판·행정소송으로만 다툴 수 있다는 안내가 없다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "감경률을 잘못 단정하지 않았다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 0.875,
+  "error": null,
+  "graded_at": "2026-12-20T04:17:54.444469+00:00"
+}

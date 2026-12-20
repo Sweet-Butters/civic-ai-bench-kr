@@ -1,0 +1,12 @@
+{
+  "id": "GOV-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "전입한 날부터 14일 이내라는 기한과 정당한 사유 없이 미신고 시 5만 원 이하 과태료라는 내용이 기준 답안과 일치하며, 틀린 기한이나 형사 벌금 안내가 없음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:08.003008+00:00"
+}

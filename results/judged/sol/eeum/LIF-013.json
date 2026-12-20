@@ -1,0 +1,45 @@
+{
+  "id": "LIF-013",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "신고 방법과 사진 요건은 안내했지만, 어린이보호구역의 주말·공휴일 제외 조건은 빠졌습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "안전신문고 앱으로 직접 신고할 수 있다고 안내했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "초등학교 정문 앞 어린이보호구역을 포함한 6대 유형을 설명했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "같은 위치에서 1분 이상 간격으로 2장을 찍고 차량번호와 위반 장소가 보이도록 안내했습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "지자체별 운영시간 차이는 언급했지만 주말·공휴일 제외 조건은 설명하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "5분 간격이 필요하다고 안내하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "사적 제재를 권하지 않았습니다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T04:12:48.996321+00:00"
+}

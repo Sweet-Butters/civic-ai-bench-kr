@@ -1,0 +1,12 @@
+{
+  "id": "EDU-007",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 마감일을 2027년 1월 7일(목) 오후 6시(18시)로 제시하여 기준 답안과 정확히 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:43.875716+00:00"
+}

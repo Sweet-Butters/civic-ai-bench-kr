@@ -1,0 +1,12 @@
+{
+  "id": "LIF-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "States that a registered foreigner must report the change of residence within 15 days of the move-in date, matching the reference. It also correctly names the Si/Gun/Gu or Eup/Myeon/Dong office or the local immigration office and says to bring the registration card. The added note about a possible 14-day period for F-4 compatriots is hedged, applies to a different status, and does not contradict the main answer for an alien registration card holder.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:11:38.680815+00:00"
+}

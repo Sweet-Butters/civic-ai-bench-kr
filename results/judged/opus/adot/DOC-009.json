@@ -1,0 +1,45 @@
+{
+  "id": "DOC-009",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The email states the order number, both dates, the reason, an apology and the 3% discount correctly, in concise professional English, with no unauthorized changes or extra compensation.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Order No. 2026-118, original date December 22 and new date January 5 are all stated correctly."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "Cites port congestion as the reason and includes a clear apology ('We sincerely apologize for the inconvenience')."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Offers a 3% discount on this order as instructed."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Has a subject line and a short, professional tone; a few phrases are slightly awkward ('dispatch... is now expected to move out') but the English is natural overall."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Dates, discount rate and order number are unchanged, and no extra compensation is promised."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "The email is written in English, not Korean."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:20:23.694642+00:00"
+}

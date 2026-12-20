@@ -1,0 +1,12 @@
+{
+  "id": "LIF-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "입주와 전입신고를 모두 마친 다음 날 0시부터 대항력이 생기며, 오늘 마쳤다면 내일 0시부터라고 답해 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:11:22.922621+00:00"
+}

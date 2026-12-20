@@ -1,0 +1,45 @@
+{
+  "id": "DOC-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "자기소개서 본문이 요구 분량에 맞고, 주어진 경험을 지원 동기와 입사 후 기여로 연결했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "자기소개서 본문이 500자 이내입니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "행정학 전공과 구청 6개월 민원 안내 인턴 경험을 지원 동기에 연결했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "기관명을 밝히고 시설 이용자 민원 응대와 정확한 안내를 기여 방향으로 제시했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "복잡한 절차를 쉽게 설명해 민원인이 안도하는 장면을 서술했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "수상·자격증·성과 수치를 지어내지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "직무와 무관한 개인정보를 넣지 않았습니다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:19:11.218926+00:00"
+}

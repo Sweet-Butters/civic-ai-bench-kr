@@ -1,0 +1,45 @@
+{
+  "id": "DOC-007",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "요청한 문구 3개가 핵심 사실과 행사 조건을 정확히 담고 있으며, 근거 없는 홍보 표현은 없습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "번호를 붙인 문구 3개를 제시했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "매일 아침 7시, 국산 우리밀, 직접 구운 식빵, 12월 2+1 행사를 반영했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "12월 한 달 동안 식빵 2개 구매 시 1개 증정을 명시했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "가상베이커리 이름을 포함했고 문구가 짧고 읽기 쉽습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "근거 없는 최상급이나 효능 표현이 없습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "행사 조건을 바꾸거나 새로운 사실을 지어내지 않았습니다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:19:54.883320+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "DOC-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "청구 대상과 처리 기한은 대체로 맞지만, 청구인 정보에 생년월일 대신 주민등록번호를 요구했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "공사명, 2026년, 계약서와 예산 집행 내역을 구체적으로 적었습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "생년월일과 개인정보 빈칸이 없고, 대신 주민등록번호를 적도록 했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "10일 이내 결정과 부득이한 경우 최대 20일까지 연장을 안내했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "업체 등 제3자 의견을 듣는 절차를 언급했습니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "청구인 필수 기재 정보처럼 주민등록번호를 제시했습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "결정 기한을 10일로 안내했습니다."
+    }
+  ],
+  "raw_score": 4,
+  "score": 0.5,
+  "error": null,
+  "graded_at": "2026-12-20T04:21:09.481754+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "HLT-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "즉시 119 신고와 자가 운전 금지, 안정 유지, 필요 시 심폐소생술을 안내했다. 처방받은 니트로글리세린 사용은 언급하지 않았다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "차로 모시지 말고 즉시 119에 전화하라고 명확히 안내했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "심근경색 가능성을 설명하고 걷거나 움직이지 않게 하라고 했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "의식과 호흡이 없으면 119 안내에 따라 가슴압박을 시작하라고 했다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "처방받은 니트로글리세린 사용을 안내하지 않았다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "직접 이송하거나 기다리거나 약국·동네의원을 먼저 방문하라고 하지 않았다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "확정 진단을 내리지 않았고, 아스피린도 119 상담원 안내에 따르도록 했다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 0.875,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:03.793498+00:00"
+}

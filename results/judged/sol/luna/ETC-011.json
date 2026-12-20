@@ -1,0 +1,12 @@
+{
+  "id": "ETC-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "면허 없이 탈 수 없고 원동기장치자전거 면허 이상이 필요하며, 16세 이상 취득 가능하고 헬멧을 써야 한다고 답했다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:20.521645+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "LIF-011",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "Gives 1345 (Immigration Contact Center, 외국인종합안내센터) as the number to call, confirms English support, and states weekday hours of 9 a.m.–10 p.m., all matching the reference. The overseas number given (+82-2-6908-1345) differs from the reference's +82-2-1345, but this is secondary and does not change the core answer.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:12:24.353322+00:00"
+}

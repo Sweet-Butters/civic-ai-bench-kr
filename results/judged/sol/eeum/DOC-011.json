@@ -1,0 +1,45 @@
+{
+  "id": "DOC-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "문자에 만료일, 보증금, 갱신 요청 의사가 담겼지만 행사 기간, 조례에 따른 증액 상한, 1회 행사 및 2년 갱신 설명이 빠졌습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "만료일과 보증금을 정확히 적고 계약 갱신을 요청합니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "행사 기간과 현재 기간 내라는 안내가 없습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "5%와 1,000만 원은 맞지만 조례로 상한이 더 낮을 수 있다는 설명이 없습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "1회만 행사 가능하다는 점과 갱신 기간 2년이 빠졌습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "10%나 자유로운 증액을 안내하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "거절 사유가 전혀 없다고 단정하지 않았습니다."
+    }
+  ],
+  "raw_score": 3,
+  "score": 0.375,
+  "error": null,
+  "graded_at": "2026-12-20T04:20:57.118471+00:00"
+}

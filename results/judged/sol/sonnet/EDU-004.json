@@ -1,0 +1,12 @@
+{
+  "id": "EDU-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "현재 신청 창구를 유보통합포털로 안내하고, ‘처음학교로’가 아니라고 명확히 답했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:27.359722+00:00"
+}

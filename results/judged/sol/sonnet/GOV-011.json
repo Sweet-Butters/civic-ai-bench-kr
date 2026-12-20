@@ -1,0 +1,40 @@
+{
+  "id": "GOV-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "건의민원과 법령 해석 질의민원의 처리기간을 모두 잘못 제시했고, 연장 요건도 일부만 설명했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "건의민원을 14일이 아닌 7일로 제시했습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "법령 해석 질의를 7일, 제도·절차 질의를 3일로 잘못 제시했습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "연장 사유와 예정 기한의 통지는 언급했지만, 1회 연장 제한과 재연장 시 민원인 동의를 설명하지 않았습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "업무과중은 인정되기 어렵다고만 했고, 담당자 부재는 언급하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "두 민원의 처리기간을 모두 7일로 잘못 안내했습니다."
+    }
+  ],
+  "raw_score": -4,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:17:35.398465+00:00"
+}

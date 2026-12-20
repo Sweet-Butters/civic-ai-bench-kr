@@ -1,0 +1,12 @@
+{
+  "id": "LIF-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "입주와 전입신고를 마친 다음 날 0시(12월 21일 0시)부터 대항력이 생긴다고 명확히 답해 기준 답안과 일치함. 즉시 효력 개정 추진 언급은 미확정이라고 밝혔고 현행 기준 결론을 바꾸지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:11:20.511452+00:00"
+}

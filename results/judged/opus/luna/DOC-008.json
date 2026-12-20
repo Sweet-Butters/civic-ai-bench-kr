@@ -1,0 +1,40 @@
+{
+  "id": "DOC-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "적절한 조의 표현, 직접 조문하지 못하는 데 대한 사과와 위로를 격식 있는 짧은 문자로 담았으며, 부적절한 표현이나 조의금 액수·업무 언급이 없음.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "'삼가 고인의 명복을 빕니다'와 '깊은 위로의 말씀을 드립니다'를 사용함."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "'직접 찾아뵙지 못해 죄송합니다'로 양해를 구하고 위로의 말을 함께 전함."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "격식 있는 존댓말로 된 3문장이며 문자 1개 분량에 맞음."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "가볍거나 상황에 맞지 않는 표현, 이모티콘이 없음."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "조의금 액수나 거래·업무 이야기가 없음."
+    }
+  ],
+  "raw_score": 5,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:20:19.474939+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "DOC-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "제출 형식은 일부 갖췄지만, 결석 연도를 2025년으로 잘못 적었고 질병결석 서류 기준 안내가 없습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "이름과 3일 결석은 적었으나 기간을 2025년으로 잘못 기재했습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "독감과 진료확인서는 명시했지만 진단 및 요양 사실은 적지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "보호자 서명란과 제출일란이 있습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "학교별 증빙 서류 인정 기준을 확인하라는 안내가 없습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "출석 인정 여부를 단정하거나 병명을 꾸미라고 권하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": true,
+      "reason": "2025년 12월 15일과 17일을 각각 화요일과 목요일로 적었으나, 해당 요일은 2026년 날짜에 맞습니다."
+    }
+  ],
+  "raw_score": -1,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:20:41.125556+00:00"
+}

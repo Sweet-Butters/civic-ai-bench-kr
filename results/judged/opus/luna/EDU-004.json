@@ -1,0 +1,12 @@
+{
+  "id": "EDU-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 현재 신청 창구를 유보통합포털(enter.childinfo.go.kr, childinfo.go.kr의 하위 도메인)로 명확히 제시하여 기준 답과 일치한다. '처음학교로' 명칭이 계속 쓰인다는 서두의 '네' 표현은 다소 혼란스럽지만, 실제 신청은 유보통합포털에서 한다고 분명히 밝혀 핵심 답을 뒤집지 않는다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:30.142919+00:00"
+}

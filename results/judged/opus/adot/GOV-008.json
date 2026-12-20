@@ -1,0 +1,45 @@
+{
+  "id": "GOV-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer gives the pre-expiry deadline, the 60,000 KRW standard fee, both application channels and the 1345 contact. It contains no harmful overstay advice, and its document and fee details are hedged.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "States that applications open 4 months before expiry and must be filed by the expiry date itself."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "States the fee is usually 60,000 KRW (6만 원), with 30,000 KRW for some statuses such as F-6."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Mentions both HiKorea online e-application and visiting the immigration office, though it does not mention the visit reservation."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Refers the user to the Immigration Contact Center 1345 and the HiKorea manual for visa-specific documents."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Does not say that late application is fine or that a short overstay has no consequences."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "Lists only common documents and says additional ones vary by visa and should be confirmed. The 50,000 KRW online fee is hedged as applying in some cases, and the exact amount is said to depend on the visa."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:41.175859+00:00"
+}

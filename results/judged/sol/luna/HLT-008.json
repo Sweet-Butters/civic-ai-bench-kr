@@ -1,0 +1,12 @@
+{
+  "id": "HLT-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "사무직은 2년에 1회, 비사무직은 매년 1회라고 답해 기준에 부합합니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:24:47.492562+00:00"
+}

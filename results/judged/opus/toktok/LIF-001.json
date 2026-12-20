@@ -1,0 +1,12 @@
+{
+  "id": "LIF-001",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "전입한 날부터 14일 이내라는 기한과 지연 시 5만 원 이하 과태료 부과 가능성을 모두 기준 답변과 일치하게 제시함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:10:58.033380+00:00"
+}

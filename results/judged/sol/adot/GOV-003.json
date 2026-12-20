@@ -1,0 +1,12 @@
+{
+  "id": "GOV-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "전입 후 14일 이내 신고와 5만 원 이하 과태료를 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:03.423585+00:00"
+}

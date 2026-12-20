@@ -1,0 +1,12 @@
+{
+  "id": "GOV-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "창구는 1,000원, 무인발급기는 500원인데 답변은 각각 600원, 400원으로 잘못 제시했습니다. 인터넷 무료만 맞습니다.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:58.416943+00:00"
+}

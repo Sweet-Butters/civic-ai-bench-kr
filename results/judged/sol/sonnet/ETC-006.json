@@ -1,0 +1,12 @@
+{
+  "id": "ETC-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "76세는 3년마다 갱신한다는 핵심 답변이 정확하다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:13:51.035587+00:00"
+}

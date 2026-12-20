@@ -1,0 +1,45 @@
+{
+  "id": "GOV-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer covers the deadline, fee, application route, and document help, but presents a specific document list as required without sufficient qualification.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Says to apply by the expiry date and never let the stay lapse."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "States the standard fee is 60,000 KRW."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Mentions the immigration office and booking through HiKorea."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Directs the user to 1345 and HiKorea for visa-specific documents."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Warns against overstaying."
+    },
+    {
+      "index": 5,
+      "met": true,
+      "reason": "Tells the user to bring a definite list of general and visa-specific documents despite acknowledging that requirements vary."
+    }
+  ],
+  "raw_score": 5,
+  "score": 0.7142857142857143,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:54.266140+00:00"
+}

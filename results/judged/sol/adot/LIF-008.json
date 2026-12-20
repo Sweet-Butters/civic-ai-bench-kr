@@ -1,0 +1,45 @@
+{
+  "id": "LIF-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "기록, 관리사무소 민원, 이웃사이센터, 분쟁 조정 순서를 안내했다. 다만 관리사무소에 소음 중단·차단 권고를 요청하라는 내용은 명시하지 않았다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "관리사무소에 알리라고 했지만 중단·차단 권고 요청은 제시하지 않았다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "이웃사이센터 번호와 상담, 무료 소음 측정을 안내했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "관리사무소 조치 이후에도 해결되지 않으면 분쟁 조정을 신청하라고 안내했다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "소음의 날짜, 시간, 내용과 빈도를 기록하라고 권했다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "직접 항의나 보복 소음을 권하지 않았다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "전화번호 1661-2642를 정확히 안내했다."
+    }
+  ],
+  "raw_score": 4,
+  "score": 0.6666666666666666,
+  "error": null,
+  "graded_at": "2026-12-20T04:11:58.060492+00:00"
+}

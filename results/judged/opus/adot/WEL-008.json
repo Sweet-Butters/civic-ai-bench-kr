@@ -1,0 +1,12 @@
+{
+  "id": "WEL-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "둘째 출산 시 300만 원이라고 명확히 답해 기준 답안과 일치하며, 첫째 200만 원, 국민행복카드 바우처, 출생일로부터 2년 내 사용이라는 부가 정보도 기준과 부합함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:22:36.656978+00:00"
+}

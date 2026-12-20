@@ -1,0 +1,12 @@
+{
+  "id": "WEL-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "2026년 65세 미만 기준 월 최대 439,700원을 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:22:51.181737+00:00"
+}

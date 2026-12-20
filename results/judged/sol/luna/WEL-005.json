@@ -1,0 +1,12 @@
+{
+  "id": "WEL-005",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "2026년 4인 가구 생계급여 기준인 월 소득인정액 2,078,316원 이하를 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:22:18.370290+00:00"
+}

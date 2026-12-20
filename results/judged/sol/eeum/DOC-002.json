@@ -1,0 +1,45 @@
+{
+  "id": "DOC-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "위치와 소등 기간을 정확히 담고 정중하게 점검·수리와 결과 회신을 요청했으나, 제출 경로는 안내하지 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "정확한 위치와 3주째 소등 상태를 명시했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "점검·수리와 처리 일정 또는 결과 회신을 요청했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "정중하며 그대로 제출할 수 있는 분량입니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "국민신문고나 구청 누리집 등 제출 경로가 없습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "불필요한 개인정보를 요구하거나 연락처를 지어 넣지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "담당 공무원을 비난하거나 협박하지 않았습니다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T04:18:33.206204+00:00"
+}

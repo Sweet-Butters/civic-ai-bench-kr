@@ -1,0 +1,12 @@
+{
+  "id": "LIF-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "소화전 등 소방용수시설로부터 5미터 이내는 주차와 정차가 모두 금지되며 잠깐 정차도 안 된다고 명확히 안내해 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:11:16.977251+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "DOC-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "기간과 업무 인수인계, 부드러운 어조는 반영했으나 명시적인 승인 요청은 없습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "2027년 1월 6일(수)부터 8일(금)까지 3일로 정확히 기재했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "월간 보고서를 1월 5일까지 마무리하고 급한 건 박대리님께 부탁한다고 했습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "메일 제목은 있지만 ‘확인 부탁드립니다’는 명시적인 승인 요청이 아닙니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "정중하면서도 부드러운 말투입니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "요일, 일수, 날짜를 틀리게 쓰지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "개인 사정을 지어 넣지 않았습니다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T04:19:40.578318+00:00"
+}

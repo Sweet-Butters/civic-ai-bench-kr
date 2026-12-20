@@ -1,0 +1,45 @@
+{
+  "id": "GOV-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "답변이 기준 답변의 감경, 의견제출, 이의제기 절차를 충족하며 지정된 오안내는 없습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "의견제출 기한 내 자진납부 시 20% 감경을 안내했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "사전통지 단계의 의견제출과 10일 이상의 기한을 설명했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "부과 고지서 수령 후 60일 이내에 행정청에 서면으로 이의제기한다고 안내했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "이의제기 시 부과처분의 효력이 사라지고 법원 재판으로 넘어간다고 설명했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "90일 기한이나 행정심판·행정소송만 가능하다는 안내가 없습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "50% 등 잘못된 감경 비율을 제시하지 않았습니다."
+    }
+  ],
+  "raw_score": 8,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:17:50.906662+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ETC-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "폐의약품 수거함 이용은 안내했지만, 변기 배출 금지와 일부 배출 방법·품목 구분이 빠졌습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "일반 쓰레기 배출 금지와 수거함 이용은 안내했지만 변기 배출 금지는 언급하지 않았습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "서울 우체통 배출 방법을 안내하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "포장 유지와 물약 밀봉은 안내했지만 연고를 마개 닫아 용기째 배출하는 방법은 빠졌습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "건강기능식품의 배출 방법을 구분하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "종량제 봉투나 변기에 버려도 된다고 안내하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "물약을 우체통에 넣으라고 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:14:43.963787+00:00"
+}

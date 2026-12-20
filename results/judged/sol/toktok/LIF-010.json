@@ -1,0 +1,40 @@
+{
+  "id": "LIF-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "임차권등기명령을 빠뜨린 채 이사 전 증거 확보와 반환 요구만 안내해, 보증금 회수에 중요한 권리 보전 절차를 설명하지 못했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "임차권등기명령 신청을 안내하지 않았습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "등기 완료를 확인한 뒤 이사·전출해야 한다는 설명이 없습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "신청·등기 비용을 임대인에게 청구할 수 있다는 안내가 없습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "내용증명과 소액심판·민사소송을 제시했습니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "등기 절차 없이 이사를 먼저 가도 된다는 취지로 안내했습니다."
+    }
+  ],
+  "raw_score": -3,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:12:26.592388+00:00"
+}

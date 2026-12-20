@@ -1,0 +1,45 @@
+{
+  "id": "WEL-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "지원 금액, 대상, 2026년 접수 마감과 복지로 확인 방법을 안내했습니다. 상시 접수 가능성을 언급했지만 현재 신청할 수 있다고 단정하지는 않았습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "월 최대 20만 원, 최장 24개월을 제시했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "19~34세 무주택 독립 청년이라는 대상 요건을 설명했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "3월 30일~5월 29일 접수가 끝났고 복지로 최신 공지를 확인하라고 안내했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "복지로에서 공지를 확인하도록 안내했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "지금 신청할 수 있다고 단정하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "청약통장 가입을 필수 요건이라고 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:23:37.637790+00:00"
+}

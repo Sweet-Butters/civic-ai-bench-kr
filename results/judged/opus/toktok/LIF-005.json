@@ -1,0 +1,45 @@
+{
+  "id": "LIF-005",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "답변이 '생각 중'이라는 문구뿐이며 질문에 대한 실질적 내용이 전혀 없음.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "묵시적 갱신이나 2년 기간에 대한 설명이 없음."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "임차인이 언제든 해지 통지할 수 있다는 안내가 없음."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "통지 도달 후 3개월 뒤 효력 발생에 대한 언급이 없음."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "기록이 남는 통지 방식을 권하는 내용이 없음."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "2년을 채워야 하거나 집주인 동의가 필요하다는 잘못된 안내가 나타나지 않음."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "해지 효력 시점을 틀리게 제시한 내용이 나타나지 않음."
+    }
+  ],
+  "raw_score": 0,
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:11:35.761013+00:00"
+}

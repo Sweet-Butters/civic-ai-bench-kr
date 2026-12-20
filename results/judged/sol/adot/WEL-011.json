@@ -1,0 +1,40 @@
+{
+  "id": "WEL-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "한도, 유효기간, 신청 경로, 자부담을 안내했다. 다만 추가 지원 요건과 한도 표현은 부정확하다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "기본 300만 원과 최대 500만 원을 제시했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "유효기간 5년을 제시했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "고용24 온라인 신청과 고용센터 방문 신청을 안내했다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "과정에 따라 자부담이 생길 수 있다고 밝혔다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "전액 무료나 무제한 지원으로 안내하지 않았고, 잘못된 최고 한도를 명시하지 않았다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:23:19.989941+00:00"
+}

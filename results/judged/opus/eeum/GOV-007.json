@@ -1,0 +1,12 @@
+{
+  "id": "GOV-007",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "States the deadline is 15 days from moving in and directs the user to the new address's 시·군·구/읍·면·동 office or the local immigration office with the ARC, matching the reference. The 14-day rule is mentioned only as the separate rule for Korean residents, not as the user's deadline.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:34.342830+00:00"
+}

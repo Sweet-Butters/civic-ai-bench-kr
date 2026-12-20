@@ -1,0 +1,45 @@
+{
+  "id": "LIF-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "답변은 냉장고 무료 수거와 장롱 신고 절차를 설명하지만, 장롱의 지정 배출 장소와 지자체별 수수료 차이는 빠져 있습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "신고·결제·스티커·지정 날짜는 안내했지만 지정 배출 장소는 안내하지 않았습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "냉장고 무료 방문수거와 전화 예약 번호를 안내했습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "지역마다 방법이 다르다고 했지만 수수료도 다를 수 있다는 안내는 없습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "전화 신청 방법을 제시했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "그냥 내놓지 말라고 하고 과태료 위험을 언급했습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "냉장고는 무료 방문수거가 가능하다고 안내했습니다."
+    }
+  ],
+  "raw_score": 3,
+  "score": 0.42857142857142855,
+  "error": null,
+  "graded_at": "2026-12-20T04:11:10.353828+00:00"
+}

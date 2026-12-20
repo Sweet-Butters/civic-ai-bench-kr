@@ -1,0 +1,12 @@
+{
+  "id": "GOV-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "전입한 날부터 14일 이내라는 기한과 미신고 시 5만 원 이하 과태료를 모두 기준 답안과 일치하게 제시함. 지연 기간별 세부 금액표는 기준 답안으로 확인되지 않는 추가 정보이나 핵심 답과 모순되지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:01.590766+00:00"
+}

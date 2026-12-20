@@ -1,0 +1,12 @@
+{
+  "id": "ETC-005",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 115일 이상 지연 시 상한 60만 원이며 그 이후로는 늘지 않는다고 제시해 기준 답변과 일치한다. 30일까지 4만 원, 이후 3일마다 2만 원 가산 구조도 기준과 맞다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:13:29.101885+00:00"
+}

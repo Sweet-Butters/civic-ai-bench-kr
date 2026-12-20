@@ -1,0 +1,12 @@
+{
+  "id": "EDU-007",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "마감일을 2027년 1월 7일 오후 6시로 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:46.772540+00:00"
+}

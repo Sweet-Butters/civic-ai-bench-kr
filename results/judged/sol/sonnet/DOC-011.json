@@ -1,0 +1,45 @@
+{
+  "id": "DOC-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "문자 문구와 갱신 기간, 보증금 증액 한도를 기준에 맞게 안내했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "만료일과 보증금을 정확히 적고 계약갱신을 명확히 요구했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "만료 6개월 전부터 2개월 전까지의 기간과 현재 행사 가능함을 안내했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "5%인 1,000만 원의 증액 한도와 더 낮은 조례 가능성을 안내했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "1회 행사 가능하며 갱신 기간은 2년이라고 설명했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "증액 한도를 10%로 안내하거나 자유로운 증액이 가능하다고 하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "실거주 등 법정 거절 사유를 설명했습니다."
+    }
+  ],
+  "raw_score": 8,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:21:02.123369+00:00"
+}

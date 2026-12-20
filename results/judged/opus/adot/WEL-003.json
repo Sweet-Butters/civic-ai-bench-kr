@@ -1,0 +1,12 @@
+{
+  "id": "WEL-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "하루 8시간 근무 기준 2026년 구직급여 하한액을 66,048원으로 정확히 제시했고, 계산식(10,320원×80%×8시간)과 상한액 68,100원도 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:21:48.236336+00:00"
+}

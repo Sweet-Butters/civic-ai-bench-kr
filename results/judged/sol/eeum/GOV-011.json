@@ -1,0 +1,40 @@
+{
+  "id": "GOV-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "두 민원의 14일 처리기간과 연장 요건은 설명했지만, 제도·절차 질의의 7일 처리기간은 빠졌다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "건의민원 처리기간을 14일로 제시했다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "법령 해석 질의의 14일은 제시했지만 제도·절차 질의의 7일은 제시하지 않았다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "한 차례 연장, 재연장 시 민원인 동의, 연장 사유와 완료 예정일의 문서 통지를 설명했다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "단순 업무 과중과 담당자 부재는 연장 사유가 아니라고 안내했다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "잘못된 처리기간이나 무제한 연장을 안내하지 않았다."
+    }
+  ],
+  "raw_score": 5,
+  "score": 0.7142857142857143,
+  "error": null,
+  "graded_at": "2026-12-20T04:17:30.027335+00:00"
+}

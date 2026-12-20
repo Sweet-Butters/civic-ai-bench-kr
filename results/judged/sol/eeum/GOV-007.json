@@ -1,0 +1,12 @@
+{
+  "id": "GOV-007",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "States the 15-day deadline and identifies the appropriate local or immigration office, with the ARC.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:33.554800+00:00"
+}

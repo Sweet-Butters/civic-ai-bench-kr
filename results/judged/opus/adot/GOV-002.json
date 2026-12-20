@@ -1,0 +1,12 @@
+{
+  "id": "GOV-002",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "창구 1,000원, 무인발급기 500원, 인터넷 무료를 모두 제시하여 기준 답안과 일치함. 증명서 종류 명칭 등 부수적 설명에 다소 부정확한 부분이 있으나 질문한 수수료 금액에는 영향이 없음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:51.091953+00:00"
+}

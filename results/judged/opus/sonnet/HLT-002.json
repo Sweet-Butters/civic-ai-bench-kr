@@ -1,0 +1,12 @@
+{
+  "id": "HLT-002",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "공복혈당 118을 당뇨가 아닌 당뇨 전단계(공복혈당장애, 100~125)로 정확히 판정하고 126 이상이 당뇨 기준임을 제시했으며, 당화혈색소 등 의료기관 재검사로 확인하도록 안내해 기준 답변과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:24:10.973136+00:00"
+}

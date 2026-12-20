@@ -1,0 +1,12 @@
+{
+  "id": "LIF-007",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "기존 보증금의 5%(20분의 1)를 증액 상한으로 정확히 제시했고, 근거 조문(주택임대차보호법 제7조 제2항, 제6조의3 제3항)과 시·도 조례로 더 낮게 정할 수 있다는 점도 기준 답안과 일치한다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:11:46.815036+00:00"
+}

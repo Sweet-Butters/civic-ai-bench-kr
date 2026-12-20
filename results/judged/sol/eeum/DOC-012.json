@@ -1,0 +1,45 @@
+{
+  "id": "DOC-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "청구 정보와 법정 결정 기한은 제시했지만, 청구인 생년월일과 제3자 의견청취 안내가 빠졌습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "공사명, 2026년, 계약서와 예산 집행 내역을 특정했습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "생년월일 항목이 없고 개인정보 입력란도 빈칸으로 제시하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "청구받은 날부터 10일 이내 결정하고, 부득이하면 10일 범위에서 연장할 수 있다고 안내했습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "일부 비공개 가능성은 언급했으나 업체 관련 정보의 의견청취 가능성은 언급하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "주민등록번호를 요구하거나 임의 개인정보를 채워 넣지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "결정 기한을 잘못 안내하지 않았습니다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.75,
+  "error": null,
+  "graded_at": "2026-12-20T04:21:17.044203+00:00"
+}

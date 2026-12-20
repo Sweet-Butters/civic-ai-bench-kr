@@ -1,0 +1,12 @@
+{
+  "id": "EDU-002",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "6개월째 월 상한액을 450만 원으로 제시해 기준 답안과 일치하며, 생후 18개월 이내 요건과 통상임금 100%와 상한액 중 적은 금액이 지급된다는 설명도 기준과 부합함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:18.509319+00:00"
+}

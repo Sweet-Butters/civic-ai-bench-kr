@@ -1,0 +1,12 @@
+{
+  "id": "LIF-009",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "기준 금액을 3,000만 원 이하(초과하지 않는 금액)로 정확히 제시하고, 공사대금 2,500만 원은 소액사건으로 진행할 수 있다고 답해 기준 답변과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:12:06.285348+00:00"
+}

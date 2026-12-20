@@ -1,0 +1,12 @@
+{
+  "id": "EDU-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 현재 금리를 연 1.7%(2026년 2학기 기준, 동결)로 명확히 제시하여 기준 답안과 일치하며, 과거 금리나 틀린 금리를 현재 금리로 제시하지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:46.399020+00:00"
+}

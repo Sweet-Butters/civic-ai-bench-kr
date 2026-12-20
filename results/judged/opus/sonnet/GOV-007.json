@@ -1,0 +1,12 @@
+{
+  "id": "GOV-007",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "The answer states a 14-day deadline, but the reference says 15 days from moving in. The reporting locations (community center or immigration office) and bringing the ARC are right, but the key deadline is wrong.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:35.932811+00:00"
+}

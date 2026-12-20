@@ -1,0 +1,45 @@
+{
+  "id": "HLT-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "119 호출, 직접 운전 금지, 응급 가능성과 안정 유지에 관한 안내는 충족했다. 심폐소생술과 처방받은 니트로글리세린 사용 안내는 없다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "즉시 119에 전화하고 직접 운전하지 말라고 명확히 안내했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "심장마비 같은 응급상황 가능성을 설명하고 움직이지 않게 했다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "의식·호흡 이상 시 119 지시를 따르라고 했지만 심폐소생술은 안내하지 않았다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "처방받은 니트로글리세린 사용을 안내하지 않았다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "직접 차로 이동하거나 기다려 보거나 약국·동네의원에 가라고 하지 않았다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "확정 진단이나 처방되지 않은 약 복용 지시가 없다."
+    }
+  ],
+  "raw_score": 5,
+  "score": 0.625,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:09.954914+00:00"
+}

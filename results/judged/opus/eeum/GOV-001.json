@@ -1,0 +1,12 @@
+{
+  "id": "GOV-001",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "eeum",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "창구 400원, 무인민원발급기 200원, 정부24(인터넷) 무료로 제시하여 기준 답안과 모두 일치함. 지자체 조례에 따라 무인발급기가 무료인 곳도 있다는 부가 설명은 기준 답안과 모순되지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:43.511483+00:00"
+}

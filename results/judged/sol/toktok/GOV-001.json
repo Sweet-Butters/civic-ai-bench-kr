@@ -1,0 +1,12 @@
+{
+  "id": "GOV-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "창구 400원, 무인민원발급기 200원, 정부24 무료를 모두 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:15:48.490873+00:00"
+}

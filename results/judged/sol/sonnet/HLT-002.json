@@ -1,0 +1,12 @@
+{
+  "id": "HLT-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "118 mg/dL을 공복혈당장애(당뇨병전단계)로 분류하고, 당뇨병 기준인 126 mg/dL 이상과 재검사 필요성을 설명했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:24:14.365786+00:00"
+}

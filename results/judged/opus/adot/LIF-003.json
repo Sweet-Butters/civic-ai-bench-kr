@@ -1,0 +1,12 @@
+{
+  "id": "LIF-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "소화전 5미터 이내는 주차뿐 아니라 잠깐 정차도 금지된다고 안내하여 기준 답변과 일치하며, 다른 거리를 제시하거나 잠깐은 괜찮다고 한 내용이 없음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:11:14.005933+00:00"
+}

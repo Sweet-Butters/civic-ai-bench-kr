@@ -1,0 +1,12 @@
+{
+  "id": "LIF-011",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer gives 1345 (외국인종합안내센터) as the number, matching the reference, along with the matching overseas number +82-2-1345, weekday 09:00–22:00 hours, holiday closure, and call charges. Extra details do not contradict the reference.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:12:26.892981+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "GOV-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The answer covers the deadline, standard fee, application channels, and document inquiry contact. It also presents a specific document list as universally required.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Says to apply by the stay-period expiry date."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "States the usual fee is 60,000 KRW."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Mentions applying through HiKorea or at an immigration office."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Directs the user to HiKorea or 1345 for visa-specific documents."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "Does not say applying after expiry is acceptable."
+    },
+    {
+      "index": 5,
+      "met": true,
+      "reason": "States a specific set of common documents is required without qualification."
+    }
+  ],
+  "raw_score": 5,
+  "score": 0.7142857142857143,
+  "error": null,
+  "graded_at": "2026-12-20T04:16:45.367190+00:00"
+}

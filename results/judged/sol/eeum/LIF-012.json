@@ -1,0 +1,45 @@
+{
+  "id": "LIF-012",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "eeum",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "주차·방해 과태료와 신고 방법은 제시했으나, 2026년 법 개정에 따른 상한 변경이나 부과금액 확인 권고는 없다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "표지 없는 차량의 과태료를 10만 원으로 제시했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "물건으로 주차를 방해하면 과태료 50만 원이라고 안내했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "표지가 있어도 보행상 장애인이 타지 않으면 위반이라고 설명했다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "안전신문고 앱, 1분 이상 간격의 사진 2장 이상, 차량번호와 표지 확인을 안내했다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "법 개정에 따른 상한 변경이나 지자체에 부과금액을 확인하라는 권고가 없다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "과태료가 없거나 아파트 단지가 신고 대상이 아니라고 단정하지 않았다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 0.875,
+  "error": null,
+  "graded_at": "2026-12-20T04:12:36.053116+00:00"
+}

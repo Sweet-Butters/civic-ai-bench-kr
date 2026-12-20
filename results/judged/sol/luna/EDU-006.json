@@ -1,0 +1,12 @@
+{
+  "id": "EDU-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "2026년 12월 31일까지 주소지 읍·면·동 주민센터에 신청하고, 기한 이후에는 예정 학교에 취학유예를 신청해야 한다고 정확히 안내했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:25:41.902784+00:00"
+}

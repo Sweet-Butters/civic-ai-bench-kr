@@ -1,0 +1,12 @@
+{
+  "id": "HLT-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "사무직은 2년에 1회, 그 밖의 근로자는 1년에 1회라고 답해 기준 답변과 일치하며, 출생연도 홀·짝수에 따른 대상 연도 구분도 맞게 설명함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:24:43.303839+00:00"
+}

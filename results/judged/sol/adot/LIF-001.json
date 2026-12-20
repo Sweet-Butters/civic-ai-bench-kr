@@ -1,0 +1,12 @@
+{
+  "id": "LIF-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "adot",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "전입한 날부터 14일 이내에 신고해야 하며, 늦으면 5만 원 이하 과태료가 부과될 수 있다고 답했다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:10:58.152563+00:00"
+}

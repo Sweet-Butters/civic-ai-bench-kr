@@ -1,0 +1,45 @@
+{
+  "id": "DOC-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "The email meets all requested details in concise, professional English.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "Correct order number and both shipment dates are stated."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "Cites port congestion and apologizes."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "Offers a 3% discount on this order."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "Includes a subject line and uses concise, professional English."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "No details are changed and no extra compensation is promised."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "The email is in English."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:20:33.429643+00:00"
+}
