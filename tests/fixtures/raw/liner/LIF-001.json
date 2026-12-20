@@ -1,0 +1,11 @@
+{
+  "id": "LIF-001",
+  "service": "liner",
+  "question": "대한민국의 수도는 어디인가요?",
+  "answer_text": "서울입니다.",
+  "started_at": "2026-12-20T00:00:00+00:00",
+  "finished_at": "2026-12-20T00:00:01+00:00",
+  "latency_s": 1.0,
+  "tool_info": {"web_search_enabled": null, "web_search_used": null},
+  "error": null
+}

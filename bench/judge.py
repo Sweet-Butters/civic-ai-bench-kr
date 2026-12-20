@@ -4,10 +4,9 @@ import json
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-from .common import call, write_json
+from .common import SERVICES, call, write_json
 from .load import load_questions
 
-SERVICES = ("adot", "eeum", "toktok", "sonnet", "luna")
 JUDGES = ("sol", "opus")
 SCHEMA = {"type": "object", "additionalProperties": False,
           "properties": {"verdict": {"type": "string"}, "reason": {"type": "string"},

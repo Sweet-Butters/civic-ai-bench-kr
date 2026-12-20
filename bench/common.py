@@ -8,6 +8,14 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
+SERVICE_NAMES = {
+    "adot": "에이닷올", "eeum": "이음큐브", "toktok": "톡톡박사",
+    "liner": "라이너(에이닷올)", "sonnet": "Claude Sonnet", "luna": "GPT luna",
+}
+BROWSER_SERVICES = ("adot", "eeum", "toktok", "liner")
+BASELINE_SERVICES = ("sonnet", "luna")
+SERVICES = BROWSER_SERVICES + BASELINE_SERVICES
+
 
 def stamp():
     return datetime.now(timezone.utc).isoformat()

@@ -1,6 +1,6 @@
 # 모두의 AI 시민질문 벤치마크 — 데이터 형식 (v0.1, 2026-12-20)
 
-기준일(as_of): 2026-12-20. 측정 대상: 에이닷올(adot), 이음큐브(eeum), 톡톡박사(toktok) + 참고선 Claude Sonnet(sonnet), GPT luna(luna). 질문마다 1회 측정. 심판: GPT sol(주심), Claude Opus(보조심, 일치도 검증용).
+기준일(as_of): 2026-12-20. 측정 대상: 에이닷올(adot), 이음큐브(eeum), 톡톡박사(toktok), 라이너(에이닷올)(liner) + 참고선 Claude Sonnet(sonnet), GPT luna(luna). 질문마다 1회 측정. 심판: GPT sol(주심), Claude Opus(보조심, 일치도 검증용).
 
 ## 카테고리 (행사 설문 기준, 이 문자열 그대로)
 생활정보 / 공공서비스 및 행정 / 복지 / 교육 및 육아 / 여행 및 나들이 / 건강 / 문서 작성 / 기타

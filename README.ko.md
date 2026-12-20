@@ -18,7 +18,7 @@ python -m unittest discover -s tests -v
 
 ## 수집과 채점
 
-에이닷올(`adot`), 이음큐브(`eeum`), 톡톡박사(`toktok`)는 별도 수집자가 브라우저에서 2026-12-20 기준 질문당 1회 측정합니다. `sonnet`, `luna`(`gpt-6-luna`) 참고선은 CLI에서 1회 측정합니다. Claude에는 `WebSearch,WebFetch`를 허용하고 Codex에는 `web_search="live"`를 설정합니다. `tool_info`는 검색 설정 여부와 실제 도구 이벤트 관찰 여부를 구분합니다.
+에이닷올(`adot`), 이음큐브(`eeum`), 톡톡박사(`toktok`), 라이너(에이닷올)(`liner`)는 별도 수집자가 브라우저에서 2026-12-20 기준 질문당 1회 측정합니다. 라이너는 에이닷올 안의 라이너 탭이며 응답은 `results/raw/liner/<id>.json`에 저장합니다. `sonnet`, `luna`(`gpt-6-luna`) 참고선은 CLI에서 1회 측정합니다. Claude에는 `WebSearch,WebFetch`를 허용하고 Codex에는 `web_search="live"`를 설정합니다. `tool_info`는 검색 설정 여부와 실제 도구 이벤트 관찰 여부를 구분합니다.
 
 서비스 이름을 숨긴 채 주심 `gpt-6-sol`(추론 강도 medium)과 보조심 Opus가 독립 채점합니다. 주심은 `--output-schema`로 JSON을 강제하고 결과를 `results/judged/sol/`에 저장합니다. Opus 결과는 `results/judged/opus/`에 저장하며 생략할 수 있습니다. 모델명이 거절되면 해당 오류를 채점 JSON에 기록합니다. fact는 정답/오답/미시도, rubric은 항목별 충족 여부를 채점합니다. 음수 항목은 금지한 행동이 실제 나타났을 때 적용됩니다. 정규화 점수는 `max(0, 충족 항목 점수 합) / 양수 항목 점수 합`입니다. **최종 점수는 Sol 점수만 사용**하고 Opus는 일치도 검증에만 사용합니다.
 

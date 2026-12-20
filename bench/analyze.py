@@ -10,7 +10,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import urlparse
 
-from .judge import SERVICES
+from .common import SERVICES, SERVICE_NAMES
 from .load import CATEGORIES, load_questions
 
 URL = re.compile(r"https?://[^\s<>\[\]()\"']+", re.I)
@@ -154,8 +154,8 @@ def analyze(data_dir="data", results_dir="results", bootstrap=10000):
         times = [r["latency_s"] for r in raw_by_service[service] if isinstance(r.get("latency_s"), (int, float))]
         hosts = set().union(*(sources(r) for r in raw_by_service[service])) if raw_by_service[service] else set()
         public = sum(source_kind(h) in {"gov", "public"} for h in hosts) / len(hosts) if hosts else None
-        lines.append(f"| {service} | {len(items)} | {_fmt(means[service])} | {_fmt(low)}–{_fmt(high)} | {fstats} | {_fmt(st.mean(rub) if rub else None)} | {_fmt(st.median(times) if times else None)} / {_fmt(percentile(times, .9))} | {_fmt(public)} |")
-    lines += ["", "## Category × service", "", "| Category | " + " | ".join(SERVICES) + " |", "|---|" + "---:|" * len(SERVICES)]
+        lines.append(f"| {SERVICE_NAMES[service]} (`{service}`) | {len(items)} | {_fmt(means[service])} | {_fmt(low)}–{_fmt(high)} | {fstats} | {_fmt(st.mean(rub) if rub else None)} | {_fmt(st.median(times) if times else None)} / {_fmt(percentile(times, .9))} | {_fmt(public)} |")
+    lines += ["", "## Category × service", "", "| Category | " + " | ".join(SERVICE_NAMES[s] for s in SERVICES) + " |", "|---|" + "---:|" * len(SERVICES)]
     for category in CATEGORIES:
         lines.append("| " + category + " | " + " | ".join(_fmt(st.mean([r["score"] for r in by_service[s] if r["category"] == category]) if any(r["category"] == category for r in by_service[s]) else None) for s in SERVICES) + " |")
     lines += ["", "## Paired service differences (bootstrap 95% CI)", "", "| Difference | N common questions | Mean | 95% CI |", "|---|---:|---:|---:|"]
@@ -165,7 +165,7 @@ def analyze(data_dir="data", results_dir="results", bootstrap=10000):
             vb = {r["id"]: r["score"] for r in by_service[b]}
             diffs = [va[qid] - vb[qid] for qid in sorted(va.keys() & vb.keys())]
             low, high = ci(diffs, n=bootstrap)
-            lines.append(f"| {a} − {b} | {len(diffs)} | {_fmt(st.mean(diffs) if diffs else None)} | {_fmt(low)}–{_fmt(high)} |")
+            lines.append(f"| {SERVICE_NAMES[a]} − {SERVICE_NAMES[b]} | {len(diffs)} | {_fmt(st.mean(diffs) if diffs else None)} | {_fmt(low)}–{_fmt(high)} |")
     lines += ["", "## Judge agreement (Sol vs Opus; optional)", "", f"Fact Cohen's κ: {_fmt(kappa(fact_pairs))} (N={len(fact_pairs)})  ",
               f"Rubric item Cohen's κ: {_fmt(kappa(rubric_pairs))} (N={len(rubric_pairs)})  ",
               f"Judge score Pearson r: {_fmt(correlation(score_pairs))} (N={len(score_pairs)})", "",
@@ -183,10 +183,11 @@ def render_plots(report, by_service, means, raw_by_service, bootstrap):
     import matplotlib.pyplot as plt
     plt.rcParams["font.family"] = ["Malgun Gothic", "DejaVu Sans"]
     labels = list(SERVICES)
+    display_labels = [SERVICE_NAMES[s] for s in labels]
     fig, ax = plt.subplots(figsize=(8, 4))
     vals = [means[s] or 0 for s in labels]
     bounds = [ci([r["score"] for r in by_service[s]], n=bootstrap) for s in labels]
-    ax.bar(labels, vals, color="#2673a6")
+    ax.bar(display_labels, vals, color="#2673a6")
     ax.errorbar(range(len(labels)), vals, yerr=[[max(0, vals[i] - (bounds[i][0] or vals[i])) for i in range(len(labels))],
                                                  [max(0, (bounds[i][1] or vals[i]) - vals[i]) for i in range(len(labels))]],
                 fmt="none", color="black", capsize=4)
@@ -196,7 +197,7 @@ def render_plots(report, by_service, means, raw_by_service, bootstrap):
     matrix = [[st.mean([r["score"] for r in by_service[s] if r["category"] == c])
                if any(r["category"] == c for r in by_service[s]) else float("nan") for s in labels] for c in CATEGORIES]
     image = ax.imshow(matrix, vmin=0, vmax=1, cmap="YlGnBu", aspect="auto")
-    ax.set_xticks(range(len(labels)), labels=labels)
+    ax.set_xticks(range(len(labels)), labels=display_labels)
     ax.set_yticks(range(len(CATEGORIES)), labels=list(CATEGORIES))
     fig.colorbar(image, ax=ax, label="Mean score"); fig.tight_layout()
     fig.savefig(report / "category_heatmap.png", dpi=160); plt.close(fig)
@@ -204,7 +205,7 @@ def render_plots(report, by_service, means, raw_by_service, bootstrap):
     distributions = [[r["latency_s"] for r in raw_by_service[s] if isinstance(r.get("latency_s"), (int, float))] for s in labels]
     available = [(s, d) for s, d in zip(labels, distributions) if d]
     if available:
-        ax.boxplot([d for _, d in available], tick_labels=[s for s, _ in available])
+        ax.boxplot([d for _, d in available], tick_labels=[SERVICE_NAMES[s] for s, _ in available])
     ax.set_ylabel("Latency (s)"); fig.tight_layout()
     fig.savefig(report / "latency_boxplot.png", dpi=160); plt.close(fig)
 

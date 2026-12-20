@@ -4,7 +4,7 @@ import json
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-from .common import call, write_json
+from .common import BASELINE_SERVICES, call, write_json
 from .load import load_questions
 
 
@@ -57,7 +57,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--data-dir", default="data")
     p.add_argument("--results-dir", default="results")
-    p.add_argument("--services", nargs="+", choices=["sonnet", "luna"], default=["sonnet", "luna"])
+    p.add_argument("--services", nargs="+", choices=BASELINE_SERVICES, default=BASELINE_SERVICES)
     p.add_argument("--concurrency", type=int, default=3)
     args = p.parse_args()
     if args.concurrency < 1:

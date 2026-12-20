@@ -1,9 +1,11 @@
 import json
+import shutil
 import tempfile
 import unittest
 from pathlib import Path
 
 from bench.analyze import analyze, kappa
+from bench.common import BROWSER_SERVICES, SERVICES, SERVICE_NAMES, write_json
 from bench.judge import grade_one
 from bench.load import load_questions
 from bench.run_baseline import collect
@@ -46,11 +48,26 @@ class PipelineTests(unittest.TestCase):
                     self.assertEqual(collect(q, service, root, fake_run)[1], "skipped")
                     for judge in ("sol", "opus"):
                         self.assertEqual(grade_one(q, service, judge, root, fake_run)[1], "ok")
+            browser_fixture = FIXTURES / "raw" / "liner" / "LIF-001.json"
+            for service in BROWSER_SERVICES:
+                raw_path = root / "raw" / service / "LIF-001.json"
+                if service == "liner":
+                    raw_path.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copyfile(browser_fixture, raw_path)
+                else:
+                    record = json.loads(browser_fixture.read_text(encoding="utf-8"))
+                    record["service"] = service
+                    write_json(raw_path, record)
+                for judge in ("sol", "opus"):
+                    self.assertEqual(grade_one(questions[0], service, judge, root, fake_run)[1], "ok")
             report = analyze(FIXTURES, root, bootstrap=100)
             for filename in ("summary.md", "scores.csv", "scores_ci.png", "category_heatmap.png", "latency_boxplot.png"):
                 self.assertTrue((report / filename).exists(), filename)
             self.assertIn("1.000", (report / "summary.md").read_text(encoding="utf-8"))
             self.assertIn("Final scores use Sol alone", (report / "summary.md").read_text(encoding="utf-8"))
+            rows = (report / "scores.csv").read_text(encoding="utf-8-sig").splitlines()
+            self.assertEqual({row.split(",")[1] for row in rows[1:]}, set(SERVICES))
+            self.assertIn(SERVICE_NAMES["liner"], (report / "summary.md").read_text(encoding="utf-8"))
 
     def test_primary_score_without_opus(self):
         q = load_questions(FIXTURES)[0]
@@ -61,7 +78,7 @@ class PipelineTests(unittest.TestCase):
             report = analyze(FIXTURES, root, bootstrap=100)
             summary = (report / "summary.md").read_text(encoding="utf-8")
             self.assertIn("Sol primary grades: 1. Paired Opus grades: 0", summary)
-            self.assertIn("| luna | 1 | 1.000", summary)
+            self.assertIn("| GPT luna (`luna`) | 1 | 1.000", summary)
 
     def test_opus_disagreement_does_not_change_score(self):
         q = load_questions(FIXTURES)[0]
@@ -76,7 +93,7 @@ class PipelineTests(unittest.TestCase):
             report = analyze(FIXTURES, root, bootstrap=100)
             summary = (report / "summary.md").read_text(encoding="utf-8")
             self.assertIn("Sol primary grades: 1. Paired Opus grades: 1", summary)
-            self.assertIn("| luna | 1 | 1.000", summary)
+            self.assertIn("| GPT luna (`luna`) | 1 | 1.000", summary)
 
     def test_sol_model_error_preserved(self):
         q = load_questions(FIXTURES)[0]
