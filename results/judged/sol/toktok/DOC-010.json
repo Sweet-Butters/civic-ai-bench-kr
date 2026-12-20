@@ -1,0 +1,45 @@
+{
+  "id": "DOC-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "초안에 학생 이름과 결석 기간은 정확하지만, 진단·요양 사유와 작성일이 빠져 제출용 결석계로는 미완성입니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "박예시, 3학년, 12월 15일(화)부터 17일(목)까지 3일을 정확히 기재했습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "진료확인서는 명시했지만 독감 진단과 요양은 기재하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "보호자 서명란은 있으나 작성일이 없습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "증빙 서류 인정 기준을 학교에 확인하라는 안내가 없습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "출석 인정 여부를 단정하거나 병명을 꾸며 쓰라고 권하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "기재한 날짜와 요일은 정확합니다."
+    }
+  ],
+  "raw_score": 3,
+  "score": 0.42857142857142855,
+  "error": null,
+  "graded_at": "2026-12-20T06:37:12.382072+00:00"
+}
