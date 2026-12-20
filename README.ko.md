@@ -1,29 +1,55 @@
-# 모두의 AI 시민질문 벤치마크
+# 한국 시민 AI 벤치마크
 
-한국 시민 질문에 대한 서비스 응답을 재현 가능하게 수집·채점·분석하는 도구입니다. 데이터 형식은 [SCHEMA.md](SCHEMA.md)를 따릅니다. 본 질문 100개가 아직 준비되지 않아도 일부 파일만으로 실행됩니다. `tests/fixtures`는 합성 테스트 데이터이며 본 평가에 포함하지 않습니다.
+“모두의 AI”의 A.(에이닷올, SKT), 이음큐브(KT·Daum), 톡톡박사(Kakao)와 에이닷올 안의 라이너, Claude Sonnet, GPT luna를 평가하는 한국 시민 질문 벤치마크입니다.
 
-## 설치와 실행
+> **독립 프로젝트.** 개인이 만들었으며 정부 또는 서비스 운영사와 관계없습니다. 결과는 **2026-12-20** 하루에 질문당 한 번 측정한 스냅숏입니다. 상표는 각 소유자의 것입니다.
 
-Python 3.13과 그래프용 Matplotlib가 필요합니다: `python -m pip install matplotlib`.
+## 배경
+
+출시 직후 정확성에 대한 불만이 많았지만 서비스를 반복해서 측정할 수단이 없었습니다. 이 벤치마크는 시민이 실제로 물을 법한 질문 100개를 사용합니다. 분야는 복지, 공공서비스 및 행정, 건강, 교육 및 육아, 여행 및 나들이, 생활정보, 문서 작성, 기타의 8개입니다. 각 질문에는 공식 출처로 확인한 정답과 유효기간을 붙입니다. 정확한 카테고리 이름과 문항 형식은 [SCHEMA.md](SCHEMA.md)에 있습니다.
+
+## 결과
+
+<!-- RESULTS:START -->
+<!-- RESULTS:END -->
+
+보고서 그래프(`analyze` 명령으로 생성):
+
+- [점수와 95% 신뢰구간](results/report/scores_ci.png)
+- [카테고리별 점수](results/report/category_heatmap.png)
+- [응답시간](results/report/latency_boxplot.png)
+
+## 방법
+
+질문 100개는 SimpleQA 방식의 짧고 검증 가능한 `fact` 정답과 HealthBench 방식의 항목별 `rubric` 채점을 사용합니다. 기준 정답은 정부·공공기관·법령의 원문에서 확인하며 `as_of`와 `valid_until` 날짜를 둡니다.
+
+브라우저 서비스에는 사람 계정으로 ego-lite를 이용해 질문을 자동 입력했습니다. 참고선인 Claude Sonnet과 GPT luna는 웹검색을 켠 CLI로 실행했습니다. 해당 서비스마다 문항당 한 번 제출했습니다. 주심은 GPT sol, 보조심은 Claude Opus이며 둘 다 서비스 이름을 가린 답변을 봅니다. 보고 점수는 sol이 결정하고 Opus는 Cohen의 κ를 포함한 심판 일치도 공개에 사용합니다. 보고서는 질문 단위 부트스트랩 10,000회로 95% 신뢰구간을 구하고, 서비스 간 차이는 공통 문항끼리 비교합니다. 출처 분석은 인용된 도메인을 정부·공공·뉴스·블로그·기타로 분류합니다. 도메인 수만으로 인용의 정확성을 판단할 수는 없습니다.
+
+## 한계
+
+문항당 1회 측정으로는 응답 변동성을 알 수 없습니다. LLM 심판은 익숙한 답변 스타일을 선호할 수 있으며 Opus–Sonnet, sol–luna 사이의 같은 회사 모델 편향 가능성도 있습니다. 라이너는 50문항 부분집합으로 측정했으므로 그 분모를 함께 봐야 합니다. 브라우저 자동 입력은 서비스 약관상 회색지대일 수 있어 수집을 재현하는 사람은 각자 판단해야 합니다. 기준 정답은 만료될 수 있습니다. 예를 들어 2027-04에 기초연금 기준이 바뀐다면 다시 확인해야 합니다. 수집 실패와 누락 답변은 성공한 응답으로 간주하지 않고 분모와 함께 보고해야 합니다.
+
+## 데이터와 라이선스
+
+코드는 [MIT](LICENSE), 질문 데이터는 [CC BY 4.0](DATA_LICENSE)입니다. 답변 원문은 각 서비스의 출력으로 인용과 분석 목적으로 포함하며, 데이터 라이선스로 소유권을 주장하지 않습니다. 계정 이름은 가리고 대화 주소는 삭제하며 수집 캡처 이미지는 저장소에 포함하지 않습니다.
+
+## 재현 방법
+
+Python 3.13을 사용합니다. 그래프를 만들려면 `python -m pip install matplotlib`로 Matplotlib를 설치합니다. 브라우저 수집에는 설정된 ego-lite 브라우저와 각 서비스의 사람 계정이 필요합니다.
 
 ```sh
 python -m bench.load --data-dir data
+bash collect/run.sh adot
+bash collect/run.sh eeum
+bash collect/run.sh toktok
+bash collect/run.sh liner
 python -m bench.run_baseline --data-dir data --results-dir results --concurrency 3
 python -m bench.judge --data-dir data --results-dir results --concurrency 3
 python -m bench.analyze --data-dir data --results-dir results
-python -m unittest discover -s tests -v
 ```
 
-참고선은 `--services sonnet luna`로 선택할 수 있고, 채점 시 `--no-opus`를 주면 보조심을 생략합니다. 이미 있는 응답·채점 JSON은 오류 기록도 포함하여 건너뜁니다. 재시도하려면 해당 JSON만 삭제합니다. 참고선 모델은 빈 임시 폴더에서 실행하며 질문 문장만 입력합니다. 질문이나 fixture에 개인정보를 넣지 마세요.
+`collect/run.sh`는 브라우저 서비스별로 실행하며 `--ids ID1,ID2`, `--limit N`, `--test`를 받습니다. 참고선은 `--services sonnet luna`로 선택하고 보조심은 `--no-opus`로 생략할 수 있습니다. Python 명령은 오류 기록을 포함해 기존 응답·채점 파일을 건너뜁니다. 재시도하려면 해당 오류 JSON을 삭제합니다. 보고서를 해석하기 전에 수집 실패를 확인하세요.
 
-## 수집과 채점
+## 기여
 
-에이닷올(`adot`), 이음큐브(`eeum`), 톡톡박사(`toktok`), 라이너(에이닷올)(`liner`)는 별도 수집자가 브라우저에서 2026-12-20 기준 질문당 1회 측정합니다. 라이너는 에이닷올 안의 라이너 탭이며 응답은 `results/raw/liner/<id>.json`에 저장합니다. `sonnet`, `luna`(`gpt-6-luna`) 참고선은 CLI에서 1회 측정합니다. Claude에는 `WebSearch,WebFetch`를 허용하고 Codex에는 `web_search="live"`를 설정합니다. `tool_info`는 검색 설정 여부와 실제 도구 이벤트 관찰 여부를 구분합니다.
-
-서비스 이름을 숨긴 채 주심 `gpt-6-sol`(추론 강도 medium)과 보조심 Opus가 독립 채점합니다. 주심은 `--output-schema`로 JSON을 강제하고 결과를 `results/judged/sol/`에 저장합니다. Opus 결과는 `results/judged/opus/`에 저장하며 생략할 수 있습니다. 모델명이 거절되면 해당 오류를 채점 JSON에 기록합니다. fact는 정답/오답/미시도, rubric은 항목별 충족 여부를 채점합니다. 음수 항목은 금지한 행동이 실제 나타났을 때 적용됩니다. 정규화 점수는 `max(0, 충족 항목 점수 합) / 양수 항목 점수 합`입니다. **최종 점수는 Sol 점수만 사용**하고 Opus는 일치도 검증에만 사용합니다.
-
-보고서에는 질문 단위 부트스트랩 10,000회(고정 시드), 공통 질문에 대한 서비스 쌍 차이, Sol 기준 정답률, 응답시간 중앙값과 p90이 포함됩니다. Opus 채점이 있으면 Cohen의 κ 및 심판 점수 상관도 표시합니다. 출처 비율은 답변·메타데이터에 나온 고유 도메인을 규칙으로 분류한 값입니다. 오답 유형은 Sol 근거의 숫자·오래된 정보·못 찾음/거절·지어냄 관련 키워드로 처음 일치하는 항목에 태깅합니다. 출처의 정확성이나 오답 원인을 확정하는 분석은 아닙니다.
-
-## 한계와 기여
-
-질문당 1회 측정이므로 응답 변동을 알 수 없습니다. 소규모 표본에서는 카테고리 결과와 신뢰구간이 불안정합니다. 심판 모델 편향과 브라우저/CLI 측정 환경 차이도 있습니다. 질문과 정답 PR 규칙은 [CONTRIBUTING.md](CONTRIBUTING.md)에 있습니다. 코드는 [MIT](LICENSE), 데이터는 [CC BY 4.0](DATA_LICENSE)입니다.
+질문이나 정답은 [SCHEMA.md](SCHEMA.md)에 맞춰 PR로 제출하세요. 정확한 카테고리와 ID 형식을 지키고 공식 출처 원문을 인용하며 `as_of`와 `valid_until`을 설정해야 합니다. 재측정 결과에는 서비스, 날짜, 문항 ID, 수집 방법, 실패 내역, 답변 원문 기록을 포함해 2026-12-20 스냅숏과 구분하세요. 자세한 규칙은 [CONTRIBUTING.md](CONTRIBUTING.md)에 있습니다.
