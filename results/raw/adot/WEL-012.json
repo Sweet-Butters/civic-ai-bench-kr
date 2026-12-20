@@ -1,0 +1,33 @@
+{
+  "id": "WEL-012",
+  "service": "adot",
+  "question": "청년 월세 지원 지금 신청할 수 있어요? 얼마 받는지도 알려주세요",
+  "answer_text": "지금 2026년 청년 월세 지원 신청은 이미 마감됐어요 😅\n올해 접수 기간은 3월 30일(월) ~ 5월 29일(금) 이었고, 지금은 종료된 상태예요.\n\n얼마 받는지는 이래요:\n\n월 최대 20만원을 본인 계좌로 현금 지급\n최장 24개월까지 지원 → 총 최대 480만원\n대상은 만 19~34세 무주택 청년이고, 소득·재산 기준이 따로 있어요\n\n다음 기회는 아직 일정이 발표되지 않았어요.\n보통 매년 초~봄에 모집 공고가 나오니까, 복지로(bokjiro.go.kr) 나 주민센터(행정복지센터) 에서 내년 공지가 올라오는 걸 확인해 보시면 돼요!\n\n더 자세한 소득 기준이나 내가 해당되는지 궁금하시면 말씀해 주세요 💬",
+  "sources": [
+    {
+      "title": "청년월세지원 2026 신청방법·대상·마감 총정리 — 5월 29일까지 월 최대 20만원 - 기독일보",
+      "url": "https://www.christiandaily.co.kr/news/159857"
+    },
+    {
+      "title": "「2026년 청년월세 지원사업」모집",
+      "url": "https://youth.gg.go.kr/gg/intro/notice.do?mode=view&articleNo=9242&title=%25E3%2580%258C2026%25EB%2585%2584+%25EC%25B2%25AD%25EB%2585%2584%25EC%259B%2594%25EC%2584%25B8+%25EC%25A7%2580%25EC%259B%2590%25EC%2582%25AC%25EC%2597%2585%25E3%2580%258D%25EB%25AA%25A8%25EC%25A7%2591"
+    },
+    {
+      "title": "34세 🏡 부모님과 별도 거주하는 무주택 포천시 청년 ✔️ 지원내용 💸 최대 480만원 지원 (월 최대 20만원 × 24개월) ✔️ 신청방법 💻 온라인: 복지로 홈페이지 🏢 방문",
+      "url": "https://www.facebook.com/newspcs21/posts/-2026%EB%85%84-%EC%B2%AD%EB%85%84-%EC%9B%94%EC%84%B8-%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85-%EC%8B%A0%EC%B2%AD%EC%9E%90-%EB%AA%A8%EC%A7%91-%EC%95%88%EB%82%B4%EF%B8%8F-%EC%8B%A0%EC%B2%AD%EA%B8%B0%EA%B0%84-2026-3-30%EC%9B%94-09005-29%EA%B8%88-1600%EF%B8%8F-%EC%A7%80%EC%9B%90%EB%8C%80%EC%83%81-%EB%A7%8C-19%EC%84%B834%EC%84%B8-%EB%B6%80%EB%AA%A8%EB%8B%98%EA%B3%BC-/1385138956989481/"
+    },
+    {
+      "title": "백석탐방 with 백녹담 - [백석인들을 위한 Tip] 2027 청년 지원 정책 소개",
+      "url": "https://www.bu.ac.kr/web/6385/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGd2ViJTJGMTY5MiUyRjYwMzM1JTJGYXJ0Y2xWaWV3LmRvJTNGcGFnZSUzRDElMjZzcmNoQ29sdW1uJTNEJTI2c3JjaFdyZCUzRCUyNmJic0NsU2VxJTNEJTI2YmJzT3BlbldyZFNlcSUzRCUyNnJnc0JnbmRlU3RyJTNEJTI2cmdzRW5kZGVTdHIlM0QlMjZpc1ZpZXdNaW5lJTNEZmFsc2UlMjZwYXNzd29yZCUzRCUyNg%3D%3D"
+    }
+  ],
+  "started_at": "2026-12-20T04:07:14.342Z",
+  "finished_at": "2026-12-20T04:07:31.137Z",
+  "latency_s": 11.6,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

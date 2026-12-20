@@ -1,0 +1,25 @@
+{
+  "id": "WEL-009",
+  "service": "adot",
+  "question": "중증장애인 기초수급자면 2026년 장애인연금 한 달에 최대 얼마예요?",
+  "answer_text": "2026년 1월부터 월 최대 43만 9,700원이에요.\n기초급여가 34만 9,700원으로 올랐고, 중증장애인 중 기초수급자(생계·의료급여)에게는 부가급여가 최대 9만 원 붙어서 둘이 합치면 저 금액이 됩니다. 선정기준액도 단독가구 기준 월 소득인정액 140만 원 이하로 상향됐어요.\n\n1월 급여지급일(1월 20일)부터 적용되고, 신청은 주민센터나 복지로(www.bokjiro.go.kr)에서 할 수 있어요. 자세한 건 보건복지상담센터 129로 문의하시면 됩니다.\n\n더 궁금한 점 있으면 편하게 물어봐 주세요 🙂",
+  "sources": [
+    {
+      "title": "2026년 1월부터 장애인연금 월 최대 43만 9700원 지급 < 전체 < 보도자료 < 알림",
+      "url": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488505&tag=&nPage=1"
+    },
+    {
+      "title": "2026 장애인연금 월 최대 43만9700원, 기초연금과 5가지 차이 한눈에",
+      "url": "https://www.welfarehello.com/community/policyInfo/2026-%EC%9E%A5%EC%95%A0%EC%9D%B8%EC%97%B0%EA%B8%88-%EC%9B%94-%EC%B5%9C%EB%8C%80-43%EB%A7%8C9700%EC%9B%90-%EA%B8%B0%EC%B4%88%EC%97%B0%EA%B8%88%EA%B3%BC-%EC%B0%A8%EC%9D%B4%EB%8A%94--ccfbdecf-a1e2-4f90-8468-e84d07d4c819"
+    }
+  ],
+  "started_at": "2026-12-20T04:04:45.156Z",
+  "finished_at": "2026-12-20T04:05:01.073Z",
+  "latency_s": 10.7,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 1
+  },
+  "error": null
+}

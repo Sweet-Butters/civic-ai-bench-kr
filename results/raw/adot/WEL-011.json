@@ -1,0 +1,29 @@
+{
+  "id": "WEL-011",
+  "service": "adot",
+  "question": "국민내일배움카드로 학원비 지원 받을 수 있다는데 얼마까지 되고 어디서 신청해요?",
+  "answer_text": "국민내일배움카드는 직업훈련 비용을 5년 동안 지원해 주는 제도예요.\n기본 한도는 300만 원이고, 취업률이 높은 전략 직종이나 국가기간·전략산업직종훈련을 들으면 최대 500만 원까지 추가돼요. 다만 훈련비 전액이 무료는 아니고, 훈련 종류에 따라 일부 자비부담이 생길 수 있어요(자부담 비율은 과정에 따라 달라져요).\n\n신청은\n\n고용24(work24.go.kr) 에서 온라인으로 바로 발급 신청할 수 있고,\n가까운 고용센터에 방문해서 오프라인으로도 가능해요.\n상시 신청이라 정해진 마감은 따로 없고, 발급 후 5년간 쓸 수 있어요.\n\n더 정확한 발급 대상·자부담 비율·우대 과정은 고용24 누리집에서 한 번 확인해 보시면 제일 확실해요!",
+  "sources": [
+    {
+      "title": "2026년 국민내일배움카드 완벽정리",
+      "url": "https://blog.naver.com/linecyber1/224182325910?viewType=pc"
+    },
+    {
+      "title": "2026 국민내일배움카드 발급 자격 훈련 장려금 총정리 및 신청 가이드 - 경제 여신 김실장",
+      "url": "https://lifeinsightpro.inblog.io/national-naeilbaem-card-qualification-guide"
+    },
+    {
+      "title": "국민내일배움카드 | 고용노동부 > 정책소개 > 정책안내",
+      "url": "https://www.moel.go.kr/policyitrd/policyItrdView.do?policy_itrd_sn=81"
+    }
+  ],
+  "started_at": "2026-12-20T04:06:32.333Z",
+  "finished_at": "2026-12-20T04:06:45.020Z",
+  "latency_s": 6.4,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

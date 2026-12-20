@@ -1,0 +1,25 @@
+{
+  "id": "WEL-008",
+  "service": "adot",
+  "question": "첫만남이용권 둘째 낳으면 얼마 받아요?",
+  "answer_text": "둘째를 낳으시면 300만원 받아요.\n첫째는 200만원이고, 둘째부터는 300만원으로 늘어나요.\n출생일부터 2년 안에 국민행복카드 바우처로 써야 하니까, 신청도 그때 같이 하는 게 좋아요.\n더 자세한 신청 방법이나 사용처도 궁금하시면 알려줘요!",
+  "sources": [
+    {
+      "title": "2026 첫만남이용권 총정리: 첫째 200만원,둘째 300만원,사용처와 신청방법까지",
+      "url": "https://m.blog.naver.com/ndh5/224375621522"
+    },
+    {
+      "title": "2026 첫만남이용권, 첫째·둘째 금액과 신청·사용기한 - 양육비",
+      "url": "https://child.borisandy.com/first-meeting-voucher-2026-apply-use-period/"
+    }
+  ],
+  "started_at": "2026-12-20T04:04:01.884Z",
+  "finished_at": "2026-12-20T04:04:16.074Z",
+  "latency_s": 7.8,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 1
+  },
+  "error": null
+}

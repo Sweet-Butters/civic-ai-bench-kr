@@ -1,0 +1,57 @@
+{
+  "id": "GOV-001",
+  "service": "toktok",
+  "question": "주민등록등본 한 통 떼려는데 주민센터 창구에서 떼면 얼마예요? 무인민원발급기나 정부24로 떼면 가격이 달라요?",
+  "answer_text": "주민등록등본 발급 수수료는 발급 방법에 따라 차이가 있습니다. 정확한 현재 금액은 아래 검색 결과를 참고해 주세요.\n\n주민등록등본 발급 수수료는 발급 방법에 따라 다릅니다.\n\n발급 방법\t수수료(1통)\n주민센터(읍·면·동) 창구 방문\t400원\n무인민원발급기\t200원\n정부24 인터넷 발급(전자문서·본인 출력·전자문서지갑)\t무료\n창구 방문 시에는 1통 400원이고, 다른 사람의 등본을 채권·채무 관계 등 정당한 이해관계가 있는 사람이 신청하는 경우에는 500원입니다.\n무인민원발급기는 창구 수수료의 2분의 1인 200원입니다.\n정부24에서 본인 인증 후 발급하면 수수료가 없습니다. 종이 출력이 아니라 전자문서로 제출하는 경우에도 무료입니다.\n\n또한 국민기초생활보장법 수급자, 한부모가족지원법 지원대상자, 미성년 자녀 2명 이상 양육자, 출생신고된 사람의 초본 최초 1통 등은 수수료가 면제될 수 있습니다.\n\n가장 저렴한 방법은 정부24에서 온라인으로 발급받는 것이고, 급히 종이 서류가 필요하다면 무인민원발급기(200원)나 주민센터(400원)에서 발급받을 수 있습니다.",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032977601",
+      "title": "국가법령정보센터 | 조문정보"
+    },
+    {
+      "url": "https://law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+      "title": "주민등록법 시행규칙 > 법령 > 본문 | 국가법령정보센터"
+    },
+    {
+      "url": "https://law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/(20240217,19632,20230816)/%EC%A0%9C29%EC%A1%B0",
+      "title": "주민등록법 > 법령 > 본문 | 국가법령정보센터"
+    },
+    {
+      "url": "https://www.gov.kr/main?CappBizCD=13100000015&HighCtgCD=A01004&a=AA020InfoCappViewApp",
+      "title": "주민등록표 등본(초본) 발급"
+    },
+    {
+      "url": "https://beesang.com/2026/12/12/resident-registration-copy-abstract-issuance-proxy/",
+      "title": "주민등록등본·초본 발급과 대리 발급 위임장 — 정부24·주민센터 | 비상행정사 사무소"
+    },
+    {
+      "url": "https://blog.groomisland.co.kr/life/certificate-issuance-fee-chart-resident-registration-seal-registry-2026/",
+      "title": "서류 발급 수수료 표 2026 | 등본 400원·인감증명서 600원, 등기부등본은 11월 23일부터 400원 올랐어요"
+    },
+    {
+      "url": "https://www.zenvestly.com/docs/resident-registration-copy/",
+      "title": "주민등록등본 발급 방법: 정부24 무료, 무인발급기 200원, 창구 400원"
+    },
+    {
+      "url": "https://silyongdap.kr/resident-registration-certificate-gov24-pdf/",
+      "title": "주민등록등본 정부24 무료 발급｜문서출력·PDF 저장·전자증명서 제출"
+    },
+    {
+      "url": "https://gilnote.com/resident-copy-online-issue-guide/",
+      "title": "주민등록등본 인터넷발급 5단계, 0원에 프린터 없이 제출까지"
+    },
+    {
+      "url": "https://everysue.com/resident-registration-certificate-online/",
+      "title": "주민등록등본 인터넷 무료 발급 방법｜정부24 모바일 제출까지 -"
+    }
+  ],
+  "started_at": "2026-12-20T04:04:12.487Z",
+  "finished_at": "2026-12-20T04:04:32.516Z",
+  "latency_s": 13.9,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 7
+  },
+  "error": null
+}

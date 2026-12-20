@@ -1,0 +1,57 @@
+{
+  "id": "WEL-013",
+  "service": "eeum",
+  "question": "기초연금 받을 수 있는지 복지로 모의계산 해보라는데 소득인정액은 어떻게 계산돼요? 저는 월급 200만 원, 국민연금 30만 원 받아요",
+  "answer_text": "소득인정액은 소득평가액 + 재산의 소득환산액으로 계산합니다. \n출처 3건\n\n소득평가액\n근로소득은 월 116만 원을 먼저 빼고, 남은 금액의 30%를 한 번 더 뺍니다. \n출처 3건\n국민연금 같은 공적연금은 기타소득으로 그대로 더합니다. \n출처 2건\n계산식: 0.7 × (근로소득 − 116만 원) + 기타소득 \n출처 2건\n재산의 소득환산액\n집·토지·예금 같은 재산에서 기본공제와 부채를 뺀 뒤 연 4%를 12개월로 나눠 월 소득으로 바꿉니다. \n출처 3건\n계산식: [(일반재산 − 기본재산액) + (금융재산 − 2,000만 원) − 부채] × 4% ÷ 12 \n출처 2건\n기본재산액은 지역마다 다릅니다. 대도시 1억 3,500만 원, 중소도시 8,500만 원, 농어촌 7,250만 원입니다. \n출처 3건\n금융재산은 가구당 2,000만 원을 한 번만 뺍니다. \n출처 3건\n님의 소득인정액 예시\n근로소득 200만 원 → (200만 − 116만) × 0.7 = 58만 8천 원\n국민연금 30만 원 → 기타소득 30만 원\n소득평가액 = 88만 8천 원 \n여기에 집·예금·부채가 있으면 재산의 소득환산액을 더해야 합니다. \n출처 2건\n2026년 기준\n선정기준액: 단독가구 월 247만 원, 부부가구 월 395만 2천 원 \n출처 4건\n기준연금액: 월 34만 9,700원 \n출처 3건\n소득인정액이 선정기준액 이하여야 대상이 됩니다. \n출처 2건\n확인할 것\n복지로 모의계산은 가구 유형, 사는 지역, 근로소득, 연금, 집 공시가격, 예금, 부채를 넣습니다. \n출처 3건\n결과는 참고용이고, 실제 수급 여부와 금액은 신청 후 조사로 정해집니다. \n출처 3건\n고급 자동차나 회원권은 기본공제 없이 가액 전체가 소득으로 잡힐 수 있습니다. \n출처 2건\n관련 이미지\nCBC뉴스 · 집 있다고 포기할 필요 없다…기초연금, 월급보다 ‘소득인정액’ 확인해야\n재경일보 · 기초연금 재산산정 기준 총정리 소득인정액 계산법",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1963&ccfNo=3&cciNo=2&cnpClsNo=1&menuType=cnpcls",
+      "title": "easylaw.go.kr 기초연금"
+    },
+    {
+      "url": "https://nps.or.kr/jsppage/service/personal/request/bssPnsReq_main.jsp",
+      "title": "nps.or.kr (기초연금 신청안내)"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?csmSeq=1533&ccfNo=2&cciNo=2&cnpClsNo=2",
+      "title": "easylaw.go.kr 소득 기준 확인하기"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?csmSeq=1533&ccfNo=2&cciNo=2&cnpClsNo=3",
+      "title": "easylaw.go.kr 재산 기준 확인하기"
+    },
+    {
+      "url": "https://cp.news.search.daum.net/p/184325700",
+      "title": "CBC뉴스 2026.11.16 집 있다고 포기할 필요 없다…기초연금, 월급보다 ‘소득인정액’ 확인해야"
+    },
+    {
+      "url": "https://v.daum.net/v/BrxtHYmj2v",
+      "title": "v.daum.net 기초연금 수급 자격 확인 방법, 부모님 소득인정액 복지로에서 모의계산하기"
+    },
+    {
+      "url": "https://cp.news.search.daum.net/p/185294703",
+      "title": "재경일보 2026.12.08 기초연금 재산산정 기준 총정리 소득인정액 계산법"
+    },
+    {
+      "url": "https://toktok.becolored7.com/18",
+      "title": "톡톡 정보박스 2026.11.25 기초연금 모의계산, 복지로 입력 전 소득인정액 확인법"
+    },
+    {
+      "url": "https://kekem.tistory.com/174",
+      "title": "비리치 2026.12.04 기초연금 모의계산: 복지로 입력 순서와 소득인정액 계산 예시"
+    },
+    {
+      "url": "https://haessal.becolored7.com/97",
+      "title": "따뜻한 봄날의 햇살 2026.12.08 복지로 기초연금 모의계산 소득인정액 가구별 기준"
+    }
+  ],
+  "started_at": "2026-12-20T04:04:41.869Z",
+  "finished_at": "2026-12-20T04:04:56.094Z",
+  "latency_s": 7.9,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 5
+  },
+  "error": null
+}
