@@ -1,0 +1,16 @@
+{
+  "id": "TRV-001",
+  "service": "adot",
+  "question": "I'm planning to visit Gyeongbokgung Palace next week. Is it closed on any day of the week?",
+  "answer_text": "",
+  "sources": [],
+  "started_at": null,
+  "finished_at": "2026-12-20T04:24:32.599Z",
+  "latency_s": null,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "dismissed_dialog_after": true
+  },
+  "error": "exception: page.evaluate on Page p8 timed out after 15000ms and the Page is still unresponsive, even after Page.stopLoading, so its renderer is probably hung. Execution could not be confirmed stopped; continue on a new Page from task.newPage(), or close this Page and open it again."
+}

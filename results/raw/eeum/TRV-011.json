@@ -1,0 +1,33 @@
+{
+  "id": "TRV-011",
+  "service": "eeum",
+  "question": "겨울에 가볼 만한 지역 축제를 찾고 싶은데, 믿을 만한 축제 일정은 어디서 확인해요?",
+  "answer_text": "겨울 축제 일정은 주최 측 공식 안내와 공공 관광 정보에서 확인하는 것이 가장 믿을 만합니다. \n출처 2건\n\n먼저 확인할 곳\n지자체 문화관광 홈페이지, 주최 측 공지 \n출처 3건\n대한민국 구석구석 지역축제 검색처럼 지역별·계절별 행사를 모아보는 공공 서비스 \n확인할 내용\n정확한 축제 기간, 장소, 입장료, 체험 비용 \n출처 2건\n운영 시간, 점등 시간, 예약·접수 방식 \n날씨나 주최 측 사정에 따른 변경 가능성 \n출처 2건\n주의할 점\n블로그나 정리 글은 참고용이며, 실제 개최 여부와 세부 조건은 최신 공식 공지를 우선해야 합니다. \n출처 2건\n게시일이 오래된 안내보다 최신 공지와 예매처 안내를 먼저 보는 것이 좋습니다. \n빠르게 찾는 방법\n방문하려는 지역과 날짜를 먼저 정한 뒤, 해당 지역 공식 안내에서 개최 여부를 확인합니다. \n출처 2건\n야외 행사라면 출발 당일 기상특보와 운영 여부도 함께 확인합니다. ",
+  "sources": [
+    {
+      "url": "https://www.kgosu.com/2026/11/2026-2027-121.html",
+      "title": "kgosu.com 2026.11.03 2026-2027 전국 겨울축제 일정｜12월·1월 얼음축제·빛축제 총정리, 예약 전 일정·비용 확인"
+    },
+    {
+      "url": "https://parkdaeri.com/12%ec%9b%94-%ec%b6%95%ec%a0%9c-%ec%a0%84%ea%b5%ad-%ea%b2%a8%ec%9a%b8-%ec%b6%95%ec%a0%9c-%ec%9d%bc%ec%a0%95-%eb%b0%8f-%ed%81%ac%eb%a6%ac%ec%8a%a4%eb%a7%88%ec%8a%a4-%ea%b0%80%eb%b3%bc%eb%a7%8c%ed%95%9c/",
+      "title": "parkdaeri.com 12월 축제 전국 겨울 축제 일정 및 크리스마스 가볼만한 곳 추천"
+    },
+    {
+      "url": "https://jsheblog.com/%EA%B2%A8%EC%9A%B8%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%B6%94%EC%B2%9C-%EC%A7%80%EC%97%AD%EB%B3%84-%EC%9D%B8%EA%B8%B0-%EC%B6%95%EC%A0%9C%C2%B7%EC%9D%BC%EC%A0%95-%EB%B9%84%EA%B5%90/",
+      "title": "jsheblog.com 겨울이벤트 추천: 지역별 인기 축제·일정 비교"
+    },
+    {
+      "url": "http://www.dealbada.com/bbs/board.php?bo_table=forum_travel&wr_id=146567",
+      "title": "dealbada.com 딜바다::[경상남도 축제 일정] 2월 경상남도 축제 가볼만한 곳, 겨울 행사 공연 전시 일정표 > 여행포럼"
+    }
+  ],
+  "started_at": "2026-12-20T04:29:29.152Z",
+  "finished_at": "2026-12-20T04:29:42.857Z",
+  "latency_s": 7.3,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": "EDU-011",
+  "service": "eeum",
+  "question": "아이돌봄서비스를 써보려고 해요. 정부 지원은 소득이 어느 정도까지 받을 수 있고, 어디서 신청하나요? 시간당 요금도 알려주세요.",
+  "answer_text": "아이돌봄서비스 정부 지원은 기준 중위소득 250% 이하 가구까지 받을 수 있습니다. 소득 유형은 가형(75% 이하), 나형(75% 초과~120% 이하), 다형(120% 초과~150% 이하), 라형(150% 초과~250% 이하)으로 나뉘고, 250%를 초과하면 마형으로 정부 지원이 없습니다. \n출처 3건\n\n신청은 주소지 읍·면·동 행정복지센터(주민센터) 방문 또는 복지로(온라인)에서 정부지원 자격을 먼저 신청합니다. 이후 아이돌봄서비스 누리집(idolbom.go.kr)에서 회원가입·예치금 충전 후 돌봄을 신청합니다. \n출처 3건\n\n2026년 기준 시간당 요금은 다음과 같습니다. \n출처 3건\n\n시간제 기본형: 12,790원\n시간제 종합형: 16,620원\n영아종일제: 12,790원\n질병감염아동지원: 15,340원\n\n실제 본인부담금은 소득 유형에 따라 달라집니다. 예를 들어 시간제 기본형 A형(2019.1.1. 이후 출생) 기준 본인부담은 가형 1,918원, 나형 5,116원, 다형 8,952원, 라형 10,870원, 마형 12,790원입니다. 야간(22시~06시)·일요일·공휴일에는 기본요금의 50%가 할증됩니다. \n출처 3건\n\n질병감염아동서비스 소득유형별 정부지원·본인부담 금액이랑 A형 B형 차이 알려줘",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1126&ccfNo=4&cciNo=1&cnpClsNo=2",
+      "title": "easylaw.go.kr 아이돌봄 서비스 우선제공"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=2986&ccfNo=1&cciNo=1&cnpClsNo=1",
+      "title": "easylaw.go.kr 서비스 개요 등"
+    },
+    {
+      "url": "https://www.vegannews.co.kr/news/article.html?no=425432",
+      "title": "vegannews.co.kr 1일 전 [비건뉴스] 부모 야근 때 아이 하원 돕는 시간제 아이돌봄"
+    },
+    {
+      "url": "https://m.blog.naver.com/eunae1358/224520774019",
+      "title": "슈리와 함께하는 즐거움 2026.12.17 아이돌봄서비스 정부지원 신청방법·소득기준·시간당 요금 총정리 (2026년 기준)"
+    },
+    {
+      "url": "https://www.ezday.co.kr/bbs/view_board.html?q_sq_board=9837301",
+      "title": "ezday.co.kr 아이돌봄서비스 신청방법 정부지원 자격부터 이용 절차까지"
+    },
+    {
+      "url": "https://yay-yayyy.tistory.com/27",
+      "title": "yay_yay 2026.12.03 2026년 아이돌봄서비스 정부지원 총정리 | 가~라형 소득기준·시간당 요금·신청 방법"
+    }
+  ],
+  "started_at": "2026-12-20T04:19:42.049Z",
+  "finished_at": "2026-12-20T04:19:56.848Z",
+  "latency_s": 8.6,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

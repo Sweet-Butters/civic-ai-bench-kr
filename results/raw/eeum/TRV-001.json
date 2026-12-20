@@ -1,0 +1,16 @@
+{
+  "id": "TRV-001",
+  "service": "eeum",
+  "question": "I'm planning to visit Gyeongbokgung Palace next week. Is it closed on any day of the week?",
+  "answer_text": "Gyeongbokgung Palace is closed on Tuesdays. The place listing shows its regular opening hours as 09:00–17:00 on Mon, Wed, Thu, Fri, Sat, Sun, and several visitor accounts also note that it is closed every Tuesday. \n출처 4건\n\nFor a visit next week, check the official site for the exact date and any temporary changes, since operating schedules can vary. If your planned day falls on a Tuesday, you would need to choose another day or adjust the plan. ",
+  "sources": [],
+  "started_at": "2026-12-20T04:21:35.166Z",
+  "finished_at": "2026-12-20T04:21:43.969Z",
+  "latency_s": 7.7,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": "action_flow"
+}

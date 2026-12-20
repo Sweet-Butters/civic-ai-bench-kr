@@ -1,0 +1,37 @@
+{
+  "id": "TRV-006",
+  "service": "adot",
+  "question": "외교부 여행경보에서 3단계는 이름이 뭐고 무슨 뜻이에요?",
+  "answer_text": "외교부 여행경보 3단계는 ‘출국권고’예요.\n국민의 생명과 안전을 위협할 수 있는 상황에서, 현지에 계신 분에게 출국을 권고하는 단계고요. 여행 예정자에게는 여행 취소·연기를 권고하고 있어요.\n외교부 공식 안내와 2026년 최신 자료에서도 같은 뜻으로 설명하고 있어요.\n\n더 자세히 볼까요?",
+  "sources": [
+    {
+      "title": "외교부 해외 안전여행 경보단계 정보 2분만에 확인하세요",
+      "url": "https://blog.naver.com/davi-kim/224121535865"
+    },
+    {
+      "title": "여행경보제도",
+      "url": "https://namu.wiki/w/%EC%97%AC%ED%96%89%EA%B2%BD%EB%B3%B4%EC%A0%9C%EB%8F%84"
+    },
+    {
+      "title": "2026년 7월 해외여행 전 여행경보 확인법 출국권고·여행금지와 영사 ...",
+      "url": "https://sellhack.tistory.com/entry/2026-korea-travel-alert-levels-consular-safety-guide"
+    },
+    {
+      "title": "해외여행 안전·분실·응급상황 대처법 | 세이프니아 여행노트",
+      "url": "https://www.safenea.co.kr/guide/travel-safety-emergency/"
+    },
+    {
+      "title": "타지키스탄 3단계 지정 지역을 제외한 지역",
+      "url": "https://0404.go.kr/ntnSafetyInfo/302/detail"
+    }
+  ],
+  "started_at": "2026-12-20T04:29:06.240Z",
+  "finished_at": "2026-12-20T04:29:22.774Z",
+  "latency_s": 10.1,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 1
+  },
+  "error": null
+}

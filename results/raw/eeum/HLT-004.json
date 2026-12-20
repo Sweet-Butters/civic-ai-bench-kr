@@ -1,0 +1,33 @@
+{
+  "id": "HLT-004",
+  "service": "eeum",
+  "question": "죽고 싶다는 생각이 자꾸 들 때 전화할 수 있는 상담 번호가 뭐예요?",
+  "answer_text": "죽고 싶다는 생각이 반복되면 혼자 버티지 말고 바로 상담 전화로 연락하실 수 있습니다. \n출처 3건\n\n자살예방상담전화 109: 국번 없이 24시간 전문 상담. 2024년 1월부터 기존 1393 등 여러 상담전화를 통합한 번호입니다. \n출처 2건\n정신건강 위기상담전화 1577-0199: 24시간 정신건강 상담, 자살위기 상담, 정신의료기관 안내를 받을 수 있습니다. \n출처 3건\n당장 위험하거나 응급 상황이라면 119로 연락하거나 가까운 응급실로 가셔야 합니다. \n출처 2건\n\n가족이나 지인이 걱정될 때도 109로 상담할 수 있고, 모든 통화는 비밀이 보장됩니다. \n출처 2건\n\n우울하거나 아무것도 즐겁지 않은 상태가 2주 이상 이어지거나, 잠·식욕이 크게 변하거나, 일상이 힘들어지면 정신건강의학과 진료나 지역 정신건강복지센터 상담을 받아보시는 것이 좋습니다. \n출처 2건\n\n자살예방상담전화 109 바로가기\n범죄신고 112 바로가기\n화재·구조·구급 신고 119 바로가기\n\n지금 당장 위험한 상황이라면 112 또는 119에 연락해 주세요.",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1697&ccfNo=1&cciNo=2&cnpClsNo=1",
+      "title": "easylaw.go.kr 정신건강 상담하기"
+    },
+    {
+      "url": "https://m.blog.naver.com/thriftandtravel/224499006922",
+      "title": "짠테크 다이어리 2026.12.01 정신 건강도 루틴이 필요하다, 알아본 습관들 (마음이 힘들 때 보는 순서)"
+    },
+    {
+      "url": "https://metaverse2121.tistory.com/355",
+      "title": "알려주세요 2026.11.07 계절성 우울증 가을 우울 아침 햇빛 산책으로 기분 관리하는 습관 5가지 (5060 생활건강)"
+    },
+    {
+      "url": "https://sungprofile.cloud/money/guide/suicide-prevention-109-crisis-call-guide/",
+      "title": "sungprofile.cloud 자살예방상담전화 109 — 24시간 상담, 1393 통합 번호와 정신건강 위기상담 1577-0199"
+    }
+  ],
+  "started_at": "2026-12-20T04:07:45.977Z",
+  "finished_at": "2026-12-20T04:07:57.952Z",
+  "latency_s": 5.7,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

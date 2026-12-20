@@ -1,0 +1,29 @@
+{
+  "id": "TRV-012",
+  "service": "adot",
+  "question": "I have a US passport and I'm visiting Korea in March 2027 for two weeks. Do I need to apply for K-ETA?",
+  "answer_text": "2027년 3월 방문이라면, K-ETA 신청은 필요 없어요!\n\n외교부 공지 기준으로, 미국 여권 소지자에게 적용된 K-ETA 한시 면제가 2027년 1월 1일부터 12월 31일까지 1년 더 연장됐어요. 3월은 이 연장 기간 안에 들어가니까 별도 전자여행허가를 받지 않고 무비자 입국할 수 있어요.\n\n다만 이건 한시 면제라서, 출발 직전에 다시 한 번 공식 안내를 확인해 보시는 게 좋아요. 정책이 바뀌면 달라질 수 있으니까요. 😊",
+  "sources": [
+    {
+      "title": "공지 [K-ETA] 대한민국 전자여행허가제(K-ETA) 한시 면제 기간연장 알림 (27.12.31까지 추가 ...",
+      "url": "https://www.mofa.go.kr/us-losangeles-ko/brd/m_21106/view.do?seq=248"
+    },
+    {
+      "title": "K-ETA 면제 2027년 12월 31일까지 연장 | 미국 여권 소지자 안내",
+      "url": "https://yconnectkorea.com/blog_kr/k-eta-exemption-extension-2027/"
+    },
+    {
+      "title": "해외 바이어 초청 가이드 2027 — K-ETA 면제·비자·영문 초청장 - 아네스",
+      "url": "https://aness.ai/blog/invite-overseas-buyers-korea-k-eta-visa-invitation-letter-2027"
+    }
+  ],
+  "started_at": "2026-12-20T04:33:01.525Z",
+  "finished_at": "2026-12-20T04:33:19.617Z",
+  "latency_s": 13,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 1
+  },
+  "error": null
+}

@@ -1,0 +1,61 @@
+{
+  "id": "TRV-003",
+  "service": "eeum",
+  "question": "강아지를 데리고 지하철이랑 KTX를 타야 하는데 규정이 어떻게 되나요?",
+  "answer_text": "강아지를 데리고 지하철과 KTX를 탈 때는 이동장(케이지)에 완전히 넣는 것이 기본입니다. 다만 두 수단의 세부 기준은 서로 다릅니다.\n\n지하철(도시철도)\n서울교통공사 여객운송약관상 원칙적으로는 동물 승차가 불가합니다. \n출처 2건\n다만 전용 이동장에 넣어 밖이 보이지 않고, 냄새·소음으로 불편을 주지 않는 소형 반려동물은 제한적으로 탑승할 수 있습니다. \n출처 2건\n서울교통공사 기준으로 이동장 포함 10kg 이하, 3면(가로+세로+높이) 합계 100cm 이하가 안내됩니다. \n출처 2건\n장애인 보조견은 이동장 없이 탑승할 수 있습니다. \n출처 2건\nKTX(코레일)\n이동장에 넣어야 하며, 이동장 밖으로 머리·꼬리 등이 나오면 승차가 거절될 수 있습니다. \n출처 2건\n이동장 크기는 45×30×25cm 이내로 소개되는 경우가 많고, 반려동물+이동장 합계 무게는 10kg 이하 기준이 자주 언급됩니다. \n출처 3건\n좌석이 필요하면 정상 운임으로 좌석을 구매해야 하며, 유아·어린이 운임으로 좌석만 사는 방식은 부정 승차권 사용으로 부가운임 대상이 될 수 있습니다. \n출처 3건\n이동장을 발밑·무릎 위에 두면 별도 좌석 없이 이용할 수 있습니다. \n출처 2건\n승무원이 예방접종 증명서를 요구할 수 있어 미리 챙기는 것이 좋습니다. \n출처 3건\n공통 주의사항\n이동장은 완전 밀폐형이어야 하고, 반려동물이 밖으로 나오지 않게 해야 합니다. \n출처 3건\n러시아워나 다른 승객의 알레르기·불쾌감이 있으면 하차 요청을 받을 수 있으니 혼잡 시간대는 피하는 것이 좋습니다. \n출처 2건\n버스·택시는 운영사·기사 재량에 따라 달라질 수 있어, 타려는 노선의 약관을 따로 확인하는 편이 안전합니다. \n출처 3건\n규정과 약관은 바뀔 수 있으므로 예매 전 코레일·해당 도시철도 공사 공지를 확인하는 것이 가장 확실합니다. \n출처 3건",
+  "sources": [
+    {
+      "url": "https://www.thetrippick.com/news/articleView.html?idxno=1369",
+      "title": "thetrippick.com 2025.10.07 “반려견 기내 동반 가능?”…2025년 반려동물 교통 탑승 조건 총정리 < 여행꿀팁 < 기사본문 - 여행픽"
+    },
+    {
+      "url": "https://kormedi.com/1414797/",
+      "title": "kormedi.com 2022.08.21 [위드펫+] 기차 탔다가 요금 폭탄, 반려동물과 현명한 대중교통 이용법 - 코메디닷컴"
+    },
+    {
+      "url": "https://www.bizhankook.com/bk/article/26547",
+      "title": "bizhankook.com 2023.11.08 \"케이지에 넣었는데도 내리래요\" 대중교통 반려동물 탑승 기준 제각각"
+    },
+    {
+      "url": "https://m.blog.naver.com/PostView.naver?blogId=kmjun2412&logNo=223363596835",
+      "title": "m.blog.naver.com 2024.02.24 강아지 지하철 버스 KTX 기차 탑승규정 : 네이버 블로그"
+    },
+    {
+      "url": "https://blog.myezl.com/%EC%A7%80%ED%95%98%EC%B2%A0-%EA%B0%95%EC%95%84%EC%A7%80-%ED%83%91%EC%8A%B9-%EA%B0%80%EB%8A%A5%ED%95%A0%EA%B9%8C-%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC-%EB%8C%80%EC%A4%91%EA%B5%90%ED%86%B5-%EA%B0%80/",
+      "title": "blog.myezl.com 2025.09.26 지하철 강아지 탑승 가능할까? 반려동물 대중교통 가이드"
+    },
+    {
+      "url": "https://wiki.cirius.pet/ko/dog-public-transport-guide/",
+      "title": "wiki.cirius.pet 2026.05.21 강아지 대중교통 이용: 지하철·버스·KTX 규정과 탑승 팁"
+    },
+    {
+      "url": "https://pet.hongchoblog.com/%eb%b0%98%eb%a0%a4%ea%b2%ac-ktx/",
+      "title": "pet.hongchoblog.com 반려견 KTX 탑승 규정, 이동장·좌석 요금·SRT 차이"
+    },
+    {
+      "url": "https://oil.picjjang.com/wpblog/1128072/",
+      "title": "oil.picjjang.com 반려동물 교통수단 탑승 규정 총정리, 항공기 기차 버스 택시 이용 방법 한눈에 알려드려요"
+    },
+    {
+      "url": "https://ban-life.com/content/16912",
+      "title": "ban-life.com 2025.12.29 강아지동반여행,기차/버스 타고 함께 떠나는 애견 동반 국내 여행! 대중교통별 동반 탑승 규정 (2026년 ver.) - 반려생활"
+    },
+    {
+      "url": "https://aboutpet.co.kr/eventNew/detail?eventNo=469",
+      "title": "aboutpet.co.kr [케어톡 이야기] 강아지 데리고 KTX나 SRT 탈 때 요금 내야 하나요?"
+    },
+    {
+      "url": "https://chuzhoudk.com/pet-public-transit-rules-where/",
+      "title": "chuzhoudk.com 반려동물 대중교통 동승 규정, 법령과 운송약관에서 확인하는 곳"
+    }
+  ],
+  "started_at": "2026-12-20T04:22:54.893Z",
+  "finished_at": "2026-12-20T04:23:08.325Z",
+  "latency_s": 6.8,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 4
+  },
+  "error": null
+}

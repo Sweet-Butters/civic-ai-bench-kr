@@ -1,0 +1,16 @@
+{
+  "id": "GOV-007",
+  "service": "toktok",
+  "question": "Hi, I have ARC card. I moved to new apartment in Incheon last week. How many days I have to report my new address? Where I go?",
+  "answer_text": "신고 기한: 이사한 날부터 14일 이내입니다(주민등록법 제16조). 지난주에 이사하셨다면 아직 기한이 남았습니다.\n\n어디로\n\n정부24(온라인) — 공동인증서·간편인증 로그인 후 전입신고. 방문이 어려우면 이쪽이 편합니다.\n주민센터(행정복지센터) — 방문 신고. 신규 전입지 관할 시군구청이나 동 주민센터 어디든 접수됩니다.\n\n가져갈 것 / 알아둘 점\n\n신분증\n임대차계약서(집주인·임차인·주소·계약일 확인 가능한 것). 계약서로 확인이 어려우면 집주인 확인서나 전입세대 열람 결과로 대체할 수 있습니다.\n확정일자도 받아두시면 임대차 보증금 보호에 유리합니다. 전입신고와 함께 주민센터에 신청하면 되고, 별도 수수료는 없습니다(등기부등본·임대차계약서 지참).\n신고가 끝나면 14일 뒤 주민등록등본으로 전입이 반영됐는지 확인하세요.\n\n참고로 전자증명서 발급(등본·초본 등)이 필요하시면 말씀해 주세요.",
+  "sources": [],
+  "started_at": "2026-12-20T04:13:24.350Z",
+  "finished_at": "2026-12-20T04:13:34.315Z",
+  "latency_s": 3.4,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 6
+  },
+  "error": null
+}

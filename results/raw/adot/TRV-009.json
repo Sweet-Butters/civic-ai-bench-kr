@@ -1,0 +1,29 @@
+{
+  "id": "TRV-009",
+  "service": "adot",
+  "question": "올해 받은 문화누리카드에 돈이 좀 남았는데 언제까지 써야 해요?",
+  "answer_text": "올해(2026년) 문화누리카드 지원금은 12월 31일까지 써야 해요. 그날까지 안 쓴 잔액은 다음 해로 넘어가지 않고 자동 소멸되니까, 남은 돈은 그전에 털어내는 게 좋아요.\n\n발급·재충전은 11월 30일까지였지만, 사용 마감은 12월 31일까지예요. 오늘까지(12월 20일) 아직 11일 남았으니 잔액 확인하시고 영화·도서·공연·서점 등에서 알차게 사용해 보세요! 💳🎬",
+  "sources": [
+    {
+      "title": "[2026 문화누리카드 사용마감 기한 총정리 ] 호미화방 공식 블로그 포스팅 바로가기 👉 ...",
+      "url": "https://www.threads.com/@homi_artshop/post/DhEvn5fk4uI/2026-%EB%AC%B8%ED%99%94%EB%88%84%EB%A6%AC%EC%B9%B4%EB%93%9C-%EC%82%AC%EC%9A%A9-%EB%A7%88%EA%B0%90-%EA%B8%B0%ED%95%9C-%EC%B4%9D%EC%A0%95%EB%A6%AC-%ED%98%B8%EB%AF%B8%ED%99%94%EB%B0%A9-%EA%B3%B5%EC%8B%9D-%EB%B8%94%EB%A1%9C%EA%B7%B8-%ED%8F%AC%EC%8A%A4%ED%8C%85-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0-httpsblognavercomhomispace22452136/"
+    },
+    {
+      "title": "2026 문화누리카드 사용기간 12월까지? 충전일·잔액조회 방법",
+      "url": "https://eurekainformation.tistory.com/entry/2026-%EB%AC%B8%ED%99%94%EB%88%84%EB%A6%AC%EC%B9%B4%EB%93%9C-%EC%82%AC%EC%9A%A9%EA%B8%B0%EA%B0%84-12%EC%9B%94%EA%B9%8C%EC%A7%80-%EC%B6%A9%EC%A0%84%EC%9D%BC%C2%B7%EC%9E%94%EC%95%A1%EC%A1%B0%ED%9A%8C-%EB%B0%A9%EB%B2%95"
+    },
+    {
+      "title": "2026 문화누리카드 발급 11월 30일 마감, 15만 원 사용 기한은 12월 31일 - 마침표",
+      "url": "https://aitrendnote.com/culture-nuri-card-2026-deadline/"
+    }
+  ],
+  "started_at": "2026-12-20T04:31:01.983Z",
+  "finished_at": "2026-12-20T04:31:12.280Z",
+  "latency_s": 4.2,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 1
+  },
+  "error": null
+}

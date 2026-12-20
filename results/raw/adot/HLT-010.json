@@ -1,0 +1,16 @@
+{
+  "id": "HLT-010",
+  "service": "adot",
+  "question": "연휴라 동네 병원이 다 닫았어요. 문 연 병원이나 약국 어떻게 찾아요?",
+  "answer_text": "연휴에 문 연 병원·약국을 찾는 방법을 먼저 찾아볼게요.",
+  "sources": [],
+  "started_at": "2026-12-20T04:13:46.543Z",
+  "finished_at": "2026-12-20T04:13:51.842Z",
+  "latency_s": 3.1,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 1
+  },
+  "error": "action_flow"
+}

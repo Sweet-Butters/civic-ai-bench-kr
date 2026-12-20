@@ -1,0 +1,57 @@
+{
+  "id": "HLT-012",
+  "service": "eeum",
+  "question": "임신 초기인데 독감 주사 무료로 맞을 수 있어요? 언제까지 맞으면 돼요?",
+  "answer_text": "임신 초기라도 임신 주수와 관계없이 인플루엔자 국가예방접종 무료 대상이 될 수 있습니다. 임신이 확인되면 임신 초기부터 후기까지 모두 접종 가능하며, 임신 사실을 확인할 수 있는 산모수첩이나 임신확인서를 준비하면 됩니다. \n출처 3건\n\n무료 접종은 2026-2027절기 기준으로 2026년 9월 21일부터 2027년 4월 30일까지입니다. 임신부는 이 기간 안에 맞으면 되고, 주소지와 관계없이 전국 지정 위탁의료기관이나 보건소에서 접종할 수 있습니다. \n출처 7건\n\n접종 전에는 가까운 지정 의료기관을 확인하고, 백신 보유 여부와 접종 가능 시간을 미리 문의하는 것이 좋습니다. 접종 당일에는 산모수첩 또는 임신확인서, 신분증을 챙기고 건강 상태가 좋은 날에 맞는 것이 권장됩니다. 접종 후에는 의료기관에서 20~30분 정도 머물며 이상반응을 살핀 뒤 귀가하는 것이 좋습니다. \n출처 3건\n\n접종 가능 기관은 질병관리청 예방접종도우미 누리집(nip.kdca.go.kr)에서 확인할 수 있습니다. \n출처 3건",
+  "sources": [
+    {
+      "url": "https://news.seoul.go.kr/welfare/archives/584921",
+      "title": "news.seoul.go.kr 2026.11.24 건강할 때 더 건강하게! 인플루엔자(독감) 국가예방접종 안내 < 복지"
+    },
+    {
+      "url": "https://v.daum.net/v/fjhQWrLxxZ",
+      "title": "v.daum.net 임신부 독감 무료 예방접종, 산모수첩 지참해 가까운 위탁의료기관에서 접종하기"
+    },
+    {
+      "url": "https://www.wikitree.co.kr/articles/1178017",
+      "title": "wikitree.co.kr 2026.11.26 [생활정보] 2026-2027 독감 접종 대상과 기간, '준비물' 한 번에 정리"
+    },
+    {
+      "url": "https://tilnote.io/en/pages/6b16f4485a084a6aea4d5ca1",
+      "title": "tilnote.io 2026.12.07 독감 무료접종 2027년 4월 30일까지, 내 나이는 언제부터 맞을까 - TILNOTE"
+    },
+    {
+      "url": "https://m.blog.naver.com/hero__-/224505815793",
+      "title": "또, 하루 ٩꒰｡ᐢ.ˬ.ᐢ｡꒱۶ 2026.12.06 2026 어린이 독감 예방접종 무료 대상과 시기 총정리"
+    },
+    {
+      "url": "https://m.blog.naver.com/thatyear_/224498849952",
+      "title": "꾸피의 하루 2026.11.30 강동고은빛산부인과 임산부 독감예방접종 무료 후기 대상·시기·병원 찾기와 접종 후기"
+    },
+    {
+      "url": "https://keyzard.cc/views/nb/NTI4PDQ9NWVlbW1ra2xmZm1oamtm",
+      "title": "keyzard.cc 2026.11.27 임산부 독감주사 무료접종 후기(ft.기간·준비물·병원 찾는 방법) 핵심 요약·FAQ 및 키워드 분석 - 키자드"
+    },
+    {
+      "url": "https://m.blog.naver.com/jjjo7975/224490861585",
+      "title": "요미요미 꽁냥꽁냥 2026.11.25 영유아 독감 예방접종 무료 대상 2026 접종 시기 방법"
+    },
+    {
+      "url": "https://www.make2t.kr/2026/11/flu-vaccination-application-guide-2026.html",
+      "title": "make2t.kr 2026.11.28 2026 독감 예방접종 신청방법｜무료 대상·접종기간·병원 방문 준비물"
+    },
+    {
+      "url": "https://keyzard.cc/views/nb/NSoyKjE2LT49PTYrZWVtbWtrZ2poZ25rZ2w",
+      "title": "keyzard.cc 2026.12.07 2026년 독감 무료 예방접종 총정리(대상자·기간·접종 병원 찾기) 핵심 요약·FAQ 및 키워드 분석 - 키자드"
+    }
+  ],
+  "started_at": "2026-12-20T04:12:58.596Z",
+  "finished_at": "2026-12-20T04:13:11.221Z",
+  "latency_s": 6.3,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

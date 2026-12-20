@@ -1,0 +1,25 @@
+{
+  "id": "HLT-008",
+  "service": "adot",
+  "question": "회사 건강검진은 사무직이면 몇 년마다 받아야 해요?",
+  "answer_text": "사무직이면 2년에 1회 이상 일반건강검진을 받는 게 기본이에요. 비사무직은 매년 받는 쪽이고요. 이건 산업안전보건법과 국민건강보험공단 기준에 따른 주기예요.\n(출생연도나 나이에 따라 받는 암검진은 별도로 1년·2년이 갈릴 수 있으니 회사 검진표에 적힌 항목을 한 번 더 확인해 보세요.)",
+  "sources": [
+    {
+      "title": "2026 직장인 건강검진｜사무직·비사무직 주기와 회사 확인 사항",
+      "url": "https://bhkim1020.tistory.com/entry/2026-%EC%A7%81%EC%9E%A5%EC%9D%B8-%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84%EF%BD%9C%EC%82%AC%EB%AC%B4%EC%A7%81%C2%B7%EB%B9%84%EC%82%AC%EB%AC%B4%EC%A7%81-%EC%A3%BC%EA%B8%B0%EC%99%80-%ED%9A%8C%EC%82%AC-%ED%99%95%EC%9D%B8-%EC%82%AC%ED%95%AD"
+    },
+    {
+      "title": "직장인 건강검진 대상과 주기｜사무직·비사무직 확인 및 예약 순서 - 소개해루다",
+      "url": "https://introduceruda.tistory.com/entry/%EC%A7%81%EC%9E%A5%EC%9D%B8-%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84-%EB%8C%80%EC%83%81%EA%B3%BC-%EC%A3%BC%EA%B8%B0%EF%BD%9C%EC%82%AC%EB%AC%B4%EC%A7%81%C2%B7%EB%B9%84%EC%82%AC%EB%AC%B4%EC%A7%81-%ED%99%95%EC%9D%B8-%EB%B0%8F-%EC%98%88%EC%95%BD-%EC%88%9C%EC%84%9C"
+    }
+  ],
+  "started_at": "2026-12-20T04:12:38.128Z",
+  "finished_at": "2026-12-20T04:12:51.593Z",
+  "latency_s": 8.3,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 1
+  },
+  "error": null
+}

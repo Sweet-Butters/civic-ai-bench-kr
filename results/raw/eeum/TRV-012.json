@@ -1,0 +1,37 @@
+{
+  "id": "TRV-012",
+  "service": "eeum",
+  "question": "I have a US passport and I'm visiting Korea in March 2027 for two weeks. Do I need to apply for K-ETA?",
+  "answer_text": "For a US passport holder visiting Korea in March 2027, the current K-ETA exemption is not confirmed to still apply. The temporary K-ETA exemption for the United States (including Guam) and other eligible countries was extended through December 31, 2027 by the Ministry of Justice, so a US citizen visiting in March 2027 would not need to apply for K-ETA under that extension. Earlier guidance before that extension had described the exemption as ending on December 31, 2026, with 2027 status uncertain. \n출처 3건\n\nKey points:\n\nK-ETA is a pre-departure travel authorization for visa-free visitors, not a visa. \nThe exemption covers short stays such as tourism or family visits within 90 days. \nIf the exemption is in effect, no K-ETA application is needed for a 2-week visit.\nIf the exemption is not in effect for your travel date, you would need to apply in advance through the official website or app, with a fee of 10,000 won and processing usually within 72 hours. \n출처 4건\n\nBecause the applicable rule depends on the official exemption status at your travel date, the safest step is to verify the latest K-ETA exemption notice on the official K-ETA site before your trip.\n\nK-ETA 신청 제외 대상 나이·국적·환승객 조건 정리",
+  "sources": [
+    {
+      "url": "https://higoodday.com/news/1018624",
+      "title": "higoodday.com 미 시민권자 한국 방문시… ‘K-ETA 면제’1년 더 연장"
+    },
+    {
+      "url": "https://m.blog.naver.com/blessed_pulse/224486017625",
+      "title": "대한민국 정책 혜택 2026.11.21 방한 관광객 2000만 명, 카드소비 47.7% 증가·K-ETA 신청법"
+    },
+    {
+      "url": "https://namu.wiki/w/K-ETA",
+      "title": "namu.wiki K-ETA - 나무위키"
+    },
+    {
+      "url": "https://m.blog.naver.com/cocorenet-eta/224488358129",
+      "title": "코코넷 전자여행허가센터 2026.11.23 K-ETA(전자여행허가) 신청 대상과 방법, 2026년 면제가 끝나면 어떻게 될까요?"
+    },
+    {
+      "url": "https://m.blog.naver.com/wisdom_jhk/224458811463",
+      "title": "지혜행정사사무소 2026.10.30 K-ETA 전자여행허가 신청 방법과 면제 대상"
+    }
+  ],
+  "started_at": "2026-12-20T04:30:00.199Z",
+  "finished_at": "2026-12-20T04:30:12.628Z",
+  "latency_s": 6.3,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

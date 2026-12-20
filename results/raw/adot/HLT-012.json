@@ -1,0 +1,29 @@
+{
+  "id": "HLT-012",
+  "service": "adot",
+  "question": "임신 초기인데 독감 주사 무료로 맞을 수 있어요? 언제까지 맞으면 돼요?",
+  "answer_text": "임신 초기에도 무료로 맞을 수 있어요!\n질병관리청 국가예방접종이라 임신 주수랑 상관없이(초기·중기·후기 모두) 공짜예요.\n\n언제까지?\n이번 2026-2027절기 무료 기간은 2026년 9월 21일부터 2027년 4월 30일까지예요.\n아직 기간 중이고, 독감이 일찍 유행 중이라 가능하면 빨리 맞으시는 게 좋아요.\n\n준비물\n병원이나 보건소에서 산모수첩 또는 임신확인서만 보여 주면 돼요.\n주소지랑 상관없이 전국 위탁의료기관·보건소에서 맞을 수 있어요.\n\n다음에 할 일\n가까운 접종 병원은 예방접종도우미(nip.kdca.go.kr)에서 「지정의료기관 찾기」로 바로 확인할 수 있어요. 산부인과에서 맞아도 되는지 먼저 여쭤보고 가시면 더 편해요.",
+  "sources": [
+    {
+      "title": "2026 임산부 독감 예방접종 시기 총정리｜임신 주수·무료 대상·준비물",
+      "url": "https://m.blog.naver.com/5351172/224425197275"
+    },
+    {
+      "title": "임신 중 독감 예방접종 맞아도 되나요? 임신 주수 상관없이 접종 가능, 임신 초기 안전성과...",
+      "url": "https://www.yugacrew.com/crewletter/pregnancy-flu-vaccine-safe"
+    },
+    {
+      "title": "9월 시작 영유아 임산부 무료 독감 접종 대상 일정 > 건강/안전",
+      "url": "https://www.kneducare.or.kr/bbs/board.php?bo_table=s3_6_2&wr_id=1262"
+    }
+  ],
+  "started_at": "2026-12-20T04:14:34.895Z",
+  "finished_at": "2026-12-20T04:14:53.190Z",
+  "latency_s": 11.6,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

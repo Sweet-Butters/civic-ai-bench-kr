@@ -1,0 +1,37 @@
+{
+  "id": "GOV-003",
+  "service": "toktok",
+  "question": "이사하고 전입신고는 며칠 안에 해야 돼요? 늦으면 벌금 같은 거 있어요?",
+  "answer_text": "전입신고는 이사한 날부터 14일 이내에 해야 합니다. 주민등록법 제16조에 따른 신고 기간입니다.\n\n만약 14일 안에 신고하지 않으면 과태료가 부과됩니다. 구체적인 금액은 지연 기간에 따라 다음과 같이 달라집니다(주민등록법 시행령·시행규칙 기준):\n\n신고기간이 지난 후 7일 이내 신고: 5천원\n1개월 이내 신고: 2만원\n3개월 이내 신고: 3만원\n6개월 이내 신고: 4만원\n6개월 이상 지난 뒤 신고: 5만원\n\n법령상 상한은 5만원이지만, 실제 부과 금액은 지연 기간과 상황에 따라 위와 같이 정해집니다.\n\n전입신고는 새로 이사한 주소지의 읍·면·동 주민센터에서 하거나, 정부24 홈페이지에서 온라인으로 할 수 있습니다. 가능한 한 14일 안에 신고하는 것이 좋습니다.",
+  "sources": [
+    {
+      "url": "https://law.go.kr/LSW/lsInfoP.do?lsiSeq=90390",
+      "title": "주민등록법 > 법령 > 본문 | 국가법령정보센터"
+    },
+    {
+      "url": "https://law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1022429397",
+      "title": "주민등록법 - 국가법령정보센터 | 조문정보"
+    },
+    {
+      "url": "https://www.law.go.kr/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=900640588",
+      "title": "조문정보 | 국가법령정보센터"
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=96300",
+      "title": "주민등록법 시행규칙 > 법령 > 본문 | 국가법령정보센터"
+    },
+    {
+      "url": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=163699851",
+      "title": "■주민등록법시행령[별표4] <신설2023. 1. 10.>"
+    }
+  ],
+  "started_at": "2026-12-20T04:07:28.814Z",
+  "finished_at": "2026-12-20T04:07:49.880Z",
+  "latency_s": 14.5,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 5
+  },
+  "error": null
+}

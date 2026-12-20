@@ -1,0 +1,16 @@
+{
+  "id": "TRV-006",
+  "service": "eeum",
+  "question": "외교부 여행경보에서 3단계는 이름이 뭐고 무슨 뜻이에요?",
+  "answer_text": "",
+  "sources": [],
+  "started_at": null,
+  "finished_at": "2026-12-20T04:26:12.445Z",
+  "latency_s": null,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "dismissed_dialog_after": true
+  },
+  "error": "exception: page.evaluate on Page p9 timed out after 15000ms and the Page is still unresponsive, even after Page.stopLoading, so its renderer is probably hung. Execution could not be confirmed stopped; continue on a new Page from task.newPage(), or close this Page and open it again."
+}

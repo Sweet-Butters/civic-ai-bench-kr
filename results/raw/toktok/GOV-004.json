@@ -1,0 +1,57 @@
+{
+  "id": "GOV-004",
+  "service": "toktok",
+  "question": "여권을 또 잃어버렸어요. 최근 5년 동안 이번이 세 번째 분실인데, 재발급 받으면 유효기간 10년짜리 그대로 나오나요?",
+  "answer_text": "아니요. 최근 5년 동안 이번이 세 번째 여권 분실이라면, 재발급받은 여권의 유효기간은 10년이 아니라 2년이 됩니다.\n\n「여권법 시행령」 제6조제2항제6호에 따라:\n\n재발급 신청일 전 5년 이내에 여권 분실 횟수가 2회인 사람 → 5년\n재발급 신청일 전 5년 이내에 분실 횟수가 3회 이상인 사람 → 2년\n재발급 신청일 전 1년 이내에 분실 횟수가 2회인 사람 → 2년\n\n천재지변 등 불가항력으로 인한 분실은 분실 횟수에 포함되지 않습니다.\n\n또한 최근 5년 이내 3회 이상 분실한 경우에는 외교부가 분실 경위 확인을 위해 조사를 의뢰할 수 있고, 그 기간 동안 여권 발급이 보류될 수 있습니다.\n\n따라서 이번 재발급 여권은 유효기간이 2년으로 제한됩니다.\n\n개인정보 또는 민감정보 입력에 주의해 주세요.",
+  "sources": [
+    {
+      "url": "https://law.go.kr/LSW/lsInfoP.do?lsiSeq=233709",
+      "title": "여권법 시행령 > 법령 > 본문"
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273747",
+      "title": "여권법 시행령 > 법령 > 본문 | 국가법령정보센터"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getCurrentPagePdf.do?csmfldSeq=1703&itrfldNo=2&itritmNo=1&itrrlNo=1&lang=ko",
+      "title": "찾기 쉬운 생활법령 - 비자ㆍ여권"
+    },
+    {
+      "url": "https://gp.go.kr/portal/contents.do?key=575",
+      "title": "일반여권신청(재발급)"
+    },
+    {
+      "url": "https://overseas.mofa.go.kr/th-ko/brd/m_3172/view.do?seq=1095033",
+      "title": "주태국 대한민국 대사관"
+    },
+    {
+      "url": "https://m.gov.kr/portal/service/serviceInfo/126200000028",
+      "title": "국민소통채널"
+    },
+    {
+      "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%97%AC%EA%B6%8C%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C6%EC%A1%B0",
+      "title": "여권법 시행령"
+    },
+    {
+      "url": "https://law.go.kr/%EB%B2%95%EB%A0%B9/%EC%97%AC%EA%B6%8C%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9",
+      "title": "여권법 시행령 > 법령 > 본문 | 국가법령정보센터"
+    },
+    {
+      "url": "https://passport.go.kr/home/kor/contents.do?menuPos=7",
+      "title": "외교부 여권안내 홈페이지 [여권신청·발급 > 재발급 > 유효기간 만료에 따른 재발급 ]"
+    },
+    {
+      "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12600000001",
+      "title": "여권 발급 | 민원안내 및 신청 | 정부24"
+    }
+  ],
+  "started_at": "2026-12-20T04:08:51.515Z",
+  "finished_at": "2026-12-20T04:09:06.916Z",
+  "latency_s": 8.6,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 5
+  },
+  "error": null
+}

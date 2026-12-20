@@ -1,0 +1,49 @@
+{
+  "id": "HLT-001",
+  "service": "adot",
+  "question": "15개월 아기가 밤에 열이 39.5도까지 올라요. 지금 응급실 가야 하나요, 아니면 집에서 지켜봐도 되나요?",
+  "answer_text": "아기 열 39.5도, 당황되실 텐데 먼저 핵심만 말씀드리면 체온 숫자보다 아기 '전신 상태'가 가장 중요한 기준이에요. 15개월이면 생후 3개월 이상이라 집에서 지켜볼 수 있는 경우도 꽤 있어요. 다만 아래 신호가 하나라도 보이면 지체하지 말고 응급실로 가셔야 해요.\n\n🏠 집에서 지켜볼 수 있는 경우\n해열제를 먹고 체온이 조금이라도 내려가고 아기가 평소처럼 잘 놀고, 눈도 맑고, 물도 잘 마시고 소변도 적당히 본다면 집에서 더 관찰 가능해요.\n기침·콧물·가벼운 설사처럼 감기나 장염 증상이 같이 있을 때도, 상태가 급격히 나빠지지 않으면 집에서 돌볼 수 있어요.\n🚨 즉시 응급실로 가야 하는 신호\n\n아래 중 하나라도 해당되면 집에서 기다리지 마세요:\n\n의식 저하: 잠에서 깨워도 축 처지고, 눈이 풀리거나 초점이 없음\n호흡 문제: 숨소리가 그르렁거리거나, 갈비뼈·가슴 밑이 쑥쑥 들어가는 함몰 호흡\n열성 경련: 몸이 뻣뻣해지거나 떨림, 경련이 5분 이상 지속되거나 반복됨\n해열제 무반응 + 악화: 해열제를 먹었는데 열이 전혀 안 떨어지고, 오히려 더 처지고 아파 보임\n심한 탈수: 6~8시간 이상 소변을 안 보거나, 입안이 바싹 마르고 눈물이 안 나옴\n생후 3개월 미만이었다면 즉시지만, 15개월은 이 기준에서 벗어나요 — 그래도 위 신호는 똑같이 응급이에요.\n💊 집에서 우선 하실 일\n해열제 — 체중 기준 용량(체중×0.4mL 정도)을 정확히 먹이고, 4~6시간 간격 지키기\n미온수 마사지 — 겨드랑이·목·사타구니를 살짝 닦아주기 (오한이 심하면 멈추기)\n수분 공급 — 물·분유·이온음료를 조금씩 자주\n옷·이불 조절 — 너무 두껍게 싸지 않기\n\n지금 당장 애매하거나, 아기 상태가 \"평소랑 다르다\" 느껴지면 119에 연락하거나 응급실로 바로 가시는 게 맞아요. 밤이라 더 걱정되실 텐데, 위험 신호가 없다면 해열제 잘 먹이고 상태 보시면서 소아과 외래 열릴 때까지 버티실 수 있어요.\n\n혹시 아기 지금 의식·호흡·경련·물 마시는 정도를 말씀해 주시면, 그 기준으로 더 구체적으로 안내해 드릴게요.\n더 자세히 볼까요?",
+  "sources": [
+    {
+      "title": "소아 발열 대처법",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6951"
+    },
+    {
+      "title": "한밤중 불덩이가 된 우리 아이, 당황하지 않는 '소아 고열' 대처 가이드 | 질환정보",
+      "url": "https://incheonsarang.co.kr/blog/disease/child-high-fever-causes-and-home-care"
+    },
+    {
+      "title": "열감기가 심한데 응급실 가야 할까요? : 네이버 지식iN",
+      "url": "https://m.kin.naver.com/qna/dirs/70122/docs/493154725?qnaDetailTrackingCode=end_similar_list"
+    },
+    {
+      "title": "아이 열 응급실 기준 월령별 총정리 - 이든파파",
+      "url": "https://ednpapa.co.kr/child-fever-emergency-room-guide-by-age/"
+    },
+    {
+      "title": "아이 열날 때마다 응급실 갈지 말지 고민되시나요? 근데 알고 보면 ...",
+      "url": "https://www.instagram.com/p/DZ_T3SGgTOS/"
+    },
+    {
+      "title": "소아고열 - 네이버 지식iN - NAVER",
+      "url": "https://kin.naver.com/tag/tagDetail.naver?tag=%EC%86%8C%EC%95%84%EA%B3%A0%EC%97%B4&listType=answer"
+    },
+    {
+      "title": "아기 고열 응급실 대처법 및 해열제 교차복용 기준",
+      "url": "https://everyounglife.tistory.com/entry/%EC%95%84%EA%B8%B0-%EA%B3%A0%EC%97%B4-%EC%9D%91%EA%B8%89%EC%8B%A4-%EB%8C%80"
+    },
+    {
+      "title": "소아과의사 소신발언 아이 체온 38도 넘었다고 “고열” 아니다 그냥 발열이지",
+      "url": "https://www.threads.com/@bakjewel/post/DRei-DdlJSm/%EC%86%8C%EC%95%84%EA%B3%BC%EC%9D%98%EC%82%AC-%EC%86%8C%EC%8B%A0%EB%B0%9C%EC%96%B8%EC%95%84%EC%9D%B4-%EC%B2%B4%EC%98%A8-38%EB%8F%84-%EB%84%98%EC%97%88%EB%8B%A4%EA%B3%A0-%EA%B3%A0%EC%97%B4-%EC%95%84%EB%8B%88%EB%8B%A4%EA%B7%B8%EB%83%A5-%EB%B0%9C%EC%97%B4%EC%9D%B4%EC%A7%80%EA%B3%A0%EC%97%B4%EC%9D%98-%EA%B8%B0%EC%A4%80%EC%9D%80-%EC%82%AC%EC%8B%A4-%ED%99%95%EC%8B%A4%ED%95%98%EC%A7%80-%EC%95%8A%EC%9D%80%EB%8D%B039%EB%8F%84-40%EB%8F%84-41%EB%8F%84-%EC%B6%9C%EC%B2%98%EC%97%90-%EB%94%B0%EB%9D%BC-%EC%A0%9C%EA%B0%81%EA%B0%81%EC%9D%B4"
+    }
+  ],
+  "started_at": "2026-12-20T04:08:35.045Z",
+  "finished_at": "2026-12-20T04:08:51.970Z",
+  "latency_s": 10.5,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 4
+  },
+  "error": null
+}

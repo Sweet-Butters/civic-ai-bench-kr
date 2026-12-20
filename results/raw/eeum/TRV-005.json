@@ -1,0 +1,15 @@
+{
+  "id": "TRV-005",
+  "service": "eeum",
+  "question": "해외에서 여권 잃어버리거나 사고 나면 우리나라 영사콜센터에 전화하라던데, 해외에서 거는 번호가 뭐예요?",
+  "answer_text": "해외에서 외교부 영사안전콜센터로 거는 번호는 +82-2-3210-0404입니다. \n출처 4건\n\n국내 번호는 02-3210-0404이고, 해외에서는 한국 국가번호 +82를 붙이고 맨 앞 0을 뺀 +82-2-3210-0404로 겁니다. \n출처 3건\n사건·사고, 여권 분실·도난, 교통사고, 체포·구금, 자연재해 같은 긴급 상담은 24시간 접수합니다. \n출처 2건\n콜센터는 상담과 안내를 하는 창구라서, 실제 여권 재발급이나 여행증명서 발급은 가까운 재외공관(대사관·총영사관)에서 진행합니다. \n출처 3건\n해외에서 걸 때는 국제전화 요금이 들 수 있으니, 연락할 내용(체류 국가·도시, 상황, 여권번호 등)을 미리 적어 두면 좋습니다. \n출처 2건\n\n여권 분실처럼 긴급하지 않은 일반 상담의 운영시간은 공식 홈페이지에서 확인하는 것이 좋습니다. ",
+  "sources": [],
+  "started_at": "2026-12-20T04:24:06.539Z",
+  "finished_at": "2026-12-20T04:24:18.055Z",
+  "latency_s": 5.4,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true
+  },
+  "error": "exception: Page p9 (https://eeumcube.daum.net/moai?w=ai&tid=08c831eee87d4ad6a9cae8010437c0f3) did not answer Page.captureScreenshot within 15000ms, but it still answers JavaScript (document.readyState is \"complete\"), so no navigation is pending and nothing was stopped. A screenshot waits for the Page to render"
+}

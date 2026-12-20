@@ -1,0 +1,37 @@
+{
+  "id": "HLT-006",
+  "service": "adot",
+  "question": "대장암 국가검진은 몇 살부터, 얼마마다 받아요?",
+  "answer_text": "검색 결과 기준으로 알려드릴게요.\n\n대장암 국가암검진은 50세 이상 남녀를 대상으로 하고, 1년마다 받을 수 있어요. 매년 분변잠혈검사(대변 검사)를 기본으로 하고, 이상이 나오면 대장내시경으로 이어집니다.\n\n참고로 2026년 기준으로, 예전에 대장내시경을 받은 뒤 5년이 지나지 않으면 해당 연도 검진 대상에서 유예되기도 해요. 그래도 본인이 원하면 등록해서 받을 수 있다고 나와 있어요.\n\n지금 25세이신 회원님은 아직 대상이 아니라서, 예순부터 매년 챙기시면 돼요. 혹시 가족력이나 증상이 걱정되시면 40대 중반부터 소화기내과 상담을 받아보셔도 좋아요.\n\n더 자세히 볼까요?",
+  "sources": [
+    {
+      "title": "2026 국가암검진 대상자 (연령·검사 주기·항목) 정리",
+      "url": "https://m.blog.naver.com/saywiltse/224219773124"
+    },
+    {
+      "title": "국가암검진 대장암 검사 절차 보기",
+      "url": "https://www.cancer.go.kr/lay1/program/S1T211C223/cancer/view.do?cancer_seq=4997&menu_seq=5006"
+    },
+    {
+      "title": "국가암검진 6가지 항목, 나이별 대상과 검사 주기",
+      "url": "https://www.sgrh.org/bbs/board.php?bo_table=basic_news&wr_id=54&page=4&brc="
+    },
+    {
+      "title": "국가암검진사업 < 질병정책 < 건강 < 정책",
+      "url": "https://www.mohw.go.kr/menu.es?mid=a10706050300"
+    },
+    {
+      "title": "2026년 일반건강검진",
+      "url": "https://www.nhis.or.kr/static/html/wbha/c/wbhaca04500_2026_1.pdf"
+    }
+  ],
+  "started_at": "2026-12-20T04:11:14.151Z",
+  "finished_at": "2026-12-20T04:11:26.613Z",
+  "latency_s": 6.4,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

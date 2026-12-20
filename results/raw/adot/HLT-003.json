@@ -1,0 +1,25 @@
+{
+  "id": "HLT-003",
+  "service": "adot",
+  "question": "독감 예방접종 무료가 13살까지라던데 중2인 만 14살 첫째도 이번 겨울 무료로 맞을 수 있어요?",
+  "answer_text": "이번 겨울(2026-2027절기) 독감 무료 접종 대상이 생후 6개월~14세 이하로 확대됐어요.\n만 14살 첫째도 14세 이하니까 무료로 맞을 수 있어요!\n\n다만 일부 지자체는 2012~2026년 8월 출생자처럼 출생연도로 기준을 잡는 곳도 있으니, 접종 전에 병원에 한 번 확인해 보시면 확실해요.\n근처 병원 찾아볼까요?",
+  "sources": [
+    {
+      "title": "자유게시판 - 상하수도사업소",
+      "url": "https://www.cwg.go.kr/sani/selectBbsNttView.do;CWG_JSESSIONID=474DB285C7E2B06893DA3FD82055D5F0?key=861&bbsNo=97&nttNo=315869&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=81&pageUnit=10"
+    },
+    {
+      "title": "2026 독감 무료접종 대상 나이·기간 총정리｜65세 이상·어린이·임신부·병원 찾기- ...",
+      "url": "https://www.dpi1004.com/18416"
+    }
+  ],
+  "started_at": "2026-12-20T04:09:52.082Z",
+  "finished_at": "2026-12-20T04:10:06.658Z",
+  "latency_s": 8.5,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 1
+  },
+  "error": null
+}

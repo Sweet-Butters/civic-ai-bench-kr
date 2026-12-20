@@ -1,0 +1,25 @@
+{
+  "id": "EDU-001",
+  "service": "eeum",
+  "question": "육아휴직 처음 3개월 동안은 급여가 한 달에 최대 얼마까지 나와요? 상한액만 알려주세요.",
+  "answer_text": "육아휴직 첫 3개월은 월 상한액이 250만 원입니다. \n출처 2건\n\n통상임금의 100%를 기준으로 하되, 월 최대 250만 원까지 지급됩니다. \n출처 2건\n통상임금이 250만 원보다 낮으면 계산된 금액 그대로, 250만 원보다 높으면 250만 원까지만 받습니다. \n출처 2건\n월 하한액은 70만 원입니다. \n출처 2건\n육아휴직 4~6개월과 7개월 이후 월 상한액은 얼마야?",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1380&ccfNo=2&cciNo=1&cnpClsNo=2&menuType=cnpcls&search_put=",
+      "title": "easylaw.go.kr 육아휴직 급여"
+    },
+    {
+      "url": "https://www.ibabynews.com/news/articleView.html?idxno=156406",
+      "title": "ibabynews.com 2026.11.01 육아휴직 급여 얼마·언제까지? 첫 3개월 월 최대 250만 원, 끝난 뒤 12개월 안에 신청 - 임신·출산·육아 전문 언론ㅣ베이비뉴스"
+    }
+  ],
+  "started_at": "2026-12-20T04:13:29.092Z",
+  "finished_at": "2026-12-20T04:13:42.912Z",
+  "latency_s": 7.7,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

@@ -1,0 +1,49 @@
+{
+  "id": "HLT-008",
+  "service": "eeum",
+  "question": "회사 건강검진은 사무직이면 몇 년마다 받아야 해요?",
+  "answer_text": "사무직 직장가입자는 일반건강검진을 2년에 1회 이상 받습니다. \n출처 2건\n\n사무직과 비사무직의 주기 차이\n사무직: 2년에 1회 이상 \n출처 2건\n비사무직(사무직이 아닌 직장가입자): 1년에 1회 \n출처 2건\n올해 대상 여부 확인\n사무직은 출생연도 홀짝 기준으로 격년 대상이 되는 경우가 많지만, 실제 대상 여부는 회사가 공단에 신고한 근무 구분과 공단 통보 명단이 우선입니다. \n출처 2건\n본인이 사무직인지, 올해 대상자인지는 국민건강보험공단 홈페이지·앱의 건강검진 대상 조회나 회사 담당자를 통해 확인하는 것이 정확합니다. \n출처 2건\n사무직 판단 기준\n사무직은 공장·공사현장과 같은 구역에 있지 않은 사무실에서 서무·인사·경리·판매·설계 등 사무업무에 종사하는 근로자를 말하며, 판매업무 등에 직접 종사하는 근로자는 제외됩니다. \n출처 2건\n직함이나 부서 이름보다 실제 근무 장소와 업무 내용이 기준입니다. \n출처 2건\n비용\n일반건강검진 비용은 공단이 전액 부담합니다. \n출처 2건",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMainBtr.laf?popMenu=ov&csmSeq=1063&ccfNo=3&cciNo=5&cnpClsNo=1&menuType=cnpcls",
+      "title": "easylaw.go.kr 건강검진 지원"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1063&ccfNo=3&cciNo=5&cnpClsNo=1",
+      "title": "easylaw.go.kr 건강검진 지원"
+    },
+    {
+      "url": "https://kormedipost.com/%EC%82%AC%EB%AC%B4%EC%A7%81-%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84-%EC%A3%BC%EA%B8%B0/",
+      "title": "kormedipost.com 2026.09.23 사무직 건강검진 주기 — 일반검진 대상 기준과 확인 방법"
+    },
+    {
+      "url": "https://crama.app/blog/health-checkup-office-vs-non-office-worker/",
+      "title": "crama.app 짝수년생 직장인은 건강검진을 매년 받나? 사무직·비사무직 차이 · Crama"
+    },
+    {
+      "url": "https://infotipguide.com/%ec%a7%81%ec%9e%a5%ec%9d%b8%ea%b1%b4%ea%b0%95%ea%b2%80%ec%a7%84-%eb%8c%80%ec%83%81%ec%9e%90-%ed%99%95%ec%9d%b8%ea%b3%bc-%ec%82%ac%eb%ac%b4%ec%a7%81-%eb%b9%84%ec%82%ac%eb%ac%b4%ec%a7%81-%ea%b2%80/",
+      "title": "infotipguide.com 직장인건강검진 대상자 확인과 사무직 비사무직 검사 주기 차이"
+    },
+    {
+      "url": "https://widocs.com/columns/medical/%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84%C2%B7%EC%B9%98%EB%A7%A4%EA%B2%80%EC%82%AC%C2%B7%EA%B3%A8%EB%B0%80%EB%8F%84%EA%B2%80%EC%82%AC-2%ED%8E%B8-%EC%A7%81%EC%9E%A5%EC%9D%B8-%EA%B1%B4%EA%B0%95%EA%B2%80/",
+      "title": "widocs.com [건강검진과 주요 검사 2편] 직장인 건강검진 대상자는 누구일까요? 사무직·비사무직 검진 주기"
+    },
+    {
+      "url": "https://billionnapkin.com/worker-health-checkup/",
+      "title": "billionnapkin.com 직장인 건강검진 대상과 시기, 사무직·비사무직 주기 차이와 과태료"
+    },
+    {
+      "url": "https://zenithtax.co.kr/guide/payroll/employee-health-checkup-obligation-24",
+      "title": "zenithtax.co.kr 2026.08.19 직원 건강검진 의무·주기·미수검 과태료"
+    }
+  ],
+  "started_at": "2026-12-20T04:10:17.414Z",
+  "finished_at": "2026-12-20T04:10:30.729Z",
+  "latency_s": 6.9,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

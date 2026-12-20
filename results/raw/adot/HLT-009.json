@@ -1,0 +1,29 @@
+{
+  "id": "HLT-009",
+  "service": "adot",
+  "question": "집에서 아침저녁으로 혈압 재는데 몇 이상이면 고혈압으로 봐요?",
+  "answer_text": "집에서 재는 혈압이라면 기준이 달라져요. 대한고혈압학회 기준으로 알려드릴게요.\n\n가정혈압 기준\n\n135/85mmHg 이상 → 고혈압으로 봐요\n120/80mmHg 미만 → 정상이에요\n\n진료실(병원) 기준은\n\n140/90mmHg 이상 → 고혈압 진단이에요\n\n집에서 아침·저녁으로 꾸준히 재고 계신 거면 정말 잘 관리하고 계신 거예요. 측정할 때마다 기록해 두시면 추세를 보기도 좋아요. 아침엔 일어나자마자 화장실 다녀온 뒤, 약 먹기 전에, 저녁엔 자기 전에 편안한 상태로 재면 제일 정확해요.",
+  "sources": [
+    {
+      "title": "아침과 저녁,하루에 두 번 혈압을 측정해야만 하는 이유",
+      "url": "https://www.omron-healthcare.co.kr/health-and-lifestyle/all/view?bbsSq=308"
+    },
+    {
+      "title": "가정혈압측정 교육책자(Web)",
+      "url": "https://www.koreanhypertension.org/common/download.php?encname=HBPM_book_web.pdf&filename=%EA%B0%80%EC%A0%95%ED%98%88%EC%95%95%EC%B8%A1%EC%A0%95+%EA%B5%90%EC%9C%A1+%EC%B1%85%EC%9E%90.pdf&part=download"
+    },
+    {
+      "title": "혈압 정상수치 — 나이대별 기준과 올바른 측정법 | 현명내과 & 류마티스내과",
+      "url": "https://www.hyunmyoung.co.kr/general-medicine/blood-pressure-normal-range/"
+    }
+  ],
+  "started_at": "2026-12-20T04:13:10.945Z",
+  "finished_at": "2026-12-20T04:13:23.549Z",
+  "latency_s": 6.4,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

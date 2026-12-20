@@ -1,0 +1,21 @@
+{
+  "id": "TRV-004",
+  "service": "adot",
+  "question": "KTX랑 SRT가 합쳐졌다던데, 이제 SRT 표는 어느 앱에서 예매해야 하나요?",
+  "answer_text": "이미 통합이 진행된 상태라 지금은 코레일+ 앱 하나로 예매하시면 돼요! ✅\n\n정리하면\n\nSRT앱·홈페이지: 2026년 8월 31일부로 운영 종료됐어요.\n현재(9월 1일 이후): 수서 출발·도착 고속열차(SRT) 예매도 코레일+ 통합앱 또는 코레일 홈페이지에서 가능합니다.\n그 외: 네이버·카카오T 같은 외부 발권앱이나 역창구에서도 똑같이 예매할 수 있어요.\n\n통합 이후 운임 할인·마일리지 혜택도 코레일+ 기준으로 적용되고 있으니, 아직 앱 안 깔아두셨다면 코레일+로 통합회원 전환 후 이용하시면 될 것 같아요!\n\n더 궁금한 점 있으면 편하게 물어봐 주세요. 🚄",
+  "sources": [
+    {
+      "title": "고속철도 통합에 따른 SRT앱·홈페이지 운영 알림",
+      "url": "https://etk.srail.kr/cms/article/view.do?postNo=922&pageId=TK0502000000"
+    }
+  ],
+  "started_at": "2026-12-20T04:27:42.656Z",
+  "finished_at": "2026-12-20T04:27:56.952Z",
+  "latency_s": 8.2,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

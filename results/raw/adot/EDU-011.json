@@ -1,0 +1,49 @@
+{
+  "id": "EDU-011",
+  "service": "adot",
+  "question": "아이돌봄서비스를 써보려고 해요. 정부 지원은 소득이 어느 정도까지 받을 수 있고, 어디서 신청하나요? 시간당 요금도 알려주세요.",
+  "answer_text": "2026년 기준으로 정리해 드릴게요.\n\n소득 기준\n정부 지원은 가구별 기준 중위소득 250% 이하까지 받을 수 있어요. 4인 가구 기준으로 월 평균 소득 약 1,623만 원 이하면 대상이에요. 소득 구간에 따라 지원 비율이 달라지는데, 가장 낮은 ‘가형’(중위소득 75% 이하)은 본인 부담이 크게 줄어듭니다.\n\n신청 방법\n\n어디서: 가까운 주민센터(행정복지센터) 또는 복지로(www.bokjiro.go.kr) 온라인으로 신청해요.\n준비물: 사회보장급여 신청서, 신분증, 소득·취업 증빙 등. 맞벌이·야근·질병 등으로 돌봄 공백이 있다는 점을 함께 증명해야 해요.\n사전 준비: 국민행복카드가 필요해요. 이미 있으면 그대로 쓰고, 없으면 카드 발급 후 신청할 수 있어요.\n\n시간당 요금\n\n시간제 기본형 · 영아종일제: 12,790원/시간\n질병감염아동지원: 15,340원/시간\n평일 주간 외 심야·휴일은 가산요금이 붙어요.\n\n정부 지원 유형(가형·나형·다형 등)에 따라 정부 지원금 + 본인 부담금이 나뉘니까, 신청 후 본인 소득 판정을 받아 보시면 정확한 부담액을 알 수 있어요.\n혹시 거주하시는 지역(시/군/구) 알려주시면, 가까운 신청 기관이나 서비스 제공기관도 더 찾아볼게요. 더 궁금한 점 있으세요? 😊",
+  "sources": [
+    {
+      "title": "2026년 정부지원 소득 재판정 안내",
+      "url": "https://www.idolbom.go.kr/front/board/notice/14449"
+    },
+    {
+      "title": "2026년도 아이돌봄서비스 비용 및 지원가구 소득기준 고시",
+      "url": "https://www.mogef.go.kr/io/ind/io_ind_s030d.do?bbtSn=705245&mid=info306"
+    },
+    {
+      "title": "아이돌봄서비스, 중위소득 150→200% 가구까지 지원 [정책사용설명서]",
+      "url": "https://m.blog.naver.com/hellopolicy/223977945824"
+    },
+    {
+      "title": "卷성평등가족부고시 제2025-12호 2026년도 아이돌봄서비스 비용 및 지원가구 소득기준",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160764877&bylClsCd="
+    },
+    {
+      "title": "2024년도 아이돌봄서비스 비용 및 지원가구 소득기준",
+      "url": "https://www.mogef.go.kr/mp/pcd/mp_pcd_s001d.do?mid=plc503&bbtSn=704971"
+    },
+    {
+      "title": "서비스 이용 > 신청 전 사전 준비안내",
+      "url": "https://idolbom.go.kr/front/srvcUtztnGuide/beforeApply"
+    },
+    {
+      "title": "서비스 이용 > 정부지원 신청안내",
+      "url": "https://idolbom.go.kr/front/srvcUtztnGuide"
+    },
+    {
+      "title": "아이돌봄서비스 신청 방법, 대상, 자격 한 번에 알아봐요",
+      "url": "https://www.tossbank.com/articles/child-care-service"
+    }
+  ],
+  "started_at": "2026-12-20T04:22:13.828Z",
+  "finished_at": "2026-12-20T04:22:30.462Z",
+  "latency_s": 10.1,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

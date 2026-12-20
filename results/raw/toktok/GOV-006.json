@@ -1,0 +1,57 @@
+{
+  "id": "GOV-006",
+  "service": "toktok",
+  "question": "아빠가 타시던 차를 저한테 그냥 주신대요(증여). 명의 이전등록은 며칠 안에 해야 돼요?",
+  "answer_text": "결론부터: 20일 이내입니다\n\n증여로 인한 자동차 이전등록은 「자동차등록령」 제26조에 따라 증여를 받은 날부터 20일 이내에 신청해야 합니다. (매매는 15일, 상속은 6개월과 구분되는 부분입니다.)\n\n기산점이 조금 헷갈리기 쉬운데요\n\n자동차의 증여일은 계약일이 아니라 등록신청서 접수일로 봅니다. 그래서 실무적으로는 \"신청서를 제출한 날\"이 기준이 되고, 20일 안에 접수하면 되는 구조입니다. 다만 증여증서(계약서에 인감 날인)와 인감증명서 등은 미리 준비해 두는 게 안전합니다.\n\n20일 넘기면?\n신청 지연 10일 이내: 범칙금 10만 원\n10일 초과~49일 이내: 10만 원 + 11일째부터 1일당 1만 원\n50일 이상: 범칙금 50만 원\n정당한 사유 없이 이전등록을 안 하면 2년 이하 징역 또는 2천만 원 이하 벌금\n\n그리고 이름을 바꾸지 않고 그대로 둔 채 다른 사람에게 다시 팔면(명의 이전 없이 제3자에게 양도) 3년 이하 징역 또는 3천만 원 이하 벌금입니다. 아빠가 타시던 차를 그냥 받는 상황이라면 이건 특히 주의하셔야 합니다.\n\n같이 챙기셔야 할 것들\n항목\t기한\t비고\n이전등록 신청\t증여받은 날부터 20일\t시·군·구청 자동차등록사업소\n취득세 신고·납부\t취득일부터 60일 이내\t무상승계(증여) 기준\n등록면허세\t이전등록 시\t등록관청\n증여세 신고·납부\t증여일이 속한 달의 말일부터 3개월 이내\t안 내도 세액이 있으면 반드시 신고\n\n증여세는 자동차 가액에서 직계존속으로부터 받는 증여재산공제(10년간 합산 5천만 원)를 빼고 계산하므로, 5천만 원 이하 차량이라면 세금이 없을 가능성이 큽니다. 다만 공제 한도가 남아 있으면 안 되고, 차대번호·잔존가치 등 기준시가로 평가되므로 금액이 애매하면 세무 상담을 받아보시는 게 좋습니다.\n\n실무 팁\n이전등록 시 의무보험 가입은 필수입니다.\n아빠 명의 보험이 남아 있다면, 이전등록 후 가입 이력이 정리되는지 확인하세요.\n이전에 이미 근저당·압류가 있는지 자동차등록원부로 한 번 확인해 두면 20일 안에 문제없이 마무리됩니다.\n\n증여증서는 공증(변호사·법률사무소)을 받거나, 인감 날인이 찍힌 계약서를 준비하면 됩니다.",
+  "sources": [
+    {
+      "url": "https://law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EB%A0%B9/%EC%A0%9C26%EC%A1%B0",
+      "title": "자동차등록령 > 법령 > 본문 | 국가법령정보센터"
+    },
+    {
+      "url": "https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=118237",
+      "title": "국가법령정보센터 | 연계정보"
+    },
+    {
+      "url": "https://law.go.kr/LSW/lsInfoP.do?lsiSeq=160507",
+      "title": "자동차등록령 > 법령 > 본문 | 국가법령정보센터"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/675/1-2-3-16/parsed/content.view.html?v=20261127",
+      "title": "이전등록 신청자"
+    },
+    {
+      "url": "https://yangju.go.kr/www/contents.do?key=174",
+      "title": "이전등록 | 양주시청"
+    },
+    {
+      "url": "https://i.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2338&cntntsId=7726",
+      "title": "증여세 개요"
+    },
+    {
+      "url": "https://www.cheonan.go.kr/car/sub02_01.do",
+      "title": "[ 취득세ㆍ등록면허세"
+    },
+    {
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7730&mi=2309",
+      "title": "신고납부기한"
+    },
+    {
+      "url": "https://cheonan.go.kr/car/sub01_01_02.do",
+      "title": "[ 이전등록 < 자동차 등록"
+    },
+    {
+      "url": "https://nts.go.kr/comm/nttFileDownload.do?fileKey=88b8e77f649118d70e7a0bf9e6fe2497",
+      "title": "National Tax Service - 상속·증여 세금상식 - Part1 자주 묻는 증여세 상담사례 Part2 증여세 신고 실수사례"
+    }
+  ],
+  "started_at": "2026-12-20T04:12:01.960Z",
+  "finished_at": "2026-12-20T04:12:18.777Z",
+  "latency_s": 9.9,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 10
+  },
+  "error": null
+}

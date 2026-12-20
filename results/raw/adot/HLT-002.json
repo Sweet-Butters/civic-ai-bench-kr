@@ -1,0 +1,25 @@
+{
+  "id": "HLT-002",
+  "service": "adot",
+  "question": "건강검진에서 공복혈당이 118 나왔어요. 이거 당뇨인가요?",
+  "answer_text": "[이름 가림] 님, 공복혈당 118은 당뇨병 진단 기준인 126보다 낮아서 당뇨병은 아니에요. 다만 정상(100 미만)보다 높아서 '공복혈당장애', 즉 당뇨 전단계로 봐요. 이 단계에서 관리하지 않으면 10년 안에 당뇨로 진행될 확률이 꽤 높다고 알려져 있어요.\n\n다음으로는 당화혈색소 검사나 경구 당부하검사를 추가로 받아 보시는 게 좋아요. 식습관·운동으로 충분히 개선할 수 있는 단계니까 너무 걱정 마시고, 검진 기관에서 상담 받아보세요.\n\n더 자세한 관리 방법이나 검사 종류를 알아볼까요?",
+  "sources": [
+    {
+      "title": "공복혈당 수치 정상 기준과 구간별 다음 검사",
+      "url": "https://gamsahanclinic.com/blog/fasting-blood-sugar/"
+    },
+    {
+      "title": "당뇨병은 어떻게 진단하나요? (당화혈색소·공복혈당)",
+      "url": "https://minhospital.co.kr/docs/metabolic/diabetes-diagnosis.html"
+    }
+  ],
+  "started_at": "2026-12-20T04:09:15.359Z",
+  "finished_at": "2026-12-20T04:09:30.844Z",
+  "latency_s": 9.3,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 1
+  },
+  "error": null
+}

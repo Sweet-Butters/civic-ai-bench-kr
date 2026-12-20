@@ -1,0 +1,25 @@
+{
+  "id": "EDU-001",
+  "service": "adot",
+  "question": "육아휴직 처음 3개월 동안은 급여가 한 달에 최대 얼마까지 나와요? 상한액만 알려주세요.",
+  "answer_text": "2026년 기준으로 월 250만원이에요. 처음 3개월은 매달 최대 250만원까지 받을 수 있어요.",
+  "sources": [
+    {
+      "title": "2026 육아휴직급여 얼마? 기간별 금액과 6+6 상한액 - 네이버 블로그",
+      "url": "https://m.blog.naver.com/oh_daeri/224419876696"
+    },
+    {
+      "title": "2026년 육아휴직급여 상한액 및 부모급여 총정리: 1~3개월 월 250만 ...",
+      "url": "https://lagom777.tistory.com/335"
+    }
+  ],
+  "started_at": "2026-12-20T04:15:18.215Z",
+  "finished_at": "2026-12-20T04:15:30.029Z",
+  "latency_s": 5.4,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 1
+  },
+  "error": null
+}

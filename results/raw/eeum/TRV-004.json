@@ -1,0 +1,45 @@
+{
+  "id": "TRV-004",
+  "service": "eeum",
+  "question": "KTX랑 SRT가 합쳐졌다던데, 이제 SRT 표는 어느 앱에서 예매해야 하나요?",
+  "answer_text": "이제 SRT 표는 코레일+ 앱이나 코레일 홈페이지, 역 창구에서 예매합니다. 2026년 9월 1일부터 KTX와 SRT가 통합 운행되면서, 수서역 출발·도착 열차도 이 세 곳에서 살 수 있습니다. \n출처 3건\n\nSRT 앱·SRT 홈페이지는 2026년 8월 31일까지만 운영했고, 이후에는 비회원 일반승차권 예매만 예외로만 남아 있어 종료일이 따로 공지되지 않았습니다. \n기존 코레일톡을 쓰던 사람은 앱을 업데이트하면 코레일+로 바뀝니다. 새로 설치해도 됩니다. \n출처 2건\nSR에만 가입했던 사람은 통합회원 전환을 따로 해야 마일리지·할인 혜택을 받을 수 있습니다. 코레일만 가입한 사람은 자동 전환됩니다. \n출처 3건\n\n정리하면, 지금은 SRT 표를 따로 SRT 앱에서 사지 않고 코레일+에서 예매하는 것이 기본입니다. \n출처 3건\n\n관련 이미지\n아시아경제 · KTX·SRT, '통합 앱'으로 예매…\"공급좌석 최대 1.7만석↑\"\n수서역 환승할인 기준과 일반열차 운임 30% 할인 적용 방법",
+  "sources": [
+    {
+      "url": "https://v.daum.net/v/20261219140127035?f=o",
+      "title": "뉴시스 23시간 전 KTX·SRT 통합, 이용객이 체감한 가장 큰 변화는[짤막영상]"
+    },
+    {
+      "url": "https://cp.news.search.daum.net/p/185662561",
+      "title": "데일리팝 2026.12.16 KTX·SRT 통합 100일…수서행 좌석 31%↑·환승할인·통합 예매"
+    },
+    {
+      "url": "https://v.daum.net/v/20260803085840813?f=o",
+      "title": "아시아경제 2026.08.03 KTX·SRT, '통합 앱'으로 예매…\"공급좌석 최대 1.7만석↑\""
+    },
+    {
+      "url": "https://m.blog.naver.com/jsjseaman/224518404433",
+      "title": "Junny's Moment 2026.12.16 KTX SRT 통합 총정리｜예매 앱·요금·마일리지·환불, 이렇게 달라졌어요"
+    },
+    {
+      "url": "https://informatianuntius.co.kr/srt-%EC%98%88%EB%A7%A4/",
+      "title": "informatianuntius.co.kr SRT 예매, SRT 앱 말고 코레일+에서 해야 하나요?"
+    },
+    {
+      "url": "https://m.blog.naver.com/aj8617/224484929817",
+      "title": "#ETERNITY 2026.11.20 2026 KTX SRT 예매 방법 변경｜코레일+ 통합앱 승차권 예약 총정리"
+    },
+    {
+      "url": "https://www.ezday.co.kr/bbs/view_board.html?q_id_info=&q_sq_board=9120778",
+      "title": "ezday.co.kr KTX SRT 통합앱 예매 방법 예약 바로가기 2026"
+    }
+  ],
+  "started_at": "2026-12-20T04:23:26.783Z",
+  "finished_at": "2026-12-20T04:23:39.894Z",
+  "latency_s": 6.7,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

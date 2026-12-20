@@ -1,0 +1,16 @@
+{
+  "id": "DOC-008",
+  "service": "toktok",
+  "question": "거래처 최부장님이 아버님 상을 당하셨다고 문자가 왔어요. 제가 장례식장엔 못 가고 조의금만 계좌로 보내려는데, 부장님께 보낼 위로 문자 짧게 써 주세요.",
+  "answer_text": "최부장님께,\n\n아버님의 부고를 듣고 깊은 애도를 표합니다. 장례식장에 참석하지 못해 죄송하며, 조의금을 계좌로 보내드리겠습니다. 부디 힘내시길 바랍니다.",
+  "sources": [],
+  "started_at": "2026-12-20T04:35:46.727Z",
+  "finished_at": "2026-12-20T04:35:54.913Z",
+  "latency_s": 2.1,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

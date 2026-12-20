@@ -1,0 +1,29 @@
+{
+  "id": "EDU-007",
+  "service": "adot",
+  "question": "2027년 1학기 국가장학금 1차 신청 마감이 언제예요? 몇 시까지인지도요.",
+  "answer_text": "2027학년도 1학기 국가장학금 1차 신청 마감은 2027년 1월 7일(목) 18시(오후 6시)까지예요. 서류 제출과 가구원 동의까지 마쳐야 하는 기한은 1월 14일(목) 18시까지고요. 신청은 그보다 일찍 열려서, 11월 24일(화) 09시부터 접수 중이에요.\n\n혹시 신청 대상(Ⅰ유형·다자녀·장애인 등)이나 소득 분위 개편 내용도 궁금하시면 같이 찾아드릴게요!",
+  "sources": [
+    {
+      "title": "2027 국가장학금 1학기 1차 신청기간, 1월 7일 18시 마감 전에 끝낼 세 가지",
+      "url": "https://policysupporter.com/posts/national-scholarship-2027-1/"
+    },
+    {
+      "title": "2027 국가장학금 1차 신청 1월 7일 마감! 가~마 5구간 개편, 우리 집은 연 최대 얼마?",
+      "url": "https://stjeongbo.co.kr/blog/national-scholarship/"
+    },
+    {
+      "title": "2027학년도 1학기 국가장학금 1차 신청 안내(2026. 11. 24.(화) 09:00 ~ 2027. 1. 7.(목) 18:…",
+      "url": "https://www.math.snu.ac.kr/bbs/board.php?bo_table=Math_Notice&wr_id=1228&device=pc&sop=and&sst=wr_hit&sod=desc&sfl=&stx=&sca=&page=1"
+    }
+  ],
+  "started_at": "2026-12-20T04:19:35.018Z",
+  "finished_at": "2026-12-20T04:19:48.975Z",
+  "latency_s": 7.5,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 1
+  },
+  "error": null
+}
