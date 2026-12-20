@@ -2,14 +2,108 @@
   "id": "TRV-008",
   "service": "toktok",
   "question": "비행기 탈 때 보조배터리 규정이 바뀌었다던데, 몇 개까지 가져갈 수 있고 주의할 게 뭐예요?",
-  "answer_text": "핵심: 지금은 \"1인당 2개\" 기준입니다. 2026년 4월 20일부터 국제민간항공기구(ICAO) 기준을 국내에 적용하면서 수량 제한이 새로 생겼습니다. 예전에는 100Wh 이하를 최대 5개까지 들을 수 있었는데, 이제는 2개로 줄었습니다.\n\n기내 반입 기준\n배터리 용량\t기내 반입\n160Wh(43,000mAh) 이하\t1인당 2개까지\n100~160Wh 구간\t2개까지 가능하지만 항공사 승인 필요\n160Wh 초과\t반입 금지\n위탁 수하물(가방 속)에는 넣을 수 없고, 반드시 기내에 들고 타야 합니다.\n항공사마다 세부 규정이 조금씩 다를 수 있으니 예약한 항공사 공지도 한 번 확인하세요.\n주의할 점\n기내 충전·사용은 전면 금지 — 콘센트에 꽂거나 보조배터리로 폰을 충전하는 행위 모두 안 됩니다.\n기내 선반 보관 금지 — 선반 위에 올려두지 말고 몸에 지니거나 좌석 앞주머니에 보관해야 합니다.\n단락(합선) 방지 조치 필수 — 단자에 절연테이프를 붙이거나, 1개당 지퍼백·보호 파우치에 1개씩 분리 보관하세요. 항공사 체크인 카운터와 기내에 투명 비닐백도 비치됩니다.\n사용 안 할 때는 전원 끄기 — 좌석 사이에 끼우거나 이불가방에 넣어 충전하는 것도 금지입니다.\n전자담배도 같은 규정이 적용됩니다.\n\n참고로 보조배터리를 위탁 수하물에 넣었다가 기내에서 적발되면 confiscate(몰수)될 수 있으니, 기내용 지퍼백에 담아 좌석 앞에 두는 습관이 안전합니다.",
-  "sources": [],
-  "started_at": "2026-12-20T05:56:34.661Z",
-  "finished_at": "2026-12-20T05:56:51.215Z",
-  "latency_s": 8.6,
+  "answer_text": "네, 2026년 4월 20일부터 기준이 확실히 바뀌었습니다. 핵심은 개수 제한이 100Wh 이하만 5개 → 2개로 줄고, 용량 상한이 160Wh로 올라간 것입니다. 국내 주요 항공사(대한항공·아시아나·제주항공·진에어·티웨이·에어부산) 모두 사실상 같은 기준을 적용합니다.\n\n개수와 용량\n용량\t기내 반입 수량\n100Wh 이하 (약 27,000mAh)\t최대 2개\n100Wh 초과 ~ 160Wh 이하 (약 43,000mAh)\t최대 2개, 항공사 사전 승인 필요\n160Wh 초과 (43,000mAh 초과)\t반입 불가\n100Wh 이하 보조배터리끼리도 합쳐서 2개입니다. (예: 100Wh 2개 OK, 100Wh 2개 + 100Wh 1개 = 불가)\n100~160Wh 제품은 탑승 전에 항공사에 미리 승인을 받아야 하고, 승인 시 스티커 부착이 필요할 수 있습니다.\n이전 기준(100Wh 이하 5개, 100~160Wh 2개)은 폐지됐습니다.\n꼭 주의할 점\n위탁수하물(부치는 짐)에 넣지 마세요. 보조배터리는 무조건 기내 휴대만 가능합니다.\n기내 선반(머리 위 수납공간)에 두면 안 됩니다. 몸에 지니거나 좌석 앞주머니·앞좌석 아래에 보관하세요.\n기내에서 충전·사용 금지. 보조배터리로 휴대폰·태블릿을 충전하는 행위, 보조배터리 자체를 충전하는 행위 모두 금지입니다.\n단락 방지 조치 필수. 단자에 절연테이프를 붙이거나, 단자 보호캡을 씌우거나, 개별 비닐봉투·파우치로 1개씩 분리 보관해야 합니다. 항공사에서 절연테이프를 제공하기도 합니다.\n보관 상태 유지. 보안검색 시 통과한 뒤에도 임의로 사용하거나 재충전하지 말고 그대로 휴대하세요.\n참고\n용량 환산은 보통 3.7V 기준으로 100Wh = 27,000mAh, 160Wh = 43,000mAh입니다. 제품 표기 mAh만 보고 판단하기 어려우면 Wh로 표기된 제품을 확인하는 게 정확합니다.\n외국 항공사는 세부 운영이 조금씩 다를 수 있으니, 국제선이라면 탑승하는 항공사 고객센터에서 한 번 더 확인하시는 걸 권합니다.\n\n정리하면 \"100Wh 이하 2개, 160Wh까지 승인받으면 2개, 그 이상은 불가\" 이고, 위탁·선반 보관·기내 충전이 모두 금지입니다.",
+  "sources": [
+    {
+      "url": "https://www.ftc.go.kr/www/downloadBbsFile.do?atchmnflNo=55468",
+      "title": "대중교통 이용 시 리튬배터리 반입 안전 수칙 준수해야"
+    },
+    {
+      "url": "https://blog.dima.tools/ko/tech/powerbank-cabin-carryon-rules/",
+      "title": "기내 보조배터리, 2026년 2개·160Wh 규정과 mAh 환산표·절연·기내 충전 금지 기준"
+    },
+    {
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148962298",
+      "title": "보조배터리 여객기 반입, 20일부터 1인당 2개까지만 허용"
+    },
+    {
+      "url": "https://www.korea.kr/common/download.do?fileId=198416734&tblKey=GMN",
+      "title": "우리 기준이 세계 표준으로 … 보조배터리 2개 제한, 기내 사용·충전 전면 금지"
+    },
+    {
+      "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148953067&pWise=mSub&pWiseSub=I1",
+      "title": "보조배터리 기내 안전관리 9월 1일부터 보완시행!"
+    },
+    {
+      "url": "https://consumer.gwd.go.kr/board_news/74394",
+      "title": "소비자정보"
+    },
+    {
+      "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148948266",
+      "title": "내달부터 항공기 기내에 '보조배터리 격리보관팩' 비치"
+    },
+    {
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148948266&pWise=mostViewNewsSub&pWiseSub=B3",
+      "title": "내달부터 항공기 기내에 '보조배터리 격리보관팩' 비치"
+    },
+    {
+      "url": "https://www.kata.or.kr/space/01_notice_view.asp?Boardtype=A&notice_idx=17959",
+      "title": "kata-or-kr-space-01-notice-view-asp-boardtype-a-notice-idx-17959"
+    },
+    {
+      "url": "https://hooind.com/2026-%ED%95%AD%EA%B3%B5%EC%82%AC%EB%B3%84/",
+      "title": "2026 항공사별 보조배터리 규정 비교: 대한항공·아시아나·제주항공·진에어·티웨이·에어부산 개수·용량·기내 사용 정리"
+    },
+    {
+      "url": "https://admin2.korea.kr/multi/visualNewsView.do?newsId=148953067&pWise=mSub&pWiseSub=I1",
+      "title": "보조배터리 기내 안전관리 9월 1일부터 보완시행!"
+    },
+    {
+      "url": "https://www.airport.kr/ap_ko/905/subview.do",
+      "title": "제한물품"
+    },
+    {
+      "url": "https://www.molit.go.kr/USR/NEWS/dtl.jsp?lcmspage=9&id=95091155",
+      "title": "보조배터리 기내안전관리 대책 9월 1일부터 보완 시행"
+    },
+    {
+      "url": "https://iasc.airport.kr/ap_ko/905/subview.do",
+      "title": "인천국제공항 - iasc.airport.kr"
+    },
+    {
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148939574",
+      "title": "3월부터 보조배터리 기내 선반 보관 금지…비닐백 담아 소지해야"
+    },
+    {
+      "url": "https://www.airport.kr/ap_ko/1011/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYXBfa28lMkYxNzUlMkYxMzg1ODAlMkZhcnRjbFZpZXcuZG8lM0Y=",
+      "title": "인천국제공항 보조배터리 기내반입 절차"
+    },
+    {
+      "url": "https://www.kocis.go.kr/koreanet/view.do?seq=1050713",
+      "title": "코리아넷뉴스 - 보조배터리 기내 선반에 못 둔다 ··· 비닐 ..."
+    },
+    {
+      "url": "https://www.airport.kr/ap_ko/1011/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYXBfa28lMkYxNzUlMkYxMzg1ODAlMkZhcnRjbFZpZXcuZG8lM0ZwYWdlJTNEMSUyNmZpbmRUeXBlJTNEJTI2ZmluZFdvcmQlM0QlMjZmaW5kQ2xTZXElM0QlMjZmaW5kT3Bud3JkJTNEJTI2cmdzQmduZGVTdHIlM0QlMjZyZ3NFbmRkZVN0ciUzRCUyNnBhc3N3b3JkJTNEJTI2dGVtcFJvdyUzRCUyNg==)",
+      "title": "공지사항-인천국제공항"
+    },
+    {
+      "url": "https://www.korea.kr/news/reporterView.do?newsId=148940437",
+      "title": "3월부터 보조배터리 기내 선반 두면 안 돼요! 기내 반입 금지 물품 A to Z"
+    },
+    {
+      "url": "https://www.airport.kr/bbs/co_ko/84/138603/artclView.do",
+      "title": "인천공항공사, 보조배터리 기내반입절차안내 캠페인 시행"
+    },
+    {
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=279157&topic=L",
+      "title": "우리 기준이 세계 표준으로 … 보조배터리 2개 제한, 기내 사용·충전 전면 금지 | 경제정책자료 | KDI 경제교육·정보센터"
+    },
+    {
+      "url": "https://kata.or.kr/space/01_notice_view.asp?notice_idx=17959&Boardtype=A",
+      "title": "보조배터리 기내반입절차 안내 - 한국여행업협회-KATA"
+    },
+    {
+      "url": "https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202604100002528761",
+      "title": "보조배터리 · 전자담배 기내 반입 기준 및 보관 방법 안내 (4월 20일 부) │아시아나항공"
+    }
+  ],
+  "started_at": "2026-12-20T06:41:24.163Z",
+  "finished_at": "2026-12-20T06:41:46.274Z",
+  "latency_s": 15.9,
   "tool_info": {
     "chat_url": null,
-    "dismissed_dialog_before": true
+    "dismissed_dialog_before": true,
+    "screenshots": 4
   },
-  "error": "exception: Cannot read properties of null (reading 'top')"
+  "error": null
 }

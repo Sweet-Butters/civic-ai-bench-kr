@@ -1,0 +1,16 @@
+{
+  "id": "WEL-010",
+  "service": "toktok",
+  "question": "갑자기 일자리를 잃어서 당장 이번 달 생활비가 없어요. 4인 가족인데 나라에서 급하게 도와주는 게 있나요?",
+  "answer_text": "혜택알리미에서 맞춤 혜택을 조회하고 알림을 신청할 수 있어요.\n혜택알리미 열기\n\n혜택알리미 화면을 열 수 있는 버튼을 보여드렸습니다. 버튼을 눌러 맞춤형 정부 지원 정보를 확인해 보세요.",
+  "sources": [],
+  "started_at": "2026-12-20T06:34:00.159Z",
+  "finished_at": "2026-12-20T06:34:18.318Z",
+  "latency_s": 11.9,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

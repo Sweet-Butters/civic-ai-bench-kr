@@ -2,14 +2,56 @@
   "id": "TRV-007",
   "service": "toktok",
   "question": "중국 여행 가려는데 요즘은 비자 없이 갈 수 있다고 하던데 맞나요? 며칠까지 있을 수 있어요?",
-  "answer_text": "네, 현재(2026년 12월 기준) 한국인 일반여권 소지자는 관광·비즈니스·친지 방문·경유·교류 방문 목적으로 중국에 입국할 때 비자가 없어도 됩니다.\n\n다만 이는 중국 정부가 2028년 12월 31일까지 한시적으로 적용하는 일방적 비자 면제 정책입니다.\n\n체류 기간: 30일 이내\n대상: 일반여권 소지자(복수·단수 모두 포함)\n적용 기간: 2024년 11월 30일 ~ 2028년 12월 31일\n\n입국 시 입국 목적과 체류 기간을 소명할 수 있어야 하고, 귀국 또는 제3국행 항공권, 숙소 정보 등을 준비하는 것이 좋습니다.\n학업·취재·유학·NGO 활동 등 다른 목적이라면 여전히 비자가 필요합니다.\n\n따라서 “요즘은 비자 없이 중국에 갈 수 있다”는 말이 맞고, 30일까지 체류 가능하다고 보시면 됩니다. 다만 이 정책은 2028년 말까지 한시적으로 적용되는 것이므로, 여행 전에 최신 안내를 다시 한 번 확인하시는 것이 좋습니다.",
-  "sources": [],
-  "started_at": "2026-12-20T05:54:31.905Z",
-  "finished_at": "2026-12-20T05:54:50.329Z",
-  "latency_s": 12.2,
+  "answer_text": "네, 현재(2026년 12월) 기준으로 한국 일반여권 소지자는 중국을 관광·친지 방문·경유·교류·비즈니스 등의 목적으로 비자 없이 입국할 수 있습니다.\n\n다만 이는 중국 정부가 한시적으로 시행하는 일방적 비자 면제 정책이며, 다음과 같은 조건이 붙습니다.\n\n체류 기간: 30일 이내\n입국 목적: 관광, 비즈니스, 친지·친구 방문, 교류 방문, 경유 등\n시행 기간: 2028년 12월 31일까지 연장된 상태\n준비 사항: 귀국 또는 제3국행 항공권, 중국 내 체류지(숙소·지인) 연락처 등 입국 목적과 체류 기간을 소명할 수 있어야 함\n\n따라서 “중국 여행”이라면 관광 목적으로 30일 이내 체류하는 경우 비자 없이 갈 수 있습니다.\n\n주의할 점\n\n30일을 초과해 체류하려면 사전에 중국 비자를 발급받아야 합니다.\n취업, 유학, 취재, 장기 체류 등 관광·비즈니스 외의 목적이라면 비자 면제 대상이 아닙니다.\n여러 번 입국해도 횟수 제한은 없지만, 매회 30일 이내여야 하며 입국 때마다 위 조건을 충족해야 합니다.\n\n이 정책은 한시적인 것이므로, 출발 전에 중국 주재 한국 대사관이나 중국 외교부 공지를 다시 한 번 확인하는 것이 좋습니다.",
+  "sources": [
+    {
+      "url": "https://www.mofa.go.kr/cn-ko/brd/m_1237/view.do?seq=1348046",
+      "title": "중국, 우리나라 대상 한시적인 일방적 사증 면제 방침 연장 발표(25.11.3.) 관련 유의사항 상세보기|영사소식 | 주중국 대한민국 대사관"
+    },
+    {
+      "url": "https://kr.china-embassy.gov.cn/kor/lsfw/lszj/202612/t20261209_12075687.htm",
+      "title": "중국 일방적 비자 면제 정책 Q&A_中华人民共和国驻大韩民国大使馆"
+    },
+    {
+      "url": "https://busan.china-consulate.gov.cn/kor/lsfw/qianzheng/202511/t20251113_11752112.htm",
+      "title": "사증 면제 정책 연장에 관한 공지 - 비자"
+    },
+    {
+      "url": "https://korean.shanghai.gov.cn/ko-Latest-WhatsNew/20261203/89734c85892a4778a29cf094f63cb88d.html",
+      "title": "일방적 무비자 입국 정책 연장에 관한 통지"
+    },
+    {
+      "url": "https://korean.beijing.gov.cn/latest/news/202612/t20261202_4962376.html",
+      "title": "中 외교부, 49개국에 대한 무비자 정책 2028년 12월 31일까지 연장"
+    },
+    {
+      "url": "https://www.mofa.go.kr/cn-qingdao-ko/brd/m_24477/view.do?seq=1357064",
+      "title": "中, 우리나라 대상 한시적인 일방적 사증 면제 연장 안내 상세보기|일반 공지 | 주칭다오 대한민국 총영사관"
+    },
+    {
+      "url": "https://korea.make2t.kr/china-visa-free-30-day-guide/",
+      "title": "중국 무비자 2028년까지 연장｜30일 계산법·입국 조건·비자 필요한 경우"
+    },
+    {
+      "url": "https://korean.shanghai.gov.cn/ko-Latest-WhatsNew/20250527/8c60fd6a17f14d7fb60fd1f482ebb77a.html",
+      "title": "일방적 비자 면제 정책 관련 Q&A​​"
+    },
+    {
+      "url": "https://kr.trip.com/guide/info/china-visa-free-extension.html",
+      "title": "중국 무비자 연장, 12월 31일 이후 어떻게 되나? 2027년 입국 및 비자 대안 총정리"
+    },
+    {
+      "url": "https://kr.trip.com/guide/visa/visa-free-entry-into-china.html",
+      "title": "중국 무비자 입국 가능한가? 2026년 중국 비자 최신 규정 총정리"
+    }
+  ],
+  "started_at": "2026-12-20T06:40:14.232Z",
+  "finished_at": "2026-12-20T06:40:31.017Z",
+  "latency_s": 10.5,
   "tool_info": {
     "chat_url": null,
-    "dismissed_dialog_before": true
+    "dismissed_dialog_before": true,
+    "screenshots": 3
   },
-  "error": "exception: Page p7 (https://ai4all.kakao.com/chat/01a29204-198a-7500-8387-6b3cb0d3be6f) did not answer Page.captureScreenshot within 15000ms, but it still answers JavaScript (document.readyState is \"complete\"), so no navigation is pending and nothing was stopped. A screenshot waits for the Page to render a fra"
+  "error": null
 }
