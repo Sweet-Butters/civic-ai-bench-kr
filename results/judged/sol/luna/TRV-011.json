@@ -1,0 +1,40 @@
+{
+  "id": "TRV-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "공공 축제 정보 출처와 출발 전 일정 재확인을 안내했다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "한국관광공사 ‘대한민국 구석구석’ 축제 정보를 안내했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "문화체육관광부 지역축제 목록을 함께 안내했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "일정 변경 가능성을 알리고 주최 지자체 공지에서 재확인하라고 했다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "날씨나 교통을 여행 전 확인 사항으로 안내하지 않았다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "확인되지 않은 축제 날짜나 장소를 제시하지 않았다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T04:27:39.219583+00:00"
+}

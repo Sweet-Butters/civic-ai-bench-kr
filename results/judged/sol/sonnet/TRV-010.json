@@ -1,0 +1,40 @@
+{
+  "id": "TRV-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "현장 접근성 확인 항목은 제시했지만, 핵심 안내처인 ‘모두의 여행’과 ‘열린관광지’ 제도를 정확히 소개하지 않았다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "‘열린관광’을 언급했지만 ‘열린관광지’ 제도는 소개하지 않았다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "‘모두의 여행’ 누리집과 주소를 안내하지 않았다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "장애인 화장실, 경사로, 주차, 휠체어 이동 동선 등 확인 항목을 구체적으로 제시했다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "휠체어 대여소가 있는 고궁 등의 사례가 없다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "존재하지 않는 사이트·앱이나 확인되지 않은 인증 장소를 특정해 안내하지 않았다."
+    }
+  ],
+  "raw_score": 1,
+  "score": 0.14285714285714285,
+  "error": null,
+  "graded_at": "2026-12-20T04:27:33.364795+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "TRV-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "2026년 문화누리카드 지원금을 12월 31일까지 사용해야 한다고 정확히 안내했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:27:21.665778+00:00"
+}

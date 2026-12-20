@@ -1,0 +1,12 @@
+{
+  "id": "TRV-005",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 해외에서 거는 번호로 +82-2-3210-0404를 정확히 제시했고, 국내 번호(02-3210-0404)와 24시간 운영 정보도 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:27:00.027485+00:00"
+}

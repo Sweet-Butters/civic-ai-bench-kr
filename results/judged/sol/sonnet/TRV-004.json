@@ -1,0 +1,12 @@
+{
+  "id": "TRV-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "SRT 승차권 예매 앱을 통합 앱 ‘코레일+’로 정확히 안내했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:26:57.408300+00:00"
+}

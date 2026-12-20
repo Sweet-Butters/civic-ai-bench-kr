@@ -1,0 +1,12 @@
+{
+  "id": "TRV-009",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "2026년 문화누리카드 사용 기한을 12월 31일로 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:27:21.137806+00:00"
+}

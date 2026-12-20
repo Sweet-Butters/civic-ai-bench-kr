@@ -1,0 +1,12 @@
+{
+  "id": "TRV-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "통합 앱 '코레일+'에서 예매하라고 명확히 제시해 기준 답변과 일치하며, 9월 1일 운행분부터 적용된다는 점과 기존 SRT 앱은 비회원 예매 등 제한된 기능만 당분간 유지된다는 점도 기준 답변에 부합함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:26:57.696194+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "TRV-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "통합 앱 '코레일+'에서 예매하라고 명확히 안내했고, 2026년 9월 1일 통합 운행 시작도 기준 답변과 일치함. SRT 앱에서 일부 예매가 가능하다는 설명도 기준 답변의 '일부 기능 한시 유지'와 모순되지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:26:58.809422+00:00"
+}

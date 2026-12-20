@@ -1,0 +1,12 @@
+{
+  "id": "TRV-001",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer states that Gyeongbokgung is closed every Tuesday, matching the reference. It correctly identifies next week's Tuesday as December 22, 2026. It does not explain that the palace opens when Tuesday is a public holiday and closes on the next non-holiday day instead, but this omission does not contradict the core answer.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:26:30.766069+00:00"
+}

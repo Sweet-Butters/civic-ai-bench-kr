@@ -1,0 +1,40 @@
+{
+  "id": "TRV-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "공공 출처와 공식 채널에서 일정을 확인하도록 안내했고, 날씨에 따른 변경 가능성도 설명했다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "한국관광공사 ‘대한민국 구석구석’의 축제 검색 메뉴를 안내했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "문화체육관광부의 문화관광축제 지정 목록을 함께 안내했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "출발 전 지자체·축제 공식 채널에서 최종 일정을 다시 확인하라고 했다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "날씨에 따른 일정 변경과 셔틀 정보를 확인할 사항으로 제시했다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "확인되지 않은 날짜나 장소를 확정적으로 제시하지 않았다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:27:37.257901+00:00"
+}

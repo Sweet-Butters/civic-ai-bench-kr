@@ -1,0 +1,12 @@
+{
+  "id": "TRV-012",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer says No: K-ETA is not required for a US passport holder visiting in March 2027 because the temporary exemption runs through December 31, 2027 (Korea time). This matches the reference. It also correctly notes that voluntary application is possible and lets the traveler skip the arrival card.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:27:41.817928+00:00"
+}

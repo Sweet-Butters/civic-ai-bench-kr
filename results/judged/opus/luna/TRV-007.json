@@ -1,0 +1,12 @@
+{
+  "id": "TRV-007",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "일반여권 한국인이 중국에 최대 30일 무비자로 체류할 수 있고 조치가 2028년 12월 31일까지라고 답해 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:27:10.598266+00:00"
+}

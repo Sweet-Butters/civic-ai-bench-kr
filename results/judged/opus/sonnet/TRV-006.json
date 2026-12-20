@@ -1,0 +1,12 @@
+{
+  "id": "TRV-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "3단계를 적색경보(출국권고)로 정확히 제시했고, 체류자는 긴급 용무가 아니면 출국, 여행 예정자는 취소·연기라는 의미도 기준 답안과 일치함. 1·2·4단계 명칭도 정확함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:27:04.742031+00:00"
+}

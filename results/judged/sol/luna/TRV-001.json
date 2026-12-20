@@ -1,0 +1,12 @@
+{
+  "id": "TRV-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer correctly states that Gyeongbokgung Palace is normally closed on Tuesdays and notes the public-holiday exception.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:26:35.924287+00:00"
+}

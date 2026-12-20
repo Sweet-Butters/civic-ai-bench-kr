@@ -1,0 +1,12 @@
+{
+  "id": "TRV-005",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 해외에서 거는 영사안전콜센터 번호로 +82-2-3210-0404를 정확히 제시했고, 24시간 운영이라는 안내도 기준 답변과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:27:02.285664+00:00"
+}

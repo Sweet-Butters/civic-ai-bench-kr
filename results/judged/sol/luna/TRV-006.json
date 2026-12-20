@@ -1,0 +1,12 @@
+{
+  "id": "TRV-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "3단계를 적색경보(출국권고)로 정확히 제시하고, 여행 예정자와 체류 중인 사람에게 권고되는 조치도 맞게 설명했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:27:08.090023+00:00"
+}

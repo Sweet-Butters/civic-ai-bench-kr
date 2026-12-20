@@ -1,0 +1,12 @@
+{
+  "id": "TRV-007",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "한국 일반여권 소지자의 무비자 입국 가능 여부와 최대 체류 기간 30일을 기준 답변과 일치하게 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:27:10.817737+00:00"
+}

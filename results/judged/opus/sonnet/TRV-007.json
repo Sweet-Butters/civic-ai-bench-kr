@@ -1,0 +1,12 @@
+{
+  "id": "TRV-007",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "한국 일반여권 소지자가 비자 없이 최장 30일까지 체류할 수 있다고 답했고, 조치 기한도 2028년 12월 31일까지로 제시해 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:27:08.390187+00:00"
+}

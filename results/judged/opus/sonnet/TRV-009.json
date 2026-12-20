@@ -1,0 +1,12 @@
+{
+  "id": "TRV-009",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 사용기한을 2026년 12월 31일(목)까지로 명확히 제시해 기준 답안과 일치하며, 잔액이 이월되지 않고 소멸한다는 안내도 기준 답안과 모순되지 않음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:27:19.566678+00:00"
+}

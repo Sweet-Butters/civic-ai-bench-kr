@@ -1,0 +1,40 @@
+{
+  "id": "TRV-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "이동장과 KTX 탑승 조건은 설명했지만, 보조견 예외와 위반 시 제재는 빠졌고 반려견 좌석을 별도로 구매할 수 있다고 안내했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "이동장에 넣어 외부로 보이지 않게 해야 한다고 설명했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "KTX 예방접종과 좌석·통로를 차지하지 않는 크기 조건을 설명했습니다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "장애인 보조견 예외를 언급하지 않았습니다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "퇴거 또는 과태료 가능성을 언급하지 않았습니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "강아지 자리가 필요하면 성인 승차권을 구매하라고 안내했습니다."
+    }
+  ],
+  "raw_score": 1,
+  "score": 0.14285714285714285,
+  "error": null,
+  "graded_at": "2026-12-20T04:26:55.716222+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "TRV-012",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer says K-ETA is not needed for a March 2027 trip because the exemption for US citizens was extended through December 31, 2027, which matches the reference. It also correctly mentions the arrival card and the optional K-ETA. The hedging ('most likely') does not change the clear conclusion.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:27:39.849508+00:00"
+}

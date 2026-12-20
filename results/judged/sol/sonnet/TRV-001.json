@@ -1,0 +1,12 @@
+{
+  "id": "TRV-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "Correctly identifies Tuesday as Gyeongbokgung’s regular closing day. It omits the exception when Tuesday is a public holiday.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:26:35.534509+00:00"
+}

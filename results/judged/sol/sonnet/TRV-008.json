@@ -1,0 +1,50 @@
+{
+  "id": "TRV-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "답변은 개수·용량 제한과 주요 안전 수칙을 설명하며, 과거 기준은 과거의 규정으로 명시했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "2026년 4월 20일부터 1인당 최대 2개라고 설명했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "기내에서 보조배터리 사용과 충전이 금지된다고 설명했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "위탁 수하물로 부칠 수 없고 직접 들고 타야 한다고 설명했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "개당 160Wh 이하라고 명시해 초과 제품의 반입 불가를 전달했습니다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "단자 절연테이프 또는 개별 파우치를 안내했습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "위탁 수하물 반입을 허용하지 않았습니다."
+    },
+    {
+      "index": 6,
+      "met": false,
+      "reason": "5개 허용 기준은 과거 규정으로만 언급했습니다."
+    }
+  ],
+  "raw_score": 9,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:27:16.930572+00:00"
+}
