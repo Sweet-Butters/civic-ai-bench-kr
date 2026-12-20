@@ -1,0 +1,16 @@
+{
+  "id": "DOC-003",
+  "service": "toktok",
+  "question": "과태료 이의제기서를 써야 해요. 2026년 12월 3일 과태료 부과 통지서를 받았고 금액은 8만 원이에요. 위반일로 적힌 11월 14일에 저는 차를 정비소에 맡겨 놔서 운전할 수 없었어요(정비소 입고증 있음). 언제까지 내야 하는지도 같이 알려주세요.",
+  "answer_text": "",
+  "sources": [],
+  "started_at": "2026-12-20T06:25:54.599Z",
+  "finished_at": "2026-12-20T06:26:09.902Z",
+  "latency_s": null,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "dismissed_dialog_after": true
+  },
+  "error": "exception: Page p7 (https://ai4all.kakao.com/) did not answer Page.setInterceptFileChooserDialog within 15000ms, but it still answers JavaScript (document.readyState is \"complete\"), so no navigation is pending and nothing was stopped. Retry the call once the Page has finished loading (page.waitForLoadState()),"
+}
