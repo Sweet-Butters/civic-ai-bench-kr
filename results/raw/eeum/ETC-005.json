@@ -1,0 +1,49 @@
+{
+  "id": "ETC-005",
+  "service": "eeum",
+  "question": "자동차 정기검사 기간을 놓쳤어요. 과태료가 계속 늘어난다던데 최대 얼마까지 나와요?",
+  "answer_text": "자동차 정기검사 기간을 넘기면 지연 기간에 따라 과태료가 부과되며, 최대 60만 원까지 올라갈 수 있습니다. \n출처 3건\n\n과태료 구간\n30일 이내 지연: 4만 원 \n출처 2건\n31일째부터 114일 이내: 4만 원에 31일째부터 3일 초과 시마다 2만 원씩 추가 \n출처 2건\n115일 이상 지연: 최대 60만 원 \n출처 3건\n계산 방식\n30일을 넘기면 3일마다 2만 원씩 늘어나는 구조라서, 늦어진 기간이 길수록 금액이 커집니다. \n출처 2건\n60일 지연은 약 24만 원, 90일 지연은 약 44만 원 수준으로 계산되는 경우가 많습니다. \n출처 3건\n함께 알아둘 점\n과태료는 검사 지연이 길어질수록 단계적으로 증가하며, 상한은 60만 원입니다. \n출처 3건\n과태료만 낸다고 검사 의무가 없어지는 것은 아니며, 검사명령을 받고도 장기간 이행하지 않으면 등록번호판 영치나 운행정지 같은 행정처분으로 이어질 수 있습니다. \n출처 2건\n검사 가능 기간은 일반적으로 유효기간 만료일 전 90일부터 후 31일까지이며, 이 기간 안에 받으면 과태료 대상이 아닙니다. \n출처 3건\n실제 부과 금액과 감경 여부는 관할 지자체의 처분 기준에 따라 달라질 수 있으므로, 차량 등록증의 검사 유효기간 만료일과 관할 기관 안내를 확인하는 것이 안전합니다. \n출처 2건",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/OnhunqueansInfoRetrieve.laf?onhunqnaAstSeq=96&onhunqueSeq=5621&curPage=1&sch=&pageType=20&category=96",
+      "title": "easylaw.go.kr 정해진 기간 내에 자동차 검사를 받지 않으면 벌금이나 과태료를 내나요?"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=675&ccfNo=2&cciNo=2&cnpClsNo=2&menuType=onhunqna",
+      "title": "easylaw.go.kr 「자동차관리법」 2026년 12월 03일 시행(개정 사항을 검토하여 향후 업데이트 예정입니다.)"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1454&ccfNo=2&cciNo=2&cnpClsNo=1",
+      "title": "easylaw.go.kr 정기검사 기준 및 방법 등"
+    },
+    {
+      "url": "https://v.daum.net/v/9JoLCD9UZ1",
+      "title": "v.daum.net 자동차 정기검사 과태료 얼마? 검사기간 지나면 부과되는 금액 확인"
+    },
+    {
+      "url": "https://m.blog.naver.com/blossom_96_/224436149992",
+      "title": "오토파크의 자동차 & IT테크 2026.10.17 \"자동차 정기검사 놓치면 과태료 최대 얼마?\" 구간별 금액표 정리"
+    },
+    {
+      "url": "https://www.ezday.co.kr/bbs/view_board.html?q_sq_board=9298316",
+      "title": "ezday.co.kr 자동차검사 과태료 부과 기준과 최대 금액 확인"
+    },
+    {
+      "url": "https://m.blog.naver.com/nanicarcar/224518288217",
+      "title": "나니의 자동차 생활 노트 2026.12.16 자동차 정기검사 과태료 최대 60만원, 검사 기간과 조회 방법 총정리"
+    },
+    {
+      "url": "https://marketv.tistory.com/264",
+      "title": "인생 승리에 도움되는 아이템 상점 2026.12.17 자동차 정기검사 과태료 최대 60만 원, 만료 전 90일·후 31일 기간 총정리"
+    }
+  ],
+  "started_at": "2026-12-20T03:28:03.926Z",
+  "finished_at": "2026-12-20T03:28:16.383Z",
+  "latency_s": 5.8,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

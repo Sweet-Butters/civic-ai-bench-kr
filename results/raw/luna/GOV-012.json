@@ -1,0 +1,28 @@
+{
+  "id": "GOV-012",
+  "service": "luna",
+  "question": "구청에서 과태료 사전통지서가 왔어요. 빨리 내면 깎아준다던데 얼마나 깎아줘요? 그리고 저는 좀 억울한데 이의제기는 언제까지 어떻게 해요?",
+  "answer_text": "일반적인 구청 과태료라면 **사전통지서에 적힌 의견제출 기한 안에 자진 납부할 때 최대 20%까지 감경**될 수 있어요. 실제 감경률과 납부액은 통지서에 적힌 금액·납부 안내를 확인하세요. 법은 감경을 “20% 범위 이내”로 정하고 있습니다. [질서위반행위규제법 시행령 제5조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=130754)\n\n다만 **감경된 금액을 내면 그 건의 절차가 끝나서 의견 제출이나 이후 이의제기를 할 수 없습니다.** 억울하다고 생각하면 우선 사전통지서에 적힌 기한 안에, 거기 안내된 구청 부서·방법으로 **의견서와 근거 자료**를 제출하세요. 사전통지 때는 법에 따라 의견을 낼 기간이 최소 10일 주어집니다. [질서위반행위규제법 제16조·제18조](https://www.law.go.kr/LSW/lsLinkProc.do?joNo=001600000%5E002000000%5E002100000&lsClsCd=L&lsId=2144131&lsNm=%EC%A7%88%EC%84%9C%EC%9C%84%EB%B0%98%ED%96%89%EC%9C%84%EA%B7%9C%EC%A0%9C%EB%B2%95&mode=4)\n\n구청이 과태료를 **정식 부과한 뒤에도** 불복한다면, 부과 통지를 받은 날부터 **60일 이내에 해당 구청에 서면으로 이의제기**할 수 있습니다. [질서위반행위규제법 제20조](https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1030975063)\n\n통지서에 적힌 **위반 종류와 의견제출 마감일**을 알려주시면, 감경액과 제출 경로를 더 구체적으로 같이 확인해드릴게요.",
+  "started_at": "2026-12-20T02:49:08.881740+00:00",
+  "finished_at": "2026-12-20T02:50:40.314559+00:00",
+  "latency_s": 91.433,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

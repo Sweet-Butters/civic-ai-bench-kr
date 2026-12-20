@@ -1,0 +1,12 @@
+{
+  "id": "LIF-011",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer names 1345, the Korea Immigration Contact Center, as the main English-capable number for visa and stay questions, which matches the reference and an accepted variant. It correctly describes 1330 and 120 as tourist and Seoul daily-life lines, not as the immigration line. Two secondary details are flawed: the overseas number is given as +82-1345 instead of +82-2-1345, and the hours are only 'weekdays during office hours' instead of 09:00–22:00. Neither changes the core answer.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:58:07.894121+00:00"
+}

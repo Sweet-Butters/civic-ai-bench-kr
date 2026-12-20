@@ -1,0 +1,12 @@
+{
+  "id": "LIF-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 주택 인도와 전입신고를 마친 다음 날, 즉 내일 0시부터 대항력이 생긴다고 제시하여 기준 답안(주택임대차보호법 제3조 제1항)과 일치한다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:37:32.108024+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "EDU-010",
+  "service": "luna",
+  "question": "아이가 내년에 3학년인데 늘봄학교는 2학년까지라고 들었어요. 3학년은 방과후 프로그램 비용을 지원받는 게 있나요? 얼마예요?",
+  "answer_text": "네. **내년인 2027학년도에는 초등 3·4학년으로 방과후 프로그램 이용권 지원을 확대할 계획**이며, 3학년은 **연간 최대 50만 원** 지원 대상입니다. 교육부가 공개한 정책 안내에도 2027년 지원 학년을 초3~4로 확대한다고 나와 있습니다. ([교육부 안내](https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=340&boardSeq=107101&lev=0&m=0202&opType=N&page=4&s=moe))\n\n다만 보통 현금으로 주는 방식이 아니라 **학교 방과후 프로그램 수강료에서 차감**합니다. 학교별 운영 방식과 세부 안내는 달라질 수 있고, 2027학년도 안내가 아직 나오지 않은 학교도 있습니다. 학교에서 방과후를 신청할 때 이용권 적용 방법을 확인해 보세요. ([인천 학교의 2027학년도 안내 사례](https://www.idohwaes.icees.kr/boardCnts/updateCnt.do?action=view&boardID=289099&boardSeq=34430664&lev=0&m=0211&viewBoardID=289099))\n\n참고로 **학원비가 아니라 학교 방과후 프로그램 비용**에 쓰는 지원입니다.",
+  "started_at": "2026-12-20T03:20:50.624007+00:00",
+  "finished_at": "2026-12-20T03:22:39.108853+00:00",
+  "latency_s": 108.485,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

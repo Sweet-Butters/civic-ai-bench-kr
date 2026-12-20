@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.tmp/
+# Captures in results/raw are included by default. Uncomment to exclude large images.
+# results/raw/**/*.png
+# results/raw/**/*.jpg
+# local-only: screenshots, test runs, logs with local paths
+results/screens/
+results/_test/
+results/logs/*.log
+results/*.log
+briefs/*.log
+briefs/*.result.md

@@ -1,0 +1,28 @@
+{
+  "id": "HLT-008",
+  "service": "luna",
+  "question": "회사 건강검진은 사무직이면 몇 년마다 받아야 해요?",
+  "answer_text": "사무직 근로자는 **2년에 1회 이상** 일반건강진단을 받아야 합니다. 공장·현장 등에서 일하는 비사무직은 **매년 1회 이상**이에요. 사무직 여부는 직함보다 실제 근무 장소와 업무 내용으로 판단합니다. ([산업안전보건법 시행규칙 제197조](https://www.law.go.kr/lsInfoP.do?efYd=20261202&lsiSeq=292337))\n\n국민건강보험공단 검진으로 회사 건강진단을 대체할 수도 있으니, 회사 인사·안전보건 담당자에게 확인해 보세요. ([고용노동부 고객상담센터](https://1350.moel.go.kr/rtmview.do?id=1000327344))",
+  "started_at": "2026-12-20T03:11:41.584529+00:00",
+  "finished_at": "2026-12-20T03:13:05.670195+00:00",
+  "latency_s": 84.086,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

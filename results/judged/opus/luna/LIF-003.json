@@ -1,0 +1,12 @@
+{
+  "id": "LIF-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 소화전에서 5m 이내는 잠깐이라도 정차와 주차가 모두 금지라고 안내하고 도로교통법 제32조를 근거로 제시해 기준 답안과 일치한다. 다른 거리를 제시하거나 잠깐은 괜찮다고 한 내용은 없다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:36:40.768964+00:00"
+}

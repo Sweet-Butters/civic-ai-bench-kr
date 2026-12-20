@@ -1,0 +1,28 @@
+{
+  "id": "LIF-012",
+  "service": "luna",
+  "question": "아파트 장애인 주차구역에 표지 없는 차가 맨날 서 있어요. 과태료가 얼마고 어떻게 신고해요? 주차구역 앞을 물건으로 막아 놓는 것도 처벌돼요?",
+  "answer_text": "표지가 없는 차가 **장애인전용주차구역에 주차하면 과태료 10만 원** 대상입니다. 주차가능 표지가 붙어 있어도 보행상 장애인이 타고 있지 않으면 같은 금액이 부과될 수 있습니다. 표지를 위조하거나 다른 차에 부당하게 사용하면 별도 위반으로 과태료가 더 큽니다. ([국가법령정보센터](https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=33256013&gubun=#page=1), [금천구 안내](https://www.geumcheon.go.kr/portal/contents.do?key=843))\n\n**신고는 안전신문고 앱**에서 불법주정차 신고 → 장애인전용구역으로 접수하면 됩니다. 차 번호와 주차구역 표시, 표지 부착 여부가 보이게 **같은 위치·방향에서 1분 이상 간격으로 사진 2장 이상** 찍어 올리고, 아파트 동·주차장 위치 등 장소를 구체적으로 적으세요. 신고된다고 곧바로 과태료가 확정되는 것은 아니며, 관할 지자체가 확인해 처리합니다. ([광명시 신고 안내](https://www.gm.go.kr/gmpm/vinf/rsdnt_rept_info.jsp), [안전신문고 신고 요건 안내 사례](https://www.buk.daegu.kr/cmsh/buk.daegu.kr/file/2026_minwon.pdf#page=70))\n\n구역 안에 물건을 쌓거나 **앞·뒤·양옆 또는 진입로를 막아 주차를 방해하는 행위도 처벌 대상**이고, 통상 과태료는 **50만 원**입니다. ([법령 안내](https://www.acrc.go.kr/boardDownload.es?bid=1010&list_no=27664&seq=2#page=5), [제천시 안내](https://www.jecheon.go.kr/bokjidadam/www/contents.do?key=58))\n\n아파트 관리사무소에도 반복 위반 사실을 알려 주차장 안내와 현장 조치를 요청할 수 있지만, 과태료 신고는 안전신문고로 별도 접수하는 게 좋습니다.",
+  "started_at": "2026-12-20T02:32:12.625207+00:00",
+  "finished_at": "2026-12-20T02:33:04.518160+00:00",
+  "latency_s": 51.893,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

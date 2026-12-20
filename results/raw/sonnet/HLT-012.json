@@ -1,0 +1,26 @@
+{
+  "id": "HLT-012",
+  "service": "sonnet",
+  "question": "임신 초기인데 독감 주사 무료로 맞을 수 있어요? 언제까지 맞으면 돼요?",
+  "answer_text": "네, 무료로 맞을 수 있어요. 임신 주수와 상관없이 임신부는 독감 국가예방접종 무료 대상입니다. 임신 초기도 포함돼요.\n\n**접종 기간**\n- 2026~2027 절기는 2026년 9월 21일부터 2027년 4월 30일까지예요.\n- 오늘이 12월 20일이니 아직 기간 안입니다. 늦기 전에 맞으시길 권해요.\n- 독감은 보통 접종 후 2주쯤 지나야 항체가 생겨요. 한겨울 유행기에 들어섰으니 가능하면 빨리 맞는 편이 좋아요.\n\n**접종 방법**\n- 주소지와 상관없이 전국 보건소나 지정 위탁의료기관에서 맞을 수 있어요.\n- 임신을 확인할 수 있는 서류를 가져가세요. 산모수첩이나 임신확인서면 됩니다.\n- 백신은 불활성화 3가 백신 1회(0.5㎖)이고, 지난해 접종 여부와 상관없이 매년 1회 맞아요.\n- 병원마다 백신 재고가 달라서, 가기 전에 전화로 접종 가능 여부를 확인하세요. 9월에 백신 수급 우려 보도가 있었어요.\n\n**참고**\n- 불활성화 백신은 임신 중 어느 시기에나 접종할 수 있다고 안내돼 있어요. 다만 지금 아프거나 열이 있으면 접종 전에 산부인과 주치의와 상의해 보세요.\n\n출처:\n- [질병관리청 인플루엔자 국가예방접종](https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=134&menuLv=1)\n- [정책브리핑](https://www.korea.kr/news/policyNewsView.do?newsId=148972850)\n- [서울시 보도자료](https://mediahub.seoul.go.kr/archives/2019389)",
+  "started_at": "2026-12-20T03:13:59.629106+00:00",
+  "finished_at": "2026-12-20T03:15:45.893293+00:00",
+  "latency_s": 106.264,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

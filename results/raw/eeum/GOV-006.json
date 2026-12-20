@@ -1,0 +1,53 @@
+{
+  "id": "GOV-006",
+  "service": "eeum",
+  "question": "아빠가 타시던 차를 저한테 그냥 주신대요(증여). 명의 이전등록은 며칠 안에 해야 돼요?",
+  "answer_text": "증여로 차량을 받으셨다면 증여를 받은 날부터 20일 이내에 이전등록을 신청해야 합니다. \n출처 2건\n\n신청 기한\n증여: 받은 날부터 20일 이내 \n출처 3건\n매매는 15일, 상속은 상속개시일이 속한 달의 말일부터 6개월 이내로 사유가 다르면 기한도 달라집니다. \n출처 3건\n꼭 함께 확인할 점\n이전등록은 등록해야 소유권 이전 효력이 생기며, 계약이나 차량 인도만으로 명의가 바뀌지 않습니다. \n출처 2건\n신청 전에 양수인 본인 명의의 의무보험 가입이 확인되어야 접수가 됩니다. \n출처 3건\n가족 간 무상 이전이라도 취득세는 원칙적으로 발생하며, 비영업용 승용차는 과세표준의 7%, 경차는 4%가 표준세율입니다. \n출처 3건\n기한을 넘기면 지연 일수에 따라 범칙금이 최대 50만 원까지 늘어날 수 있습니다. \n출처 3건\n신청 방법\n관할 시·군·구청 차량등록사업소 방문 또는 공동인증서 등으로 자동차365에서 온라인 신청이 가능합니다. \n출처 3건\n증여는 일반 개인 간 매매와 신청 조건이 다를 수 있어, 온라인 가능 여부는 접수 전 관할 등록관청에 확인하는 것이 안전합니다. \n출처 3건",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=675&ccfNo=1&cciNo=2&cnpClsNo=3",
+      "title": "easylaw.go.kr 자동차를 이전 받았어요."
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=675&ccfNo=1&cciNo=2&cnpClsNo=3&menuType=cnpcls",
+      "title": "easylaw.go.kr 자동차를 이전 받았어요."
+    },
+    {
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494607",
+      "title": "specialtimes.co.kr 2026.12.05 자동차 이전등록 신청서 작성법…명의 변경에 필요한 서류와 절차 < 경제 < 종합뉴스 < 기사본문 - 스페셜타임스"
+    },
+    {
+      "url": "https://miscellaneousstory.com/466",
+      "title": "잡학 스토리 2026.12.18 자동차 명의이전 방법, 가족 간 증여라도 취득세는 그대로예요"
+    },
+    {
+      "url": "https://opes.co.kr/car-ownership-transfer-cost/",
+      "title": "opes.co.kr 2026.12.15 자동차 명의이전 방법과 비용, 필요서류부터 취득세까지 총정리"
+    },
+    {
+      "url": "https://car.trendpapago.com/post/1162/",
+      "title": "car.trendpapago.com 자동차 명의이전 서류 준비물부터 취득세 비용까지 꼼꼼하게 확인하는 방법"
+    },
+    {
+      "url": "https://parkdaeri.com/%ec%9e%90%eb%8f%99%ec%b0%a8-%eb%aa%85%ec%9d%98%ec%9d%b4%ec%a0%84-%eb%b0%a9%eb%b2%95-%ec%9d%b8%ed%84%b0%eb%84%b7-%ec%8b%a0%ec%b2%ad%eb%b6%80%ed%84%b0-%ed%95%84%ec%9a%94%ec%84%9c%eb%a5%98-%eb%b0%8f/",
+      "title": "parkdaeri.com 자동차 명의이전 방법 인터넷 신청부터 필요서류 및 이전등록 비용까지"
+    },
+    {
+      "url": "https://helpcheck.kr/car-ownership-transfer-cost/",
+      "title": "helpcheck.kr 자동차 명의이전 비용: 취득세 7%·인지세·증지·공채 계산 - 드라이브 체크"
+    },
+    {
+      "url": "https://daochenwuliu.com/used-car-ownership-transfer-registration/",
+      "title": "daochenwuliu.com 자동차 이전등록 15일 기한과 취득세 7% 계산, 범칙금 예외 기준"
+    }
+  ],
+  "started_at": "2026-12-20T03:41:51.739Z",
+  "finished_at": "2026-12-20T03:42:05.390Z",
+  "latency_s": 6.6,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

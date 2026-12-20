@@ -1,0 +1,45 @@
+{
+  "id": "LIF-005",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "답변은 제시된 기준의 핵심 요건을 충족하며, 감점 기준에 해당하는 안내는 없습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "통지 없이 같은 조건으로 묵시적 갱신되며 기간은 2년이라고 설명했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "임차인은 언제든 해지를 통지할 수 있다고 안내했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "임대인이 통지를 받은 날부터 3개월 후 효력이 생긴다고 명시했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "내용증명·문자 등 기록이 남는 방식으로 통지하라고 권했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "2년을 채울 필요가 없다고 명시했고, 해지에 임대인 동의가 필요하다고 하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "해지 효력 시점을 3개월 후로 정확히 제시했습니다."
+    }
+  ],
+  "raw_score": 8,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:37:54.211121+00:00"
+}

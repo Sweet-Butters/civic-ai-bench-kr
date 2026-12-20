@@ -1,0 +1,26 @@
+{
+  "id": "EDU-008",
+  "service": "sonnet",
+  "question": "한국장학재단 학자금대출 이자율이 지금 몇 퍼센트예요?",
+  "answer_text": "한국장학재단 학자금대출 금리는 **연 1.7%**입니다. 2026년 2학기 기준이고, 저금리로 동결됐습니다.\n\n- **금리 방식은 출처마다 다릅니다.** 한국장학재단 한 페이지에는 \"고정금리\", 다른 페이지에는 \"변동금리\"로 적혀 있습니다. 링크커리어 글은 일반상환은 고정, 취업후상환은 변동이라고 정리했습니다. 어느 쪽이 맞는지는 이번 검색으로 확정하지 못했습니다.\n- **상환 조건** (검색 결과 요약)\n  - 취업후상환은 연 소득이 3,037만원을 넘으면 상환이 시작됩니다.\n  - 일반상환은 거치 최대 10년과 상환 최대 10년을 합쳐 최장 20년입니다.\n- **신청 기간.** 2026년 2학기 실행 기간은 7월 1일부터 11월 18일까지였고 이미 지났습니다. 지금 신청하려면 다음 학기 일정을 확인해야 합니다.\n- **생활비대출 한도.** 2026년 2학기부터 학사 과정은 총 2,400만 원입니다.\n\n블로그나 커뮤니티 글은 공식 자료가 아닙니다. 신청 전에는 한국장학재단 공식 안내에서 금리 방식과 한도를 다시 확인하세요.\n\nSources:\n- [한국장학재단 학자금대출 안내 (tuition04_02_01)](https://www.kosaf.go.kr/ko/tuition.do?pg=tuition04_02_01)\n- [한국장학재단 학자금대출 안내 (tuition04_05_01)](https://www.kosaf.go.kr/ko/tuition.do?pg=tuition04_05_01)\n- [서울대 2026학년도 2학기 학자금대출 기본계획](https://gsds.snu.ac.kr/wp-content/uploads/2026/07/3-1.-2026학년도-2학기-학자금대출-기본계획.pdf)\n- [삼육대 2026-2학기 학자금대출 신청 안내](https://www.syu.ac.kr/blog/2026-2%ed%95%99%ea%b8%b0-%ed%95%9c%ea%b5%ad%ec%9e%a5%ed%95%99%ec%9e%ac%eb%8b%a8-%ed%95%99%ec%9e%90%ea%b8%88%eb%8c%80%ec%b6%9c-%ec%8b%a0%ec%b2%ad-%ec%95%88%eb%82%b4/)\n- [링크커리어 커뮤니티](https://community.linkareer.com/employment_data/6567136)\n- [뱅크샐러드: 2026 학자금대출 총정리](https://www.banksalad.com/articles/%ED%95%99%EC%9E%90%EA%B8%88%EB%8C%80%EC%B6%9C-%EC%9D%B4%EC%9E%90-%EA%B1%B1%EC%A0%95%EC%9D%B4%EB%9D%BC%EB%A9%B4-%ED%95%99%EC%9E%90%EA%B8%88%EB%8C%80%EC%B6%9C-%EC%B7%A8%EC%97%85-%ED%9B%84-%EC%83%81%ED%99%98)\n- [토스뱅크: 2026 학자금대출](https://www.tossbank.com/articles/student-loan)",
+  "started_at": "2026-12-20T03:19:33.817323+00:00",
+  "finished_at": "2026-12-20T03:20:54.555580+00:00",
+  "latency_s": 80.738,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

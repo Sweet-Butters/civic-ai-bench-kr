@@ -1,0 +1,26 @@
+{
+  "id": "GOV-008",
+  "service": "sonnet",
+  "question": "My visa (stay period) ends in about two months. How do I extend it in Korea, when should I apply, and how much does it cost? Who can I call if I'm not sure which documents I need?",
+  "answer_text": "The details below come from my own knowledge. I didn't check live sources, so confirm the fee and rules on HiKorea before you go. Your visa type changes the required documents.\n\n**How to extend (연장 / extension of sojourn period)**\n1. Apply in person at the immigration office or branch that covers your address. Some visa types let a school or employer apply for you.\n2. Book a visit slot on HiKorea (www.hikorea.go.kr). Most offices require a reservation, and slots fill up.\n3. Bring your passport, your alien registration card (ARC), the application form (통합신청서, available on HiKorea), proof of address, the fee, and visa-specific documents:\n   - **D-2/D-4 (student):** enrollment certificate, transcript or attendance record, and proof of funds.\n   - **E-series (work):** employment contract, employer's business registration, and tax documents.\n   - **F-6 (marriage):** documents from your spouse and proof of living together.\n   - **B-2/C-3 (tourist or short-term):** extensions are only granted for limited reasons, such as illness or a flight problem. Don't count on one.\n\n**When to apply**\n- You can apply from **4 months before** your expiry date up to the **expiry date itself**.\n- With about 2 months left, you're already inside the window, so book now.\n- Never let the stay lapse. Overstaying can bring fines, a deportation order and an entry ban.\n- Processing can take a few days to a few weeks. You may receive a receipt that keeps you legal while the application is pending.\n\n**Cost**\n- The standard extension fee is **60,000 KRW**, paid as a revenue stamp or by card at the office.\n- If a new ARC is needed, reissuing it costs about **35,000 KRW**.\n- Fees change from time to time, so check the current amount on HiKorea.\n\n**Who to call**\n- **1345 Immigration Contact Center.** Dial 1345 within Korea. It's multilingual (English and other languages) and runs on weekdays during office hours. They can tell you which documents your specific visa needs.\n- **HiKorea.** Look up your visa type's required documents and book your visit there.\n- **Your school's international office or your employer's HR.** They often handle extensions or know the exact paperwork.\n\nIf you tell me your visa type (for example D-2, E-2 or F-6) and your city, I can list the exact documents and name the nearest immigration office.",
+  "started_at": "2026-12-20T02:45:05.432069+00:00",
+  "finished_at": "2026-12-20T02:46:31.089867+00:00",
+  "latency_s": 85.658,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

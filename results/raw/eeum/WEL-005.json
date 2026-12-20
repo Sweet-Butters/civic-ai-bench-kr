@@ -1,0 +1,49 @@
+{
+  "id": "WEL-005",
+  "service": "eeum",
+  "question": "4인 가족이면 2026년에 소득이 얼마 이하여야 기초생활수급 생계급여 받을 수 있어요?",
+  "answer_text": "2026년 4인 가구는 소득인정액이 월 2,078,316원 이하여야 생계급여 대상이 됩니다. \n출처 3건\n\n생계급여 선정기준은 기준 중위소득의 32%입니다. \n출처 3건\n2026년 4인 가구 기준 중위소득은 월 6,494,738원입니다. \n출처 3건\n여기서 말하는 소득은 월급만이 아니라 소득인정액입니다. 소득평가액과 재산의 소득환산액을 합산해 계산합니다. \n출처 3건\n실제 지급액은 선정기준액에서 소득인정액을 뺀 금액이라, 소득이 적을수록 더 많이 받습니다. \n출처 3건\n\n확인된 정보로는, 월급이 비슷해도 가구원 수와 재산·금융재산·자동차 등에 따라 소득인정액이 달라질 수 있어, 정확한 판정은 주소지 읍·면·동 행정복지센터나 복지로 모의계산으로 확인하는 것이 좋습니다. \n출처 3건\n\n관련 이미지\nCBC뉴스 · 2026년 생계·주거급여 얼마까지 받을 수 있나…의료급여 부양비 폐지도 주목",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=3&cciNo=1&cnpClsNo=2",
+      "title": "easylaw.go.kr 국민기초생활보장"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1533&ccfNo=2&cciNo=2&cnpClsNo=2&menuType=onhunqna",
+      "title": "easylaw.go.kr 확장/축소 닫기 열기 기초생활보장"
+    },
+    {
+      "url": "https://cp.news.search.daum.net/p/185734182",
+      "title": "CBC뉴스 2026.12.17 2026년 생계·주거급여 얼마까지 받을 수 있나…의료급여 부양비 폐지도 주목"
+    },
+    {
+      "url": "https://www.mimint.co.kr/bbs/view/news/S1N12/5729010",
+      "title": "mimint.co.kr 기초생활보장 생계급여… 2026년 기준 중위소득 32% 이하 가구 지급"
+    },
+    {
+      "url": "https://www.hosu-news.com/news/articleView.html?idxno=176166",
+      "title": "hosu-news.com 기초생활수급자 생계급여 지원 자격…2026년 기준 중위소득 32% 이하"
+    },
+    {
+      "url": "https://v.daum.net/v/20261216142804145?f=o",
+      "title": "bnt뉴스 2026.12.16 2027년 생계급여 조건부? 신청 방법·소득 금액은"
+    },
+    {
+      "url": "https://blog-azxki2020.tistory.com/363",
+      "title": "하루집사의 정보마당 2026.12.17 2026 기초생활수급자 생계급여 1인 82만·4인 207만 원, 중위소득 기준과 에너지바우처 70만 원"
+    },
+    {
+      "url": "https://90kim-travel.tistory.com/259",
+      "title": "방금전 2026.12.12 2026년 기초생활수급 생계급여 조건…4인 207만 8,316원, 중위소득 32%와 부양의무자 기준"
+    }
+  ],
+  "started_at": "2026-12-20T03:59:10.526Z",
+  "finished_at": "2026-12-20T03:59:23.297Z",
+  "latency_s": 6.4,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

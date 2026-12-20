@@ -1,0 +1,12 @@
+{
+  "id": "LIF-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer says to report the new address within 15 days of moving in, which matches the reference. It also names the community service center or immigration office and tells the user to bring the Residence Card. The 14-day note is limited to F-4 holders with a registered domestic residence, a separate rule, so it does not contradict the 15-day answer for a registered foreigner.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:40:09.749627+00:00"
+}

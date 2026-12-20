@@ -1,0 +1,29 @@
+{
+  "id": "ETC-006",
+  "service": "adot",
+  "question": "제가 올해 일흔여섯인데 운전면허 갱신을 몇 년마다 해야 돼요?",
+  "answer_text": "올해 만 76세이시면 75세 이상이라 갱신 주기가 3년이에요.\n갱신하실 때 치매 선별검사(인지능력 검사) 와 교통안전교육이 필수라서, 검사 결과지(1년 이내 발급)와 교육 이수 확인이 없으면 접수 자체가 안 돼요.\n또 2026년부터는 갱신 기간이 생일 전후 6개월(총 1년) 로 바뀌어서, 생일 전후로 여유 있게 방문하시면 돼요.\n\n가까운 치매안심센터나 지정 병의원에서 검사 먼저 받으시고, 교육 이수까지 마친 뒤 면허시험장에 갱신 신청하시면 됩니다.\n혹시 검사나 교육 예약하실 때 궁금한 점 있으면 알려 주세요.",
+  "sources": [
+    {
+      "title": "고령 운전자 갱신, 75세 이상은 치매검사 필수인가요? - 네이버 지식iN",
+      "url": "https://m.kin.naver.com/qna/dirs/8110302/docs/491465871"
+    },
+    {
+      "title": "부모님이 만 75세를 넘기셨다면, 다음 면허 갱신 땐 교육부터 받아야 한다는 거 알고 계셨나요? 3년마다 갱신, 교육 2시간 이수가 먼저예요. 👇 첫 댓글에서 확인하세요",
+      "url": "https://www.threads.com/@pangjumoney/post/Dfe3jnQG3sf/%EB%B6%80%EB%AA%A8%EB%8B%98%EC%9D%B4-%EB%A7%8C-75%EC%84%B8%EB%A5%BC-%EB%84%98%EA%B8%B0%EC%85%A8%EB%8B%A4%EB%A9%B4-%EB%8B%A4%EC%9D%8C-%EB%A9%B4%ED%97%88-%EA%B0%B1%EC%8B%A0-%EB%95%90-%EA%B5%90%EC%9C%A1%EB%B6%80%ED%84%B0-%EB%B0%9B%EC%95%84%EC%95%BC-%ED%95%9C%EB%8B%A4%EB%8A%94-%EA%B1%B0-%EC%95%8C%EA%B3%A0-%EA%B3%84%EC%85%A8%EB%82%98%EC%9A%94-3%EB%85%84%EB%A7%88%EB%8B%A4-%EA%B0%B1%EC%8B%A0-%EA%B5%90%EC%9C%A1-2%EC%8B%9C%EA%B0%84-%EC%9D%B4%EC%88%98%EA%B0%80-%EB%A8%BC%EC%A0%80%EC%98%88%EC%9A%94-%EC%B2%AB-%EB%8C%93%EA%B8%80/"
+    },
+    {
+      "title": "고령 운전자 면허갱신 안내 75세 이상 고령 운전자는 운전면허 갱신 전 치매선별검사와 교통 ...",
+      "url": "https://www.instagram.com/p/DWVvBmbEp4t/"
+    }
+  ],
+  "started_at": "2026-12-20T03:29:11.626Z",
+  "finished_at": "2026-12-20T03:29:37.879Z",
+  "latency_s": 20.1,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 1
+  },
+  "error": null
+}

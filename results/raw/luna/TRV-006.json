@@ -1,0 +1,28 @@
+{
+  "id": "TRV-006",
+  "service": "luna",
+  "question": "외교부 여행경보에서 3단계는 이름이 뭐고 무슨 뜻이에요?",
+  "answer_text": "외교부 여행경보 **3단계는 ‘출국권고’(적색경보)**입니다.\n\n- **여행 예정자:** 여행을 취소하거나 연기하세요.\n- **이미 체류 중인 경우:** 긴요한 용무가 아니라면 출국을 권고합니다.\n\n지역별 경보는 바뀔 수 있으니 여행 전 외교부 [해외안전여행 여행경보 안내](https://0404.go.kr/travelAlert/apntStatus/stepTravelAlert)에서 확인하세요. ([외교부](https://0404.go.kr/travelAlert/apntStatus/stepTravelAlert?index=2))",
+  "started_at": "2026-12-20T03:26:39.087471+00:00",
+  "finished_at": "2026-12-20T03:27:47.783849+00:00",
+  "latency_s": 68.696,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

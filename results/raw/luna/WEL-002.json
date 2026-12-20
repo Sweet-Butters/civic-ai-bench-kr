@@ -1,0 +1,28 @@
+{
+  "id": "WEL-002",
+  "service": "luna",
+  "question": "우리 부부 둘 다 기초연금 받으면 한 달에 최대 얼마까지 나와? 2026년 기준으로",
+  "answer_text": "2026년에는 **부부 두 분 모두 기초연금을 받고 감액 사유가 없다면, 합산 최대 월 559,520원**입니다.\n\n1인 기준액은 월 349,700원이고, 부부가 모두 받으면 각각 20% 감액되어 **1인당 279,760원**씩 받습니다. 실제 지급액은 소득인정액이나 국민연금 수령액 등에 따라 더 줄 수 있어요. [2026년 기초연금 고시](https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000271174)",
+  "started_at": "2026-12-20T03:01:15.494718+00:00",
+  "finished_at": "2026-12-20T03:03:00.394013+00:00",
+  "latency_s": 104.899,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

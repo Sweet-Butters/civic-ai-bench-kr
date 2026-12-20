@@ -1,0 +1,28 @@
+{
+  "id": "TRV-009",
+  "service": "luna",
+  "question": "올해 받은 문화누리카드에 돈이 좀 남았는데 언제까지 써야 해요?",
+  "answer_text": "올해(2026년) 받은 문화누리카드 지원금은 **12월 31일(목) 밤 11시 59분까지** 사용하셔야 해요. 남은 금액은 다음 해로 이월되지 않고 자동 반납됩니다. [문화누리카드 공식 안내](https://www.mnuri.kr/useOfCard/useInfo.do)",
+  "started_at": "2026-12-20T03:28:25.049332+00:00",
+  "finished_at": "2026-12-20T03:29:41.822730+00:00",
+  "latency_s": 76.773,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

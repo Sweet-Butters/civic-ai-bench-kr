@@ -1,0 +1,16 @@
+{
+  "id": "ETC-012",
+  "service": "toktok",
+  "question": "I got a call from someone who said they were the police, and I transferred money to a 'safe account'. I think it was a scam. What should I do right now?",
+  "answer_text": "I’m really sorry you’ve had to go through this. If you believe you were scammed, the most important thing is to act quickly:\n\nStop any further contact. Don’t answer future calls or messages from the person who contacted you.\n\nContact the bank or payment service you used.\n\nIf the money was sent by bank transfer, phone your bank’s customer‑service line right away and tell them it was a fraudulent transaction.\nIf you used a service such as a mobile payment app, contact that service’s support team immediately and ask them to freeze or reverse the payment, if possible.\n\nReport the incident to the police.\n\nIn Korea, you can call 112 (or go to your local police station).\nIf you’re outside Korea, call the non‑emergency number for your local police department and report the scam.\n\nFile a report with the financial regulator or consumer‑protection agency.\n\nIn Korea, you can also report to the Financial Supervisory Service or the Korea Consumer Agency.\nIn other countries, use the equivalent consumer‑protection or anti‑fraud organization.\n\nPreserve any evidence.\n\nSave the call logs, text messages, screenshots, or any emails you received from the scammer.\nNote the date, time, amount, and the account number you sent money to.\n\nBe cautious with your personal information.\n\nIf you shared passwords, ID numbers, or other sensitive data during the call, consider changing those passwords and monitoring the relevant accounts for unusual activity.\n\nConsider a fraud alert or credit freeze if you think your identity may have been compromised.\n\nWhile the money may be hard to recover once it’s been sent, reporting it right away gives the authorities and your financial institution the best chance to help you and to prevent the scammers from using the same method on others. If you need help finding the phone number for your bank’s fraud department, let me know which bank you used and I can guide you on how to locate it.",
+  "sources": [],
+  "started_at": "2026-12-20T04:02:23.230Z",
+  "finished_at": "2026-12-20T04:02:35.160Z",
+  "latency_s": 5.1,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 10
+  },
+  "error": null
+}

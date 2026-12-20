@@ -1,0 +1,28 @@
+{
+  "id": "LIF-007",
+  "service": "luna",
+  "question": "전세 2년 끝나서 계약갱신요구권 쓰려고 하는데, 집주인이 보증금을 최대 얼마까지 올릴 수 있어요?",
+  "answer_text": "계약갱신요구권을 행사해 갱신하는 경우, **집주인이 올릴 수 있는 보증금의 법정 상한은 기존 보증금의 5%**입니다. 다만 지자체 조례가 더 낮은 상한을 정했다면 그 기준이 적용됩니다. [주택임대차보호법 제7조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=900649930)\n\n예를 들어 현재 보증금이 **3억 원**이면 5%는 **1,500만 원**이므로, 법정 상한 기준으로는 최대 **3억 1,500만 원**입니다. 5%는 자동으로 올려줘야 하는 비율이 아니라 **증액 상한**이고, 집주인이 그만큼 올리려면 법에서 정한 증액 사유가 있어야 합니다. 갱신요구권 행사 때도 이 상한이 적용됩니다.\n\n또한 계약이나 보증금을 올린 뒤 **1년 안에는 다시 증액을 청구할 수 없습니다**. [주택임대차보호법 제7조 및 시행령 제8조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1034465393)",
+  "started_at": "2026-12-20T02:30:00.432634+00:00",
+  "finished_at": "2026-12-20T02:31:17.749906+00:00",
+  "latency_s": 77.317,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

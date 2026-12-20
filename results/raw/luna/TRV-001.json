@@ -1,0 +1,28 @@
+{
+  "id": "TRV-001",
+  "service": "luna",
+  "question": "I'm planning to visit Gyeongbokgung Palace next week. Is it closed on any day of the week?",
+  "answer_text": "Yes. Gyeongbokgung Palace is normally closed every **Tuesday**. If a Tuesday is a public holiday, the closure may shift to the next non-holiday business day, so check the official [Royal Palaces and Tombs Center](https://royal.khs.go.kr/ENG/contents/E702000000.do) for your specific date.",
+  "started_at": "2026-12-20T03:23:12.178733+00:00",
+  "finished_at": "2026-12-20T03:24:33.789419+00:00",
+  "latency_s": 81.611,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

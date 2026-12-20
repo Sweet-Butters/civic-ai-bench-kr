@@ -1,0 +1,28 @@
+{
+  "id": "WEL-008",
+  "service": "luna",
+  "question": "첫만남이용권 둘째 낳으면 얼마 받아요?",
+  "answer_text": "둘째 아이부터 **첫만남이용권 300만 원**을 받아요. 국민행복카드 포인트로 지급되고, 출생일(주민등록일)부터 **2년 안에** 사용하면 됩니다. [보건복지부 안내](https://www.mohw.go.kr/menu.es?mid=a10711020100)",
+  "started_at": "2026-12-20T03:05:21.482939+00:00",
+  "finished_at": "2026-12-20T03:06:00.587594+00:00",
+  "latency_s": 39.105,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

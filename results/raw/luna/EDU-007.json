@@ -1,0 +1,28 @@
+{
+  "id": "EDU-007",
+  "service": "luna",
+  "question": "2027년 1학기 국가장학금 1차 신청 마감이 언제예요? 몇 시까지인지도요.",
+  "answer_text": "2027년 1학기 국가장학금 **1차 신청은 2027년 1월 7일(목) 오후 6시까지**예요. 마감일에는 18시에 신청이 종료됩니다. [한국장학재단 공지](https://www.kosaf.go.kr/ko/notice.do?mode=view&seqNo=21553)",
+  "started_at": "2026-12-20T03:19:26.416393+00:00",
+  "finished_at": "2026-12-20T03:20:32.948665+00:00",
+  "latency_s": 66.532,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

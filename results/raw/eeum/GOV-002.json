@@ -1,0 +1,33 @@
+{
+  "id": "GOV-002",
+  "service": "eeum",
+  "question": "가족관계증명서 발급 수수료가 주민센터에서 뗄 때랑 무인발급기, 인터넷으로 뗄 때 각각 얼마인가요?",
+  "answer_text": "가족관계증명서 발급 수수료는 발급 경로에 따라 다릅니다. 인터넷은 무료이고, 무인민원발급기는 1통당 500원, 주민센터 등 민원창구 방문은 1통당 1,000원입니다. \n출처 3건\n\n인터넷 발급: 무료 \n출처 3건\n무인민원발급기: 1통 500원 \n출처 3건\n주민센터 방문 발급: 1통 1,000원 \n출처 3건\n\n다만 무인민원발급기 수수료는 지자체별로 무료로 운영하는 곳이 있을 수 있고, 기초생활수급자 등 수수료 면제 대상이면 실제 결제 금액이 달라질 수 있습니다. \n출처 3건",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=707&ccfNo=1&cciNo=1&cnpClsNo=2",
+      "title": "easylaw.go.kr 가족관계등록부의 발급 및 열람"
+    },
+    {
+      "url": "https://blog.trendylifehub.com/285",
+      "title": "트라허 블로그 2026.12.08 가족관계증명서 발급수수료(인터넷 무료, 무인발급기, 방문 발급)"
+    },
+    {
+      "url": "https://makastory.tistory.com/19",
+      "title": "마카는 파이어족이 되고싶어 2026.12.11 가족관계증명서 인터넷 무료 발급 | 주민센터 1,000원·무인발급기 500원, 대리발급 서류"
+    },
+    {
+      "url": "https://cp.news.search.daum.net/p/185017147",
+      "title": "포인트경제 2026.12.01 김해시, 민원서류 122종 무인발급 수수료 0원 시대 연다"
+    }
+  ],
+  "started_at": "2026-12-20T03:35:58.185Z",
+  "finished_at": "2026-12-20T03:36:10.762Z",
+  "latency_s": 5.8,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

@@ -1,0 +1,21 @@
+{
+  "id": "WEL-002",
+  "service": "adot",
+  "question": "우리 부부 둘 다 기초연금 받으면 한 달에 최대 얼마까지 나와? 2026년 기준으로",
+  "answer_text": "2026년 기준으로, 부부가 둘 다 기초연금을 받으면 한 달 최대 559,520원까지 나와요.\n\n각자 기준연금액(단독 최대 34만 9,700원)을 그대로 받는 게 아니라, 부부감액이 적용돼서 1인당 약 27만 9,760원씩 합산되는 구조예요. 물론 이건 소득인정액이 선정기준액(부부 가구 월 395만 2,000원 이하)을 넘지 않을 때 받을 수 있는 최대치이고, 실제 금액은 소득·재산 수준에 따라 달라져요.\n\n더 자세한 모의계산은 복지로 홈페이지에서 해보실 수 있어요. 추가로 궁금하신 점 있으면 편하게 물어봐 주세요!",
+  "sources": [
+    {
+      "title": "2026년 8월 기초연금 신청안내 2 - 원당동 행정복지센터",
+      "url": "https://www.geomdan.go.kr/dong/wondang/bbs/bbsMsgDetail.do?msg_seq=117716&bcd=dongnotice&pgno=4"
+    }
+  ],
+  "started_at": "2026-12-20T03:59:25.152Z",
+  "finished_at": "2026-12-20T03:59:43.942Z",
+  "latency_s": 12.6,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

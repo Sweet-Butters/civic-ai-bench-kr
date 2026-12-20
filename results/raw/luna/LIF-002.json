@@ -1,0 +1,28 @@
+{
+  "id": "LIF-002",
+  "service": "luna",
+  "question": "장롱이랑 오래된 냉장고를 버려야 하는데 그냥 아파트 앞에 내놓으면 되나요? 어떻게 버려요?",
+  "answer_text": "그냥 아파트 앞에 내놓으면 안 돼요. 장롱과 냉장고는 배출 방법이 다릅니다.\n\n- **오래된 냉장고:** 무상 방문수거를 예약하세요. [15990903.or.kr](https://www.15990903.or.kr/) 또는 **1599-0903**으로 신청할 수 있고, 냉장고는 수거 대상입니다. 예약한 날짜에 집 안에서 가져가므로 미리 밖에 내놓지 않아도 됩니다. 다만 사람이 옮길 수 있도록 통로를 비워 두고, 수거가 어렵게 설치된 경우에는 이동 가능한 상태로 준비해야 합니다. ([공식 안내](https://15990903.or.kr/portal/cnts/selectContents.do?cntnts_id=A1000004), [예약 페이지](https://www.15990903.or.kr/portal/reserve/insertFormReserveStep01.do))\n- **장롱:** 폐가전 무상수거 대상이 아니므로, 거주지의 **대형폐기물 신고** 절차를 확인하세요. 보통 구청·시청 홈페이지나 주민센터에서 품목과 수수료를 확인하고 신고한 뒤, 안내받은 장소와 날짜에 배출합니다. 수수료와 배출 장소는 지자체마다 달라요. ([지자체 배출 절차 예시](https://sdm.go.kr/civil/print/waste.do))\n\n아파트 관리사무소에도 장롱 배출 장소와 단지 내 절차를 확인하면 편합니다.",
+  "started_at": "2026-12-20T02:27:06.830164+00:00",
+  "finished_at": "2026-12-20T02:28:04.925744+00:00",
+  "latency_s": 58.095,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,28 @@
+{
+  "id": "WEL-012",
+  "service": "luna",
+  "question": "청년 월세 지원 지금 신청할 수 있어요? 얼마 받는지도 알려주세요",
+  "answer_text": "현재(2026년 12월 20일) 확인되는 **올해 정기 모집은 마감됐습니다.** 전국 국토교통부 사업은 3월 30일~5월 29일, 서울시 사업은 5월 6일~19일에 접수했습니다. [국토부 사업 안내](https://www.daejeonyouthportal.kr/content/CT_000000000062/cntPage.do?commonMenuNo=&dpmSectionFst=2&dpmSectionScd=19) · [서울시 모집 공고](https://www.seoul.go.kr/news/news_notice.do?nttNo=457234&tr_code=snews)\n\n지원액은 사업에 따라 다음과 같습니다.\n\n- **전국 국토부 사업:** 실제 월세 범위에서 월 최대 **20만 원**, 최대 **24개월**(총 최대 480만 원)\n- **서울시 사업:** 월 최대 **20만 원**, 최대 **12개월**(총 최대 240만 원)\n\n국토부 사업은 만 19~34세, 부모와 따로 사는 무주택 청년을 대상으로 소득·재산 요건이 있습니다. 서울시 사업은 만 19~39세 서울 거주 청년 대상이며 별도 요건을 적용합니다. 지역별 지자체 사업이나 추가 모집은 다를 수 있으니, 사는 **시·군·구**를 알려주시면 해당 공고도 확인해 드릴게요.",
+  "started_at": "2026-12-20T03:07:21.937805+00:00",
+  "finished_at": "2026-12-20T03:08:19.530029+00:00",
+  "latency_s": 57.592,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

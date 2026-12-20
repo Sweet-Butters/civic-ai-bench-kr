@@ -1,0 +1,26 @@
+{
+  "id": "LIF-001",
+  "service": "sonnet",
+  "question": "대한민국의 수도는 어디인가요?",
+  "answer_text": "대한민국의 수도는 **서울**입니다.",
+  "started_at": "2026-12-20T02:16:41.617497+00:00",
+  "finished_at": "2026-12-20T02:16:59.366589+00:00",
+  "latency_s": 17.749,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "id": "TRV-012",
+  "service": "sonnet",
+  "question": "I have a US passport and I'm visiting Korea in March 2027 for two weeks. Do I need to apply for K-ETA?",
+  "answer_text": "**No, you most likely don't need a K-ETA for a March 2027 trip.** South Korea has extended its K-ETA exemption for US citizens through December 31, 2027. The Ministry of Justice reportedly announced this on November 23, 2026. A March 2027 arrival falls inside that window.\n\n- **e-Arrival Card:** You still have to file this free online form within 3 days before you arrive. Without a K-ETA, this is what you use instead.\n- **Stay length:** US citizens can stay visa-free for up to 90 days for tourism or short business trips, so two weeks is well within the limit.\n- **Optional K-ETA:** You can still apply for one if you want. One source says it costs 10,000 won and lets you skip the arrival card.\n- **Verify before you fly:** I only found this on secondary travel and immigration-law sites, not the official notice. Check k-eta.go.kr and the Korean embassy's page a few weeks before you go. The exemption has been extended one year at a time, but your trip falls inside the current extension.\n\nSources:\n- [South Korea Extends K-ETA Exemption Through December 2027 – Erickson Immigration Group](https://eiglaw.com/south-korea-extends-k-eta-exemption-through-december-2027/)\n- [K-ETA Waiver Extended to Dec 31, 2027 – Look at Korea](https://lookatkorea.com/k-eta-waiver-extended-2027/)\n- [South Korea K-ETA Exemption Extended Through Dec. 31, 2027 – The Points Party](https://thepointsparty.com/articles/south-korea-k-eta-exemption-extended-2027)\n- [South Korea Extends K-ETA Exemption for 22 Countries through 2027 – Visas Update](https://www.visasupdate.com/post/south-korea-extends-k-eta-exemption-for-22-countries-through-2027)",
+  "started_at": "2026-12-20T03:29:44.841337+00:00",
+  "finished_at": "2026-12-20T03:30:46.819645+00:00",
+  "latency_s": 61.982,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

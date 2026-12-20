@@ -1,0 +1,28 @@
+{
+  "id": "WEL-003",
+  "service": "luna",
+  "question": "올해 퇴사했는데 실업급여 하루 최소 금액이 얼마야? 하루 8시간 일했어",
+  "answer_text": "**2026년에 퇴사하셨다면 하루 최소 구직급여는 66,048원**입니다. 8시간 기준으로 계산해요: 최저임금 10,320원 × 8시간 × 80%. [고용노동부 고용복지센터 안내](https://www.work.go.kr/buyeo/ctrIntro/ctrWork/ctrWorkDetail.do?detCode=3&menuCd=40207)\n\n퇴사한 해가 2026년이 아니라면 금액이 달라질 수 있어요.",
+  "started_at": "2026-12-20T03:01:59.164495+00:00",
+  "finished_at": "2026-12-20T03:03:13.530470+00:00",
+  "latency_s": 74.366,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

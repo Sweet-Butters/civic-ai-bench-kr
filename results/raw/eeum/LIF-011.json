@@ -1,0 +1,49 @@
+{
+  "id": "LIF-011",
+  "service": "eeum",
+  "question": "Is there a phone number I can call to ask about visas and living in Korea, in English?",
+  "answer_text": "Yes. You can call the Immigration Contact Center (외국인종합안내센터) at 1345 from anywhere in Korea, without an area code. \n출처 3건\n\nFrom inside Korea: dial 1345 on a mobile or landline. \n출처 3건\nFrom abroad: dial +82-2-6908-1345 (some sources also list +82-2-6908-1346 for overseas calls). \n출처 2건\nLanguages: multilingual support is available, including English, along with many other languages. \n출처 3건\nWhat you can ask about: visa, alien registration, stay/residency procedures, and related immigration and living information. \n출처 4건\nHours: weekday service is commonly listed as 9 a.m.–10 p.m. After 6 p.m., English support is often noted as available along with Korean and Chinese. \n출처 2건\n\nFor the latest details for your own situation, it is best to confirm through the official hotline or HiKorea (www.hikorea.go.kr). \n출처 3건",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1&menuType=qna",
+      "title": "easylaw.go.kr 확장/축소 닫기 열기 결혼이민자"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=638&ccfNo=2&cciNo=2&cnpClsNo=1&menuType=qna",
+      "title": "easylaw.go.kr 확장/축소 닫기 열기 다문화가족"
+    },
+    {
+      "url": "https://help.unhcr.org/southkorea/services-in-korea/government-helpline-for-foreigners-in-korea/",
+      "title": "help.unhcr.org 2026.05.20 Government Helpline for Foreigners in Korea - UNHCR Republic of Korea"
+    },
+    {
+      "url": "https://minwon.moj.go.kr/minwon/1982/subview.do",
+      "title": "minwon.moj.go.kr 민원담당 및 신청방법"
+    },
+    {
+      "url": "https://www.onehada.co.kr/en/blank-3-3-1",
+      "title": "onehada.co.kr Immigration"
+    },
+    {
+      "url": "https://lacha.co.kr/korea-guide/en/korea-foreigner-labor-help/",
+      "title": "lacha.co.kr 2026.09.29 Labor & Residency Problems in Korea: Where to Get Help — A Complete Guide to Official Support Hotlines for Foreigners"
+    },
+    {
+      "url": "https://k-life.co/visa/180643",
+      "title": "k-life.co 2026.09.07 kLiFE - Korea Immigration Hotline 1345: How to Get Help in English"
+    },
+    {
+      "url": "https://bro.mcheam.com/1345-cs/",
+      "title": "bro.mcheam.com 2026.07.31 외국인종합안내센터 1345 전화번호·20개 언어·비자 체류 상담 - 바로가기"
+    }
+  ],
+  "started_at": "2026-12-20T03:21:13.338Z",
+  "finished_at": "2026-12-20T03:21:26.233Z",
+  "latency_s": 6.3,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

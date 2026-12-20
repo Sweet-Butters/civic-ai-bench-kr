@@ -1,0 +1,28 @@
+{
+  "id": "LIF-006",
+  "service": "luna",
+  "question": "Hi, I'm a foreigner with an alien registration card. I'm moving to a new apartment in another district next month. How many days do I have to report my new address?",
+  "answer_text": "If you have a **Residence Card (formerly Alien Registration Card)**, report your new address **within 15 days of moving in**. You can report it at a local community service center near your new home, the immigration office responsible for the new address, or online through [Hi Korea](https://www.hikorea.go.kr/). Bring your passport, Residence Card, and proof of your new address. [Korea Immigration Service](https://www.immigration.go.kr/bbs/immigration_eng/230/454085/download.do#page=52)\n\nThe deadline is **14 days** if you hold an F-4 visa and have registered a domestic residence. [Korea Immigration Service](https://www.immigration.go.kr/bbs/immigration/47/465762/download.do#page=80)",
+  "started_at": "2026-12-20T02:29:26.493507+00:00",
+  "finished_at": "2026-12-20T02:30:19.652459+00:00",
+  "latency_s": 53.159,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

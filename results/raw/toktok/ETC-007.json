@@ -1,0 +1,49 @@
+{
+  "id": "ETC-007",
+  "service": "toktok",
+  "question": "휴대폰을 잃어버렸어요. 은행 앱이랑 다 깔려 있는데 뭐부터 해야 돼요?",
+  "answer_text": "휴대폰 분실은 ① 통신사 정지(가장 급함) → ② 기기 찾기 → ③ 금융·인증 조치 → ④ 계정 비밀번호 → ⑤ 경찰 신고 순서로 처리하시면 됩니다. 새 기기나 PC, 가족 폰으로 하면 됩니다.\n\n1. 통신사에 분실신고 + 발신정지 (가장 먼저)\n휴대폰에서 114 (SKT·KT·LG U+ 공통) 또는 각사 대표번호로 분실신고와 일시정지(발신정지)를 함께 접수하세요.\n이게 없으면 타인이 내 번호로 개통·소액결제·데이터 요금을 쓸 수 있습니다. 분실신고가 되면 기기변경·USIM 변경도 차단됩니다.\n기간 요금이 계속 나가지 않게 일시정지까지 같이 신청하는 게 좋습니다.\n정지 후 연락이 꼭 필요하니 임대폰(대체폰) 을 신청해 두면 편합니다.\n2. 내 기기 찾기(삼성·구글·애플)\n삼성: SmartThings Find, 구글: 내 기기 찾기, 애플: 내 기기 찾기\n위치 확인 → 안 되면 원격 잠금. 원격 초기화는 복원이 불가능하니, 추적 가능성이 조금이라도 남아 있을 때만 신중히 선택하세요.\nIMEI(15자리)는 설정 > 휴대전화 정보에서 확인해 둡니다. 나중에 습득자에게 본인 확인에 필요하고, 경찰서에 기기 추적을 요청할 때 씁니다.\n3. 금융·카드 조치\n은행 앱 비밀번호 변경은 새 기기에서 하세요. 기기 안에 저장된 생체인증·공동인증서는 새 기기에서 해당 인증 수단을 삭제하고 인증서 재발급까지 하는 게 안전합니다.\n휴대폰에 저장된 신용카드·체크카드는 카드사에 분실신고 (앱 잠금만으로는 안 됩니다).\n간편결제(카카오페이·네이버페이 등)·소액결제 차단도 확인하세요.\n통신사에 OTP 잠금/모바일 인증 잠금을 요청하면 문자 인증 차단도 가능합니다.\n4. 주요 계정 비밀번호 변경\n자동 로그인된 은행·증권·포털·메신저(Gmail, 네이버, 카카오톡)의 비밀번호를 새 기기에서 변경하세요. 자동 로그인된 앱·사이트가 그대로 열려 있으면 명의도용 위험이 있습니다.\n5. 경찰 분실신고\n도난이면 즉시 112, 단순 분실이면 경찰청 유실물 통합포털(lost112.go.kr)에서 온라인 신고가 가능합니다.\n습득물을 2주 정도 기다리며 조회해 보세요.\n6. 명의도용 점검 (나중이라도)\n금융감독원·한국신용정보원에서 명의도용·신규계좌 개설 여부를 확인해 보세요.\n\n가장 먼저 할 일 한 가지만 고르라면: 지금 있는 다른 전화로 통신사 고객센터(114)에 전화해 분실신고 + 발신정지를 하는 것입니다. 이 순서만 지켜도 새 요금·새 개통 위험은 막을 수 있습니다.",
+  "sources": [
+    {
+      "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148945867&pWise=mSub&pWiseSub=C9",
+      "title": "휴대폰 분실 시 대처방법"
+    },
+    {
+      "url": "https://dima.tools/service_links/case/phone-lost-lock-suspend/",
+      "title": "휴대폰 분실정지·잠금 대응 - SKT·KT·LG U+ 24시간 신고 번호·ARS"
+    },
+    {
+      "url": "https://colaydle.com/lost-phone-imei-check/",
+      "title": "휴대폰 분실 신고 방법: 통신사 정지부터 분실폰 IMEI 조회까지"
+    },
+    {
+      "url": "https://netintnote.co.kr/%ED%9C%B4%EB%8C%80%ED%8F%B0-%EB%B6%84%EC%8B%A4/",
+      "title": "휴대폰 분실 신고 방법, 정지부터 위치 찾기까지 순서"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getCurrentPagePdf.do?csmfldSeq=1650&itrfldNo=3&itritmNo=1&itrrlNo=1",
+      "title": "찾기 쉬운 생활법령 - 휴대전화 이용자"
+    },
+    {
+      "url": "https://minwon24.police.go.kr/cvlcpt/cvlcptGdInfo.do?cvlcptId=MW-001",
+      "title": "분실물 신고 상세보기 - 경찰민원24"
+    },
+    {
+      "url": "https://www.lost112.go.kr/html.do?html=/prevent/lostDeclare&sub=F",
+      "title": "유실물 신고절차 - 경찰청 유실물 종합관리시스템"
+    },
+    {
+      "url": "https://www.lost112.go.kr/html.do?html=/prevent/lostProcedures",
+      "title": "유실물 처리절차 - 경찰청 유실물 종합관리시스템"
+    }
+  ],
+  "started_at": "2026-12-20T03:54:15.353Z",
+  "finished_at": "2026-12-20T03:54:30.395Z",
+  "latency_s": 8.6,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 11
+  },
+  "error": null
+}

@@ -1,0 +1,28 @@
+{
+  "id": "WEL-011",
+  "service": "luna",
+  "question": "국민내일배움카드로 학원비 지원 받을 수 있다는데 얼마까지 되고 어디서 신청해요?",
+  "answer_text": "네. **국민내일배움카드는 5년간 기본 300만 원**까지 훈련비를 지원하고, 대상 요건에 따라 **200만 원을 추가**로 받아 최대 500만 원까지 지원받을 수 있어요. 다만 학원비 전액이 나오는 건 아니고, 과정과 본인 상황에 따라 **자부담금**이 생길 수 있습니다. [고용24 발급 안내](https://www.work24.go.kr/hr/h/a/1100/selectIssuGudn.do)\n\n**신청 방법**\n\n1. [고용24](https://www.work24.go.kr)에 로그인합니다.\n2. **직업능력개발 → 국민내일배움카드 → 발급 신청**을 선택합니다.\n3. 카드 발급 후 고용24에서 원하는 훈련과정을 찾아 수강 신청하면 됩니다. 온라인 신청이 어렵다면 관할 고용센터에서도 신청할 수 있어요. [고용24 제도 안내](https://m.work24.go.kr/cm/c/f/1100/selecSystInfo.do?systClId=SC00000052&systId=SI00000535)\n\n훈련과정마다 지원율과 자부담액이 다르니, 신청 전에 고용24 과정 상세 페이지에서 **훈련비와 본인부담액**을 확인하세요.",
+  "started_at": "2026-12-20T03:06:24.040256+00:00",
+  "finished_at": "2026-12-20T03:07:50.500815+00:00",
+  "latency_s": 86.461,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

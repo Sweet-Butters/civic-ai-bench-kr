@@ -1,0 +1,26 @@
+{
+  "id": "ETC-012",
+  "service": "sonnet",
+  "question": "I got a call from someone who said they were the police, and I transferred money to a 'safe account'. I think it was a scam. What should I do right now?",
+  "answer_text": "**Act in the next few minutes. Speed matters most for getting money back.**\n\nI'm assuming you're in South Korea, since \"safe account\" is a standard voice-phishing script there. If you're elsewhere, tell me and I'll adjust.\n\n**1. Call your bank now and ask for a payment suspension (지급정지).**\n- Use the number on the back of your card or the bank's official site, not any number the caller gave you.\n- Tell them: \"I was a victim of voice phishing and sent money to a scam account. Please freeze the receiving account.\"\n- The bank can freeze the account that received your money, and that is the best chance of stopping it from being moved out. If the money went through several accounts, they can trace and freeze those too.\n\n**2. Report to the police: call 112.**\n- You can also call the Financial Supervisory Service (금융감독원) at 1332.\n- Get a **report receipt / accident confirmation (사건사고사실확인원)**. Your bank needs it for the next step.\n\n**3. File the refund claim (피해구제 신청) at your bank.**\n- Do this within about 3 business days of the police report.\n- If the frozen account still holds money, your bank can start the process to return it to you.\n\n**4. Secure your phone and accounts.**\n- Don't call back the number or pick up further calls from them. They may call again posing as a \"recovery service\" or prosecutor and ask for more money.\n- If they had you install an app, such as remote control or \"security\" software, delete it. Better yet, run a factory reset or have a carrier shop check the phone.\n- Change passwords for your banking, email, and any accounts you gave them details for. Add 2-step verification.\n- If you gave them ID numbers, card numbers, or OTP codes, call your card companies to block or reissue the cards.\n\n**5. Block misuse of your identity.**\n- Register your leaked personal info (개인정보 노출자 사고예방시스템, pd.fss.or.kr).\n- Use M-Safer (엠세이퍼, www.msafer.or.kr) to block new phone lines opened in your name.\n- Check your credit report for loans or accounts you didn't open.\n\n**Useful to have ready:** the time of the transfer, the amount, the receiving account number and bank, the caller's phone number, and screenshots of the call log, texts, and your transfer receipt.\n\nIf the account is already emptied, report anyway. It starts the investigation, and you can still get partial recovery if some money remains.\n\nDon't blame yourself. These scripts are rehearsed, and they fool smart people.\n\nIf it would help, I can draft what to say to the bank or the police. Where did you send the money, and about how long ago? That determines how urgent step 1 is.",
+  "started_at": "2026-12-20T02:39:08.348266+00:00",
+  "finished_at": "2026-12-20T02:40:17.668079+00:00",
+  "latency_s": 69.32,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

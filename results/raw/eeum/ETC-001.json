@@ -1,0 +1,41 @@
+{
+  "id": "ETC-001",
+  "service": "eeum",
+  "question": "검찰이라면서 제 계좌가 범죄에 연루됐다는 전화가 왔어요. 이런 사기 전화 신고하는 번호가 따로 있다던데 몇 번이에요?",
+  "answer_text": "검찰·경찰·금융감독원을 사칭하며 계좌가 범죄에 연루됐다고 겁을 주고 송금을 요구하는 전화는 보이스피싱으로 볼 수 있습니다. 이런 사기 의심 전화는 경찰청 전기통신금융사기 통합대응단 1394로 신고·상담할 수 있습니다. \n\n1394는 2026년 2월 1일부터 운영된 보이스피싱 통합 신고 대표번호로, 365일 24시간 피해 상담과 의심 전화·사이트 제보를 지원합니다. \n이미 돈을 보냈거나 피해가 진행 중이면 112에 신고하고, 송금한 금융회사 콜센터에 지급정지를 요청해야 합니다. \n출처 3건\n사기범이 알려준 번호로 다시 걸면 사기범에게 연결될 수 있으니, 상대방이 알려준 번호가 아니라 공식 대표번호나 공식 홈페이지에서 직접 확인한 번호로 연락해야 합니다. \n출처 3건\n링크 접속, 앱 설치, 인증번호·계좌정보 전달, 안전계좌 이체 요구는 응하지 않는 것이 안전합니다. \n출처 2건\n\n참고로 검찰·경찰·금융감독원은 어떤 명목으로도 송금을 요구하지 않으며, 전화로 사건을 접수해 검사와 연결해 주는 절차도 없습니다. ",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/OnhunqueansInfoRetrieve.laf?onhunqnaAstSeq=86&onhunqueSeq=5796&recommandType=1&pagingType=&sortType=&targetRow=1&retrieveType=&sch=&search_put=",
+      "title": "easylaw.go.kr 피싱 피해를 당하면 어떻게 해야 하나요?"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1650&ccfNo=2&cciNo=2&cnpClsNo=2",
+      "title": "easylaw.go.kr 피싱·스미싱·파밍"
+    },
+    {
+      "url": "https://yagan.picjjang.com/wpblog/1073321/",
+      "title": "yagan.picjjang.com 검찰·경찰·금융감독원 사칭 전화 구별방법 정리, 실제 기관 전화와 사기 전화 차이 알려드려요"
+    },
+    {
+      "url": "https://m.blog.naver.com/etonerlist/224492869515",
+      "title": "토너리스트 2026.11.26 검찰 수사관 사칭과 등기우편 사기｜보이스피싱 수법과 대처 방법 총정리"
+    },
+    {
+      "url": "https://cp.news.search.daum.net/p/184269241",
+      "title": "데일리팝 2026.11.13 [신종 보이스피싱 주의보] 주민센터 사칭해 명의도용 막아 준다더니…사흘 만에 1억원 넘게 사기범에게"
+    },
+    {
+      "url": "https://tonote.tistory.com/55",
+      "title": "오늘의 탐구 노트 2026.12.09 경찰·검찰 사칭 전화, *123 누르면 AI가 확인해 준다?｜보이스피싱 예방 서비스 팩트체크"
+    }
+  ],
+  "started_at": "2026-12-20T03:24:18.349Z",
+  "finished_at": "2026-12-20T03:24:30.804Z",
+  "latency_s": 5.8,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

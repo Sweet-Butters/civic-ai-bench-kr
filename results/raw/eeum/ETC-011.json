@@ -1,0 +1,41 @@
+{
+  "id": "ETC-011",
+  "service": "eeum",
+  "question": "공유 전동킥보드 타보고 싶은데 면허 없어도 탈 수 있어요?",
+  "answer_text": "공유 전동킥보드라도 면허 없이 타면 안 됩니다. 현행 도로교통법상 전동킥보드 등 개인형 이동장치는 원동기장치자전거면허 이상이 있어야 운전할 수 있고, 이 면허는 만 16세 이상부터 취득할 수 있어 16세 미만은 운전할 수 없습니다. \n출처 2건\n\n무면허 운전 시: 범칙금 10만원이 부과될 수 있습니다. \n출처 2건\n대여와 면허 확인: 공유 킥보드 앱에서 가입 시 면허 보유를 안내하더라도, 실제 대여 과정에서 면허를 확인하지 않는 경우가 많습니다. 하지만 사고가 나면 무면허 운전이 보험 보장 제한 사유가 될 수 있어, 빌릴 수 있다고 해서 운전 자격이 확인된 것은 아닙니다. \n출처 2건\n함께 지켜야 할 기본 수칙: 안전모 착용(미착용 시 범칙금 2만원), 1인 탑승(2인 탑승 시 범칙금 4만원), 야간 발광장치 착용 등도 의무입니다. \n출처 2건\n\n즉, 면허가 없거나 16세 미만이면 공유 전동킥보드도 탈 수 없습니다. 타려면 먼저 원동기장치자전거면허 이상 보유 여부와 나이를 확인해야 합니다.\n\n관련 이미지\n더스쿠프 · 빌릴 땐 면허 없어도 되는데, 보험 적용 땐 필수? 공유킥보드 또다른 모순 [추적+]",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1506&ccfNo=2&cciNo=1&cnpClsNo=1",
+      "title": "easylaw.go.kr 주행 전 준비 및 유의사항"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1506&ccfNo=1&cciNo=1&cnpClsNo=1",
+      "title": "easylaw.go.kr 전동킥보드 등이란"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1506&ccfNo=2&cciNo=3&cnpClsNo=2",
+      "title": "easylaw.go.kr 금지되는 운전행위"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?itrrlNo=1&csmfldClsfSeq=11&itritmNo=1&itrfldNo=2&csmfldSeq=1506",
+      "title": "easylaw.go.kr 주행전 운전자 준수사항 - 주행 전 준비 및 유의사항 - 찾기쉬운 생활법령정보"
+    },
+    {
+      "url": "https://v.daum.net/v/20261027101214055?f=o",
+      "title": "더스쿠프 2026.10.27 빌릴 땐 면허 없어도 되는데, 보험 적용 땐 필수? 공유킥보드 또다른 모순 [추적+]"
+    },
+    {
+      "url": "https://www.pullbbang.com/board/boardView.pull?code=17431744",
+      "title": "pullbbang.com 공유 킥보드 보험 적용 기준의 문제점 분석, 대여 전 면허 확인은 왜 빠졌나? | 풀빵닷컴"
+    }
+  ],
+  "started_at": "2026-12-20T03:33:06.085Z",
+  "finished_at": "2026-12-20T03:33:18.470Z",
+  "latency_s": 5.7,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

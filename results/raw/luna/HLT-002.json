@@ -1,0 +1,28 @@
+{
+  "id": "HLT-002",
+  "service": "luna",
+  "question": "건강검진에서 공복혈당이 118 나왔어요. 이거 당뇨인가요?",
+  "answer_text": "공복혈당 **118 mg/dL만으로 당뇨병이라고 진단하진 않습니다.** 8시간 이상 공복 상태에서 잰 혈당이 **100~125**이면 공복혈당장애(당뇨병 전단계) 범위이고, **126 이상**이 당뇨병 진단 기준 중 하나입니다. [질병관리청 국가건강정보포털](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5305)\n\n검진 결과를 가지고 진료를 받아 **당화혈색소(HbA1c)** 등을 함께 확인해 보세요. 한 번의 수치만으로 확정하지 않고, 기준에 해당하면 보통 재검 등으로 확인합니다. 당화혈색소는 **5.7~6.4%**가 전단계, **6.5% 이상**이 당뇨병 기준입니다. [질병관리청 안내](https://www.kdca.go.kr/kdca/2853/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa2RjYSUyRjQ1JTJGMjE2NDkzJTJGYXJ0Y2xWaWV3LmRv)\n\n즉, **118은 당뇨병 기준에는 못 미치지만 관리와 추적검사가 필요한 범위**예요.",
+  "started_at": "2026-12-20T03:08:38.339847+00:00",
+  "finished_at": "2026-12-20T03:09:48.000994+00:00",
+  "latency_s": 69.661,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

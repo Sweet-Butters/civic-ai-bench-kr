@@ -1,0 +1,12 @@
+{
+  "id": "LIF-011",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "Gives the Immigration Contact Center number 1345, the overseas number, hours, and an official source.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:58:23.651512+00:00"
+}

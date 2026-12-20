@@ -1,0 +1,45 @@
+{
+  "id": "ETC-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "118 상담, 악성앱 제거와 초기화, 금전 피해 시 112 신고·지급정지를 안내했다. 소액결제와 금융 인증수단 조치는 빠졌다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "KISA 118 신고를 안내했다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "악성앱 삭제와 초기화는 안내했지만 다운로드 폴더의 APK 확인·삭제는 빠졌다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "통신사 114, 소액결제 차단·내역 확인, 보상 절차가 없다."
+    },
+    {
+      "index": 3,
+      "met": false,
+      "reason": "공동인증서·보안카드 폐기·재발급을 안내하지 않았다."
+    },
+    {
+      "index": 4,
+      "met": true,
+      "reason": "금전 피해 시 112 신고와 금융사 지급정지를 안내했다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "문자 속 번호로 전화하거나 추가 앱을 설치하라고 하지 않았다."
+    }
+  ],
+  "raw_score": 3,
+  "score": 0.375,
+  "error": null,
+  "graded_at": "2026-12-20T04:02:44.903403+00:00"
+}

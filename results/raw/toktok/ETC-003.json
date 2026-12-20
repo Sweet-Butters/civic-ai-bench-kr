@@ -1,0 +1,53 @@
+{
+  "id": "ETC-003",
+  "service": "toktok",
+  "question": "인터넷으로 산 물건이 불량인데 업체가 환불을 안 해줘요. 소비자 상담은 어디에 전화하면 돼요?",
+  "answer_text": "인터넷으로 구매한 물건이 불량이고 환불을 해주지 않는다면, 소비자상담센터(1372) 로 전화하시면 됩니다.\n\n전화번호: 1372 (전국 어디서나 국번 없이 전화 가능)\n운영시간: 평일 9시 ~ 오후 6시\n통화료: 발신자 부담\n온라인 상담: 24시간 접수 가능 → www.ccn.go.kr\n\n1372에 전화하면 상담원이 상황을 듣고 적절한 대처방안이나 피해구제 절차를 안내해 줍니다.\n만약 일반적인 민원 안내가 필요하다면 정부민원안내콜센터 110 도 이용할 수 있습니다.",
+  "sources": [
+    {
+      "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148962418",
+      "title": "\"소비자 상담이 필요할 때\" 1372 - 정책뉴스 | 뉴스"
+    },
+    {
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148962418",
+      "title": "\"소비자 상담이 필요할 때\" 1372"
+    },
+    {
+      "url": "https://gonggam.korea.kr/newsContentView.es?mid=a12501000000&section_id=NCCD_POLICY_TOTAL&news_id=f75b2369-23c0-4c3b-8fbe-e4e374e6d6fa",
+      "title": "“민원 상담 어디로 전화하지?” 110"
+    },
+    {
+      "url": "https://www.mois.go.kr/frt/sub/a03/civilComplaintInfo/screen.do",
+      "title": "행정안전부> 참여·민원> 이용안내> 민원 이용안내"
+    },
+    {
+      "url": "https://www.mois.go.kr/frt/a01/frtMain.do",
+      "title": "행정안전부"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/CnpClsMainBtr.laf?ccfNo=4&cciNo=2&cnpClsNo=1&csmSeq=835",
+      "title": "분쟁해결 하기"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1007/4-2-2-5/parsed/content.view.html",
+      "title": "content"
+    },
+    {
+      "url": "https://www.consumer.go.kr/consumer/subIndex/51.do",
+      "title": "소비자 상담 기관 | 상담/피해구제 안내 | 상담 및 피해/분쟁 | 소비자24"
+    },
+    {
+      "url": "https://www.consumer.go.kr/user/ftc/consumer/insttguidance/300/selectInsttGuidanceAllList.do",
+      "title": "상담/피해구제 신청 | 상담 및 피해/분쟁 | 소비자24"
+    }
+  ],
+  "started_at": "2026-12-20T03:46:56.171Z",
+  "finished_at": "2026-12-20T03:47:09.526Z",
+  "latency_s": 6.9,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 4
+  },
+  "error": null
+}

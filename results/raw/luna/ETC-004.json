@@ -1,0 +1,28 @@
+{
+  "id": "ETC-004",
+  "service": "luna",
+  "question": "온라인 쇼핑몰에서 옷 샀는데 마음에 안 들어요. 단순 변심도 반품 되나요? 며칠 안에 해야 해요?",
+  "answer_text": "네. **온라인으로 산 옷은 단순 변심이어도 보통 반품할 수 있고, 상품을 받은 날부터 7일 안에 반품 의사를 밝혀야 합니다.** 쇼핑몰이 더 긴 기간을 약속했다면 그 기간이 적용됩니다. [전자상거래법 제17조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031805929)\n\n단, 옷을 입거나 세탁해 상품 가치가 크게 떨어졌거나, 택을 제거하는 등으로 재판매가 어려워진 경우에는 반품이 제한될 수 있어요. 단순 변심 반품 배송비는 보통 구매자 부담이지만, 별도의 위약금이나 손해배상을 청구할 수는 없습니다. [전자상거래법 제18조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029561355)\n\n아직 7일이 지나지 않았다면 쇼핑몰 앱이나 고객센터에 먼저 반품 신청을 해두세요.",
+  "started_at": "2026-12-20T02:34:54.796165+00:00",
+  "finished_at": "2026-12-20T02:36:14.675214+00:00",
+  "latency_s": 79.879,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

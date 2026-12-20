@@ -1,0 +1,12 @@
+{
+  "id": "LIF-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "소화전 5m 이내에서는 잠깐 정차도 주차도 금지된다고 정확히 답했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:36:31.574807+00:00"
+}

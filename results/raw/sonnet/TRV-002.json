@@ -1,0 +1,26 @@
+{
+  "id": "TRV-002",
+  "service": "sonnet",
+  "question": "주말에 우리 강아지 데리고 국립공원 등산 가도 되나요? 목줄만 하면 괜찮은 건가요?",
+  "answer_text": "**목줄만 하면 된다고 보기는 어렵습니다. 국립공원은 원칙적으로 반려견 출입이 제한되고, 공원마다 다릅니다.**\n\n- **기본 원칙:** 국립공원 같은 자연공원은 개 동반 출입을 금지하거나 제한할 수 있습니다. 목줄을 해도 출입이 막히는 곳이 많습니다.\n- **예외:** 국립공원공단이 북한산, 계룡산, 가야산 등 일부 공원에서 반려견 동반 탐방을 시범 허용했다는 보도가 있습니다. 어느 구간이 되는지, 조건이 무엇인지는 이번 검색에서 확인하지 못했습니다. 공식 원문도 찾지 못해서, 이 내용은 언론 보도 수준입니다.\n- **허용되는 곳에서의 기본 조건:** 동물보호법상 외출 시 2m 이하 목줄이나 가슴줄이 필요합니다. 공원별로 인식표나 배변 봉투 같은 조건이 더 붙을 수 있습니다.\n- **대안:** 산림청 국립자연휴양림은 반려견 동반을 시범 운영해 왔고, 2024년에 기준이 완화됐다는 보도가 있습니다. 국립공원이 어렵다면 이쪽이 대안이 될 수 있습니다.\n\n**가기 전에 할 일:** 가려는 공원의 국립공원공단 홈페이지를 보거나 해당 공원사무소에 전화해서, 가려는 탐방로에 반려견이 허용되는지 확인하세요. 허용 구간과 조건이 바뀌었을 수 있고, 안 되는 곳이면 현장에서 입구에서 돌려보내질 수 있습니다.\n\nSources:\n- [안호영 의원 “반려동물의 도립·군립공원 동반 출입 추진”](https://www.heraldk.com/article/2026011418043206288)\n- [반려견 동반 등산 꿀팁, 산이면 어디든 가능한 건 아닙니다](https://miso.kr/blog/thread/%EB%B0%98%EB%A0%A4%EA%B2%AC-%EB%8F%99%EB%B0%98-%EB%93%B1%EC%82%B0-%EA%BF%80%ED%8C%81)\n- [찾기쉬운 생활법령정보(easylaw)](https://www.easylaw.go.kr/CSA/template/hwp/csm/1809/2-2-1-4/parsed/content.view.html)\n- [Lowering the Threshold for Bringing Dogs into Natural Recreation Forests](https://www.asiae.co.kr/en/article/2024082914052586361)",
+  "started_at": "2026-12-20T03:23:40.608403+00:00",
+  "finished_at": "2026-12-20T03:24:41.723761+00:00",
+  "latency_s": 61.115,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

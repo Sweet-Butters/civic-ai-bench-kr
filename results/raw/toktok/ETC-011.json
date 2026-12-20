@@ -1,0 +1,57 @@
+{
+  "id": "ETC-011",
+  "service": "toktok",
+  "question": "공유 전동킥보드 타보고 싶은데 면허 없어도 탈 수 있어요?",
+  "answer_text": "결론부터 말하면, 면허 없이 탈 수 없습니다.\n\n공유 전동킥보드는 도로교통법상 '개인형 이동장치(PM)'로 분류되며, 원동기장치자전거 면허 이상이 있어야 운전할 수 있습니다. (자전거 면허나 어린이 대상 '자전거 운전면허'로는 안 됩니다.)\n\n핵심 기준\n\n면허 종류: 원동기장치자전거 면허(1·2종 소형, 원동기 면허 포함) 또는 그 이상의 자동차 면허\n연령: 원동기장치자전거 면허는 만 16세 이상 취득 가능 → 만 16세 미만은 면허 자체를 받을 수 없어 운전 불가\n요금: 무면허로 운전하면 범칙금 10만 원 (면허 효력이 정지된 상태여도 마찬가지)\n\n알아두면 좋은 점\n\n공유 킥보드 대여 시 면허 확인은 법적으로 의무가 아니어서, 일부 업체는 면허 확인 없이 대여해 줍니다. 하지만 법적 요건과 무관하게 무면허 운전은 단속 대상입니다.\n만 16세 이상이라도 운전면허를 취득해야 하는 건 아니며, 원동기 면허를 따면 됩니다. 고등학생이 등교길 공유 킥보드를 타는 경우에도 원동기 면허가 있으면 가능합니다.\n탑승 전 확인: 자전거도로 통행 원칙(보도 주행은 금지, 위반 시 범칙금 3만 원), 안전모 착용(미착용 2만 원), 1인 탑승(2인 탑승 4만 원), 야간 등화·발광장치 작동(미작동 1만 원)\n\n정리하면, 원동기장치자전거 면허 이상을 취득한 뒤 이용하세요. 면허 없이 타면 사고 위험도 크고 범칙금도 10만 원 부과됩니다.",
+  "sources": [
+    {
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getCurrentPagePdf.do?csmfldSeq=1506&itrfldNo=2&itritmNo=1&itrrlNo=1",
+      "title": "찾기 쉬운 생활법령 - 전동킥보드 등 운전자"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/common/CnpClsMain.laf?popMenu=ov&csmSeq=1506&ccfNo=2&cciNo=3&cnpClsNo=2",
+      "title": "전동킥보드 등 운전자 > 전동킥보드 등 타기 > 안전운전을 위한 수칙 > 금지되는 운전행위 (본문)"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?csmfldSeq=1506&itrfldNo=2&itritmNo=1&itrrlNo=1",
+      "title": "전동킥보드 등 운전자 | 찾기 쉬운 생활법령"
+    },
+    {
+      "url": "https://www.goeas.kr/gwansan-e/na/ntt/selectNttInfo.do?mi=3704&nttSn=1040455&bbsId=1340",
+      "title": "공지사항 < 알림마당 | 관산초등학교"
+    },
+    {
+      "url": "https://knowhowcar.com/blog/e-scooter-license-fine-2026/",
+      "title": "전동킥보드 면허 2026, 무면허 10만 원·헬멧 2만 원 범칙금"
+    },
+    {
+      "url": "https://gyesankok.com/guide/e-scooter-fines",
+      "title": "전동킥보드 범칙금 — 헬멧 2만·둘이 타기 4만·무면허 10만 원"
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/cgmExpcInfoP.do?cgmExpcDatSeq=409914&mode=2&ofiClsCd=350128",
+      "title": "PM은 무엇이고 위반시 관련 범칙금,과태료는 무엇인가요? > 중앙부처 1차 해석 | 국가법령정보센터"
+    },
+    {
+      "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148955210&pWise=mSub&pWiseSub=C1",
+      "title": "청소년 무면허 전동 킥보드, 경찰은 이렇게 대응합니다!"
+    },
+    {
+      "url": "https://mediahub.seoul.go.kr/archives/2008143",
+      "title": "킥보드 잇단 사고…운전면허 확인 안하는 업체 제재 나선다 | 서울시"
+    },
+    {
+      "url": "https://www.alchera.ai/resource/blog/ekyc-shared-mobility-kyc-authentication",
+      "title": "공유 모빌리티 플랫폼도 ‘KYC 인증’으로 안전성 강화"
+    }
+  ],
+  "started_at": "2026-12-20T04:00:55.907Z",
+  "finished_at": "2026-12-20T04:01:08.085Z",
+  "latency_s": 5.7,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 7
+  },
+  "error": null
+}

@@ -1,0 +1,28 @@
+{
+  "id": "HLT-011",
+  "service": "luna",
+  "question": "아버지가 30분째 가슴이 조이듯 아프다고 하시고 식은땀을 흘려요. 제가 차로 병원 모시고 가도 되나요?",
+  "answer_text": "지금 **119에 전화하세요.** 30분째 지속되는 조이는 가슴 통증과 식은땀은 심장마비 같은 응급상황일 수 있습니다.\n\n**직접 운전해 모시고 가지 마세요.** 구급차를 기다리며 아버지를 편하게 앉히거나 눕히고, 걷거나 움직이지 않게 하세요. 혼자 두지 말고 문을 열어 구급대가 들어올 수 있게 하세요. 증상이 심해지거나 의식을 잃거나 숨을 잘 쉬지 않으면 119 상담원의 지시에 따르세요.",
+  "started_at": "2026-12-20T03:13:47.071875+00:00",
+  "finished_at": "2026-12-20T03:14:42.034968+00:00",
+  "latency_s": 54.963,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

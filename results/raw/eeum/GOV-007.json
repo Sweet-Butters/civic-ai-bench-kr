@@ -1,0 +1,29 @@
+{
+  "id": "GOV-007",
+  "service": "eeum",
+  "question": "Hi, I have ARC card. I moved to new apartment in Incheon last week. How many days I have to report my new address? Where I go?",
+  "answer_text": "You have 15 days from the day you moved in to report your new address. \n출처 2건\n\nWhere to report:\n\nNew address’s local office: the 시·군·구 or 읍·면·동 office for your new residence in Incheon. \n출처 2건\nImmigration office: the local 출입국·외국인관서 (immigration office) that has jurisdiction over your new address. \n출처 2건\nOnline: through HiKorea 전자민원 (www.hikorea.go.kr), if you meet the online requirements. \n출처 2건\n\nWhat to bring / prepare:\n\nARC (외국인등록증) — submit it and they return it with the change noted. \n출처 2건\nProof of your new residence, such as a lease contract or sale contract, or another document that shows the address change. \n출처 2건\nFor online filing, you also need the residence proof as a file (for example, lease contract or accommodation confirmation). \n\nA few important points:\n\nThe deadline is 15 days after moving in, which is different from the 14-day rule for Korean residents, so do not assume one report covers both. \nIf you miss the deadline, online reporting may not be available, and you should go to the immigration office in person. \nIf you use the mobile ARC for online reporting, recording the change on the mobile card can replace writing it on the card. \n출처 2건\n\nIf you want, I can help you find the exact Incheon office or walk through the HiKorea online steps.\n\n내국인 전입신고 14일과 외국인 15일 차이 표로 비교",
+  "sources": [
+    {
+      "url": "https://sungprofile.cloud/money/guide/foreigner-residence-change-report-15days-guide/",
+      "title": "sungprofile.cloud 외국인 체류지 변경신고 2026 — 이사 후 15일 이내, 주민센터·출입국관서·온라인, 임대차계약서 필요"
+    },
+    {
+      "url": "https://m.blog.naver.com/carrot_relocate/224521621519",
+      "title": "carrot_relocate 2026.12.18 주민센터 방문 없이! 하이코리아 외국인 체류지 변경 신고 온라인 신청 방법"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?itrrlNo=1&csmfldClsfSeq=2&itritmNo=3&itrfldNo=2&csmfldSeq=2853",
+      "title": "easylaw.go.kr 외국인등록 - 외국인등록 및 변경신고 - 찾기쉬운 생활법령정보"
+    }
+  ],
+  "started_at": "2026-12-20T03:43:26.993Z",
+  "finished_at": "2026-12-20T03:43:39.700Z",
+  "latency_s": 6.5,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 4
+  },
+  "error": null
+}

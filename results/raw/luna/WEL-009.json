@@ -1,0 +1,28 @@
+{
+  "id": "WEL-009",
+  "service": "luna",
+  "question": "중증장애인 기초수급자면 2026년 장애인연금 한 달에 최대 얼마예요?",
+  "answer_text": "2026년에는 **65세 미만** 중증장애인 기초수급자라면 장애인연금이 **월 최대 43만 9,700원**입니다. 기초급여 34만 9,700원에 부가급여가 더해진 금액이에요. [보건복지부 정책뉴스](https://www.korea.kr/news/policyNewsView.do?newsId=148957794)\n\n**65세 이상**은 기초급여 대신 기초연금을 받으므로 금액이 달라질 수 있습니다. [보건복지부 장애인연금 안내](https://www.mohw.go.kr/menu.es?mid=a10710030100)",
+  "started_at": "2026-12-20T03:05:32.584971+00:00",
+  "finished_at": "2026-12-20T03:06:19.385498+00:00",
+  "latency_s": 46.801,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ETC-009",
+  "service": "luna",
+  "question": "집에 유통기한 지난 약이 잔뜩 있는데 그냥 쓰레기봉투에 버려도 돼요?",
+  "answer_text": "그냥 **일반 쓰레기봉투에 버리거나 변기·싱크대에 흘려보내지 않는 게 좋아요.** 폐의약품은 환경 오염을 일으킬 수 있어 따로 모아 배출하도록 안내하고 있습니다. [기후에너지환경부 안내](https://me.go.kr/home/web/board/read.do%3Bjsessionid%3DmgK2aRLf8KSwuJdCZIOd8FJ-NIw0QvQrwvIaGAOH.mehome1?boardCategoryId=&boardId=862840&boardMasterId=713&decorator=&maxIndexPages=10&maxPageItems=6&menuId=10392&orgCd=&pagerOffset=2190&searchKey=&searchValue=)\n\n가까운 **약국·보건소·주민센터의 폐의약품 수거함**에 내세요. 수거 장소와 포장 방법은 지자체마다 다를 수 있으니, 방문 전 확인하면 헛걸음을 줄일 수 있습니다. 약국에서 받은 바깥 종이봉투 같은 포장재는 약과 분리해 일반 분리배출하세요.",
+  "started_at": "2026-12-20T02:37:29.830214+00:00",
+  "finished_at": "2026-12-20T02:39:08.271760+00:00",
+  "latency_s": 98.441,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

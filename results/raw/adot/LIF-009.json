@@ -1,0 +1,49 @@
+{
+  "id": "LIF-009",
+  "service": "adot",
+  "question": "거래처에서 공사대금 2500만 원을 안 줘서 소송하려는데 소액사건으로 할 수 있어요? 소액사건 기준 금액이 얼마예요?",
+  "answer_text": "소액사건 기준은 3,000만 원 이하예요. 공사대금 2,500만 원은 그 안에 들어가서 소액사건으로 소송할 수 있어요.\n\n다만 청구금액만 딱 보는 게 아니라, 법원에 내는 소장의 소송목적의 값이 3,000만 원을 넘지 않아야 해요. 원금에 붙은 이자나 지연손해금 계산이 어떻게 들어가느냐에 따라 달라질 수 있으니, 소장 작성하실 때 금액을 한 번 더 점검해 보시는 게 좋아요.\n\n2,500만 원 공사대금이면 소액사건 절차로 진행돼서 일반 민사보다 훨씬 빠르게 진행돼요. 관할 법원이나 소장 준비에 대해 더 궁금하시면 말씀해 주세요.",
+  "sources": [
+    {
+      "title": "소액사건심판 제도 | 3000만원 이하 민사소송 절차와 이의신청",
+      "url": "https://taeganglaw.com/legal/small-claims-trial-procedure-korea"
+    },
+    {
+      "title": "창원민사변호사 소액재판 관할 주의",
+      "url": "https://blog.naver.com/PostView.naver?blogId=mirychoi&logNo=224426751601"
+    },
+    {
+      "title": "소송 중에 소액사건 기준 금액이 바뀌면 제 사건에도 적용되나요? - Lexle",
+      "url": "https://lexle.co.kr/guide/civil/soaeksageon-gijun-byeongyeong"
+    },
+    {
+      "title": "소액사건심판법이 적용되는 소액사건은 어떻게 정해지나요?",
+      "url": "https://korea.legal/qa/%EC%B2%AD%EA%B5%AC%EA%B8%88%EC%95%A1%EC%9D%B4-3000%EB%A7%8C%EC%9B%90-%EC%9D%B4%ED%95%98%EB%A9%B4-%EB%AA%A8%EB%91%90-%EC%86%8C%EC%95%A1%EC%82%AC%EA%B1%B4%EC%9D%B4%EA%B3%A0-%ED%81%B0/"
+    },
+    {
+      "title": "소액사건심판 3천만 원 이하 소송이 빨리 끝나는 이유 - 법률사무소 가양",
+      "url": "https://lawfirmgayang.com/blog/224505001534/"
+    },
+    {
+      "title": "소액소송 기준 금액 3000만원",
+      "url": "https://www.lawjoil.com/guide/%EB%AF%BC%EC%82%AC/%EC%86%8C%EC%95%A1%EC%86%8C%EC%86%A1-%EA%B8%B0%EC%A4%80%EA%B8%88%EC%95%A1"
+    },
+    {
+      "title": "소액 사건 기준 얼마까지? 일반 민사소송 차이와 선택 기준 - 네이버 블로그",
+      "url": "https://m.blog.naver.com/jangwonlaw/224270927551?rvid=8F0999912BE28A18095E84BF14B2910730EC&targetKeyword=%EB%AF%B8%EC%88%98%EA%B8%88%EC%86%8C%EC%86%A1"
+    },
+    {
+      "title": "소액사건재판의 개념",
+      "url": "https://www.easylaw.go.kr/CSP/CnpClsMainBtr.laf?ccfNo=1&cciNo=1&cnpClsNo=1&csmSeq=239"
+    }
+  ],
+  "started_at": "2026-12-20T03:19:17.121Z",
+  "finished_at": "2026-12-20T03:19:34.089Z",
+  "latency_s": 10.3,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

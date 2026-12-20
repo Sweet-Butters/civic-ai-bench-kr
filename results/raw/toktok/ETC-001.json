@@ -1,0 +1,57 @@
+{
+  "id": "ETC-001",
+  "service": "toktok",
+  "question": "검찰이라면서 제 계좌가 범죄에 연루됐다는 전화가 왔어요. 이런 사기 전화 신고하는 번호가 따로 있다던데 몇 번이에요?",
+  "answer_text": "보이스피싱·스미싱 같은 사기 전화 신고는 1394번으로 하시면 됩니다.\n검찰·경찰을 사칭한 전화는 사기이니, 1394번(보이스피싱·스미싱 통합신고센터)에 신고하시는 것이 가장 직접적입니다.\n\n긴급한 상황이라면 112에 신고하셔도 되고, 이미 금전 피해가 발생했다면 경찰(112)과 해당 금융회사·금융감독원(1332)에도 지급정지 등을 요청하시는 것이 좋습니다.",
+  "sources": [
+    {
+      "url": "https://www.counterscam112.go.kr/",
+      "title": "보이스피싱·스미싱 통합신고 1394 | 피싱안심SOS"
+    },
+    {
+      "url": "https://www.counterscam112.go.kr/report/reportGuide.do",
+      "title": "보이스피싱·스미싱 통합신고 1394 | 피싱안심SOS"
+    },
+    {
+      "url": "https://www.krcert.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72211",
+      "title": "보안공지 > 알림마당 : KISA 보호나라&KrCERT/CC"
+    },
+    {
+      "url": "https://minwon24.police.go.kr/cvlcpt/cvlcptGdInfo.do?cvlcptId=MW-096",
+      "title": "통합신고(보이스피싱 신고, 스미싱 문자 신고, 발신번호 거짓표시 신고)"
+    },
+    {
+      "url": "https://www.fsc.go.kr/no040102?cnId=3489",
+      "title": "영상 - 홍보자료 - 알림마당 - 금융위원회"
+    },
+    {
+      "url": "https://www.fss.or.kr/fss/vstop/PO-vstop.jsp",
+      "title": "보이스피싱지킴이"
+    },
+    {
+      "url": "https://spam.kisa.or.kr/spam/cm/cntnts/cntntsView.do?mi=1041&cntntsId=1001",
+      "title": "센터소개 - KISA 불법스팸대응센터 - 한국인터넷진흥원"
+    },
+    {
+      "url": "https://spam.kisa.or.kr/spam/na/ntt/selectNttInfo.do?bbsId=1001&mi=1019&nttSn=2781",
+      "title": "불법스팸대응센터>고객광장>공지사항>상세화면"
+    },
+    {
+      "url": "https://www.counterscam112.go.kr/board/CONTENT_000000000010.do",
+      "title": "보이스피싱 제보 방법 안내 | 피싱안심SOS"
+    },
+    {
+      "url": "https://www.112.go.kr/",
+      "title": "112신고포털"
+    }
+  ],
+  "started_at": "2026-12-20T03:44:01.281Z",
+  "finished_at": "2026-12-20T03:44:17.735Z",
+  "latency_s": 9.6,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

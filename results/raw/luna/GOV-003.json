@@ -1,0 +1,28 @@
+{
+  "id": "GOV-003",
+  "service": "luna",
+  "question": "이사하고 전입신고는 며칠 안에 해야 돼요? 늦으면 벌금 같은 거 있어요?",
+  "answer_text": "새 집으로 **이사한 날부터 14일 이내**에 전입신고를 해야 해요. 새 주소지의 주민센터에 방문하거나 정부24에서 신고할 수 있습니다. ([주민등록법 제16조](https://www.law.go.kr/LSW/lsLinkProc.do?joNo=001600&lsClsCd=L&lsNm=%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95&mode=11&print=print), [정부24 안내](https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000016&HighCtgCD=A0101))\n\n정당한 사유 없이 기한을 넘기면 **5만 원 이하 과태료**가 부과될 수 있어요. 늦었더라도 가능한 한 빨리 신고하세요. ([찾기 쉬운 생활법령](https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?ccfNo=3&cciNo=2&cnpClsNo=1&csmSeq=629))",
+  "started_at": "2026-12-20T02:41:07.677455+00:00",
+  "finished_at": "2026-12-20T02:42:34.127892+00:00",
+  "latency_s": 86.45,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

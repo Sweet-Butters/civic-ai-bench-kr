@@ -1,0 +1,12 @@
+{
+  "id": "LIF-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "The answer says 14 days, but the reference requires reporting within 15 days of moving in.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:39:10.179984+00:00"
+}

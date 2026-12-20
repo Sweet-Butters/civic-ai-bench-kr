@@ -1,0 +1,49 @@
+{
+  "id": "GOV-007",
+  "service": "adot",
+  "question": "Hi, I have ARC card. I moved to new apartment in Incheon last week. How many days I have to report my new address? Where I go?",
+  "answer_text": "인천으로 이사하셨군요! 외국인등록증 주소 변경 신고는 전입한 날부터 15일 이내에 해야 해요 📋\n\n어디로 가면 될까요?\n\n온라인: HiKorea(하이코리아) 홈페이지에서 직접 신고할 수 있어요\n방문: 새 아파트 관할 주민센터나 시·군·구청, 또는 지방출입국·외국인관서 어디든 가능해요\n\n인천이라면 인천출입국·외국인관서나 이사하신 동의 주민센터로 가시면 됩니다. 방문 전에 HiKorea에서 온라인 예약이 가능한지 먼저 확인해 보시면 대기 시간을 줄일 수 있어요!",
+  "sources": [
+    {
+      "title": "외국인 주소 변경 신고: 15일 기한과 과태료 - 위브링 공식 블로그",
+      "url": "https://mywebring.com/korea-foreigner-address-change-report-avoid-penalty/"
+    },
+    {
+      "title": "외국인등록증 분실 재발급·체류지 변경신고 — 기한·제재·절차 총정리",
+      "url": "https://lacha.co.kr/korea-guide/ko/arc-reissue-address-change/"
+    },
+    {
+      "title": "외국인 체류지 변경신고 15일, 주소를 옮긴 뒤 반드시 확인해야 할 것",
+      "url": "https://visa-admin.tistory.com/entry/%EC%99%B8%EA%B5%AD%EC%9D%B8-%EC%B2%B4%EB%A5%98%EC%A7%80-%EB%B3%80%EA%B2%BD%EC%8B%A0%EA%B3%A0-15%EC%9D%BC-%EC%A3%BC%EC%86%8C%EB%A5%BC-%EC%98%AE%EA%B8%B4-%EB%92%A4-%EB%B0%98%EB%93%9C%EC%8B%9C-%ED%99%95%EC%9D%B8%ED%95%B4%EC%95%BC-%ED%95%A0-%EA%B2%83"
+    },
+    {
+      "title": "외국인등록증 발급·재발급·주소변경 2026: 기한·서류·수수료",
+      "url": "https://www.k-visa.co.kr/visa/arc"
+    },
+    {
+      "title": "입주 후 첫 일주일: 외국인 세입자를 위한 한국 생활 가이드 - Homes in Korea",
+      "url": "https://homesinkor.com/ko/blog/first-week-after-moving-in-a-foreign-tenant-s-guide-to-korea"
+    },
+    {
+      "title": "외국인 전입신고와 체류지 변경신고: 집주인 협조 범위와 영문 안내 - Homes in Korea",
+      "url": "https://homesinkor.com/host-blog/foreign-tenant-address-registration-landlord-guide"
+    },
+    {
+      "title": "운전면허증 재발급 방문, 주소 변경, 주민등록증 ...",
+      "url": "https://m.blog.naver.com/daroad1112/223824953906?recommendCode=2&recommendTrackingCode=2"
+    },
+    {
+      "title": "한국에서 이사한 등록외국인, 체류지 변경 신고 체크리스트 | 행비서 ...",
+      "url": "https://www.hengbs.com/ko/magazine/residence-change"
+    }
+  ],
+  "started_at": "2026-12-20T03:43:13.326Z",
+  "finished_at": "2026-12-20T03:43:27.334Z",
+  "latency_s": 6.9,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

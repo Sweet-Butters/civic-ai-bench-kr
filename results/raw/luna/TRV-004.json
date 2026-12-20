@@ -1,0 +1,28 @@
+{
+  "id": "TRV-004",
+  "service": "luna",
+  "question": "KTX랑 SRT가 합쳐졌다던데, 이제 SRT 표는 어느 앱에서 예매해야 하나요?",
+  "answer_text": "현재는 **코레일+ 앱**에서 예매하시면 됩니다. 2026년 9월 1일부터 고속철도가 통합 운행되고, 예전 SRT 운행 노선 열차도 코레일+에서 예매할 수 있습니다. [코레일 공식 안내](https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&integrDeptCode=&key=911&nttNo=27109&pageIndex=1)\n\nSRT 회원이라면 통합 혜택을 이용하려면 **통합회원 전환**이 필요할 수 있어요. SRT 앱에서도 일부 예매가 가능하다고 안내돼 있지만, 통합 예매와 회원 혜택을 쓰려면 코레일+를 이용하세요. [SR 이용 안내](https://www.srail.co.kr/cms/article/view.do?pageId=TK0502000000&pageIndex=1&postNo=913)",
+  "started_at": "2026-12-20T03:25:47.522715+00:00",
+  "finished_at": "2026-12-20T03:26:39.018031+00:00",
+  "latency_s": 51.495,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

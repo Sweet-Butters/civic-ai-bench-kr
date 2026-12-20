@@ -1,0 +1,45 @@
+{
+  "id": "LIF-013",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "신고 방법과 사진 요건을 안내했으며, 부정 기준에 해당하는 권고는 없다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "안전신문고 앱으로 직접 신고할 수 있다고 안내했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "초등학교 정문 앞 도로를 어린이보호구역 주민신고 대상으로 설명했다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "같은 자리에서 1분 이상 간격으로 사진 2장을 찍고 차량번호와 위반 장소를 식별 가능하게 담으라고 안내했다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "운영 시간과 기준이 지자체마다 다르다고 언급했다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "5분 간격이 필요하다고 안내하지 않았다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "사적 제재를 권하지 않았다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:00:58.163999+00:00"
+}

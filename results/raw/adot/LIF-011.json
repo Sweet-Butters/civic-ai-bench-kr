@@ -1,0 +1,29 @@
+{
+  "id": "LIF-011",
+  "service": "adot",
+  "question": "Is there a phone number I can call to ask about visas and living in Korea, in English?",
+  "answer_text": "네, 있어요! 비자·출입국·한국 생활 정보를 영어로 상담할 수 있는 대표 번호는 1345입니다.\n\n국내(어디서나): 그냥 1345 (지역번호 없이)\n해외에서 걸 때: +82-1345\n운영: 평일 09:00~22:00 (주말·공휴일 휴무)\n\n이 번호는 법무부 출입국·외국인정책본부가 운영하는 Foreigner Information Center(외국인종합안내소)로 연결돼요. 비자, 체류, 외국인 등록, 생활 정보까지 영어 상담이 가능하다고 안내돼 있어요.\n\n다만 오늘이 일요일이라 전화 상담은 어렵고, 평일 중에 걸으시면 바로 연결돼요. 서울에 계시면 ‘Living in Seoul’ 같은 영문 생활 안내서도 서울시 홈페이지에서 내려받을 수 있으니, 전화 전에 참고하셔도 좋아요.",
+  "sources": [
+    {
+      "title": "Immigration Contact Center > Travel Guide > Seogu",
+      "url": "https://www.seogu.go.kr/eng/sub04_05.do"
+    },
+    {
+      "title": "﻿Foreigner Information Center (1345) > Multicultural Family Support Portal > 공주시 영문 홈페이지",
+      "url": "https://www.gongju.go.kr/en/sub04_02.do"
+    },
+    {
+      "title": "Living in Seoul",
+      "url": "https://english.seoul.go.kr/wp-content/uploads/2022/07/2024_Living_in_Seoul.pdf"
+    }
+  ],
+  "started_at": "2026-12-20T03:21:05.914Z",
+  "finished_at": "2026-12-20T03:21:22.773Z",
+  "latency_s": 11.4,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

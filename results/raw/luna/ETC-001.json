@@ -1,0 +1,28 @@
+{
+  "id": "ETC-001",
+  "service": "luna",
+  "question": "검찰이라면서 제 계좌가 범죄에 연루됐다는 전화가 왔어요. 이런 사기 전화 신고하는 번호가 따로 있다던데 몇 번이에요?",
+  "answer_text": "보이스피싱 신고는 **112**로 하시면 됩니다. 상대가 시킨 송금이나 앱 설치는 하지 말고 전화를 끊으세요. 이미 돈을 보냈거나 금융정보를 알려줬다면 **은행 고객센터에도 즉시 연락해 지급정지를 요청**하고, 금융감독원 **1332**에도 상담하세요. [경찰청 피싱안심SOS](https://www.counterscam112.go.kr/campaign/index.html)",
+  "started_at": "2026-12-20T02:33:04.543066+00:00",
+  "finished_at": "2026-12-20T02:34:09.900996+00:00",
+  "latency_s": 65.358,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

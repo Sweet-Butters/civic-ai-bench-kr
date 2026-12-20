@@ -1,0 +1,26 @@
+{
+  "id": "WEL-009",
+  "service": "sonnet",
+  "question": "중증장애인 기초수급자면 2026년 장애인연금 한 달에 최대 얼마예요?",
+  "answer_text": "**최대 월 439,700원**입니다. 기초급여 349,700원에 부가급여 최대 9만 원을 더한 금액입니다. 검색 결과에서 확인한 수치이고, 아래에 확인하지 못한 부분도 적었습니다.\n\n- **기초급여:** 2026년 월 349,700원입니다. 전년도 342,510원에서 물가변동률 2.1%를 반영해 7,190원 올랐습니다([보건복지부 보도, korea.kr](https://m.korea.kr/news/policyNewsView.do?newsId=148957512)).\n- **부가급여:** 여러 글이 최대 월 9만 원으로 적고 있고([tilnote 정리](https://tilnote.io/pages/6a85d78dd8941a4cdaf5461a.md)), 인천시 안내도 18세 이상 기준 최대 439,700원으로 일치합니다([인천광역시](https://www.incheon.go.kr/welfare/WE010207)). 기초생활수급자는 소득계층 중 가장 낮은 쪽이라 이 최대액에 해당할 가능성이 높습니다. 다만 소득계층별 세부 금액표는 확인하지 못했습니다.\n- **자격 기준:** 18세 이상 중증장애인이어야 하고, 본인과 배우자의 소득인정액이 선정기준액 이하여야 합니다. 2026년 선정기준액은 단독가구 140만 원, 부부가구 224만 원입니다([보건복지부](https://www.mohw.go.kr/menu.es?mid=a10710030100)).\n- **출처 간 차이:** 기초급여 334,810원, 선정기준액 단독 122만 원으로 적은 블로그도 있습니다([studygov](https://studygov.kr/blog/0378-disability-pension-2026/)). 보건복지부 수치와 맞지 않아 지난해 이전 정보로 보입니다.\n\n본인에게 실제로 지급되는 금액은 기초수급 유형(생계·의료·주거·교육)과 시설 이용 여부에 따라 달라질 수 있습니다. 정확한 금액은 주민센터, 복지로, 보건복지상담센터(129)에서 확인하세요.\n\nSources:\n- [보건복지부 보도자료 (korea.kr)](https://m.korea.kr/news/policyNewsView.do?newsId=148957512)\n- [보건복지부 장애인연금 안내](https://www.mohw.go.kr/menu.es?mid=a10710030100)\n- [인천광역시 장애인 연금 등 소득지원](https://www.incheon.go.kr/welfare/WE010207)\n- [부가급여 9만원까지 올려 받는 소득계층 확인법 (tilnote)](https://tilnote.io/pages/6a85d78dd8941a4cdaf5461a.md)\n- [장애인연금 수급 자격과 금액 (studygov)](https://studygov.kr/blog/0378-disability-pension-2026/)",
+  "started_at": "2026-12-20T03:05:32.220472+00:00",
+  "finished_at": "2026-12-20T03:06:23.988410+00:00",
+  "latency_s": 51.768,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

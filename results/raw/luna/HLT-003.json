@@ -1,0 +1,28 @@
+{
+  "id": "HLT-003",
+  "service": "luna",
+  "question": "독감 예방접종 무료가 13살까지라던데 중2인 만 14살 첫째도 이번 겨울 무료로 맞을 수 있어요?",
+  "answer_text": "네. **이번 2026~2027절기부터 무료 접종 대상이 만 14세까지로 확대**돼, 첫째가 접종 대상 출생연도에 해당하면 무료로 맞을 수 있어요. 질병관리청 안내 기준 대상은 **2012년 1월 1일~2026년 8월 31일 출생자**이고, 접종 기간은 **2026년 9월 21일부터 2027년 4월 30일까지**입니다. [질병관리청 안내](https://www.kdca.go.kr/kdca/2847/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa2RjYSUyRjQxJTJGMzEyMzA4JTJGYXJ0Y2xWaWV3LmRvJTNGcGFzc3dvcmQlM0QlMjZyZ3NCZ25kU3RyJTNEJTI2ZmluZE9wblZhbHVlJTNEJTI2cGFnZSUzRDElMjY%3D)\n\n따라서 **중2·만 14세라는 학년과 나이만으로는 확정할 수 없고, 출생연도**를 확인해 주세요. 대상에 해당하면 지정 위탁의료기관이나 보건소에서 무료 접종할 수 있습니다. 접종 전에는 [예방접종도우미에서 기관을 확인](https://nip.kdca.go.kr/irhp/mngm/goVcntMngm.do?menuCd=333&menuLv=3)하고 백신 재고도 문의해 보세요.",
+  "started_at": "2026-12-20T03:09:08.639122+00:00",
+  "finished_at": "2026-12-20T03:10:09.345414+00:00",
+  "latency_s": 60.706,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

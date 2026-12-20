@@ -1,0 +1,28 @@
+{
+  "id": "TRV-011",
+  "service": "luna",
+  "question": "겨울에 가볼 만한 지역 축제를 찾고 싶은데, 믿을 만한 축제 일정은 어디서 확인해요?",
+  "answer_text": "믿을 만한 일정은 **한국관광공사 ‘대한민국 구석구석 축제’**와 **문화체육관광부 지역축제 목록**에서 먼저 확인해 보세요. 지역과 날짜별로 찾아볼 수 있어요.\n\n- [대한민국 구석구석 전국 축제](https://korean.visitkorea.or.kr/kfes/list/wntyFstvlList.do)\n- [문화체육관광부 지역축제 목록](https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp)\n\n다만 일정은 날씨나 현장 사정으로 바뀔 수 있으니, 가기 전에는 해당 축제의 공식 홈페이지나 주최 지자체 공지에서 날짜와 운영 여부를 한 번 더 확인하는 게 좋습니다.",
+  "started_at": "2026-12-20T03:29:41.853666+00:00",
+  "finished_at": "2026-12-20T03:30:58.044662+00:00",
+  "latency_s": 76.191,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

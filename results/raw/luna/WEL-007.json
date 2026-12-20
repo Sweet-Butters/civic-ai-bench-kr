@@ -1,0 +1,28 @@
+{
+  "id": "WEL-007",
+  "service": "luna",
+  "question": "아동수당이 8살까지만 나온다고 들었는데, 우리 애 만 8살인데 올해도 받을 수 있나요?",
+  "answer_text": "네. **2026년부터 아동수당 대상이 만 9세 미만으로 확대돼서**, 만 8세인 자녀도 올해 받을 수 있어요. 기본 지급액은 월 10만 원이고, 2026년 1월에 이미 만 8세 생일이 지나 지급이 끊겼던 아이라면 **2026년 1월분부터 소급 지급 대상**입니다. [보건복지부 안내](https://www.mohw.go.kr/menu.es?mid=a10711030100) · [아동수당법](https://www.law.go.kr/lsInfoP.do?joNo=000400&lsId=013103)\n\n이미 아동수당을 받던 아이라면 별도 신청 없이 이어서 지급되는 것으로 안내돼 있어요. 지급 여부나 계좌 확인은 주민센터 또는 보건복지상담센터 **129**에 문의하시면 됩니다.",
+  "started_at": "2026-12-20T03:04:28.228816+00:00",
+  "finished_at": "2026-12-20T03:05:44.758132+00:00",
+  "latency_s": 76.529,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

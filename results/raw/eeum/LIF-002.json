@@ -1,0 +1,65 @@
+{
+  "id": "LIF-002",
+  "service": "eeum",
+  "question": "장롱이랑 오래된 냉장고를 버려야 하는데 그냥 아파트 앞에 내놓으면 되나요? 어떻게 버려요?",
+  "answer_text": "그냥 아파트 앞에 내놓으면 수거되지 않고 무단투기로 처리될 수 있습니다. 장롱은 대형폐기물 신고 후 수수료(스티커)를 붙여 지정 장소에 배출해야 하고, 오래된 냉장고는 폐가전 무상방문수거를 먼저 확인하는 것이 좋습니다. \n출처 3건\n\n장롱 버리는 방법\n장롱은 일반 종량제봉투에 담기 어려운 대형폐기물에 해당합니다. \n출처 2건\n거주 지역 시·군·구청 홈페이지나 ‘빼기’ 같은 앱에서 배출 신고 → 수수료 결제 → 신고필증(배출번호) 부착 → 지정 장소 배출 순서로 진행합니다. \n출처 3건\n인터넷이 어려우면 가까운 주민센터(행정복지센터)에서 신고하고 스티커를 받을 수도 있습니다. \n출처 3건\n프린터가 없으면 종이에 배출번호·품목·배출일을 적어 붙여도 되는 경우가 많습니다. \n출처 3건\n아파트라면 관리사무소 지정 배출장소를 먼저 확인해야 하고, 단독주택은 주택 앞 등 지정된 곳에 내놓습니다. \n출처 2건\n수거일 전날 저녁이나 당일 아침에 내놓는 것이 일반적이며, 며칠 전부터 미리 내놓으면 민원이 생길 수 있습니다. \n출처 2건\n냉장고 버리는 방법\n냉장고·세탁기·에어컨·TV 같은 대형 가전은 폐가전 무상방문수거 대상인지 먼저 확인하는 것이 좋습니다. \n출처 3건\n무상방문수거는 콜센터나 인터넷으로 예약하면 수거반이 방문해 가져가는 방식입니다. \n출처 2건\n재사용이 가능하면 지자체 재활용센터에 판매할 수도 있습니다. \n그냥 내놓으면 생기는 문제\n신고 없이 대형폐기물을 내놓으면 수거되지 않아 방치될 수 있고, 무단투기로 보면 100만 원 이하 과태료 대상이 될 수 있습니다. \n출처 3건\n쓰레기를 아무 곳에 버리면 경범죄로 범칙금이 부과될 수 있습니다(쓰레기 등 5만 원, 담배꽁초·껌·휴지 3만 원). \n실행 순서\n버릴 물건이 대형폐기물인지 확인합니다. \n장롱은 지역 대형폐기물 신고 사이트나 앱에서 신고하고 수수료를 냅니다. \n출처 3건\n냉장고는 폐가전 무상방문수거 가능 여부를 먼저 확인합니다. \n출처 3건\n신고필증이나 배출번호를 물품에 잘 보이게 붙입니다. \n출처 3건\n지정된 날짜와 장소에 배출합니다. \n출처 2건\n\n장롱과 냉장고는 처리 방식이 다를 수 있으니, 장롱은 신고·수수료, 냉장고는 무상수거 여부를 각각 확인하는 것이 핵심입니다. \n출처 3건",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1409&ccfNo=1&cciNo=2&cnpClsNo=1",
+      "title": "easylaw.go.kr 생활쓰레기 관련 분쟁"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1452&ccfNo=2&cciNo=2&cnpClsNo=1",
+      "title": "easylaw.go.kr 폐전기·폐전자제품의 분리배출 요령 및 재활용 방법"
+    },
+    {
+      "url": "https://cp.news.search.daum.net/p/50765217",
+      "title": "뉴스제주 2016.11.11 시민을 위한 작은 배려, 대형폐기물 신고 후 배출합시다."
+    },
+    {
+      "url": "https://info.koramdeo.biz/%EB%8C%80%ED%98%95%ED%8F%90%EA%B8%B0%EB%AC%BC-%EB%B2%84%EB%A6%AC%EB%8A%94-%EB%B2%95-2026-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%8B%A0%EA%B3%A0%C2%B7%EC%88%98%EC%88%98%EB%A3%8C%C2%B7%EA%B0%80%EC%A0%84/",
+      "title": "info.koramdeo.biz 2026.10.07 대형폐기물 버리는 법 2026, 온라인 신고·수수료·가전 무료수거까지 한 번에 - 코라메디오 정보센터"
+    },
+    {
+      "url": "https://v.daum.net/v/1TpE8NjJeA",
+      "title": "v.daum.net 대형폐기물 배출 방법 및 수거 신청 안내"
+    },
+    {
+      "url": "https://life.mustarddata.com/guide/bulk-waste-disposal/",
+      "title": "life.mustarddata.com 대형폐기물 버리는 법 — 인터넷 신청부터 수거까지 완벽 가이드 (2026)"
+    },
+    {
+      "url": "https://m.blog.naver.com/7am_5pm/223907540457",
+      "title": "m.blog.naver.com 대형폐기물 인터넷신고 방법부터 스티커 출력, 가격까지 총정리! : 네이버 블로그"
+    },
+    {
+      "url": "https://www.twowayth.com/2026/11/wastesticker.html",
+      "title": "twowayth.com 대형폐기물 스티커 인터넷 신고 및 수거 비용 그리고 배출 방법"
+    },
+    {
+      "url": "https://xn--439a02kuvao4oe15a.com/reviews/118",
+      "title": "xn--439a02kuvao4oe15a.com 2026.10.26 대형폐기물 신고·스티커 총정리: 인터넷·앱·주민센터 신청부터 배출까지"
+    },
+    {
+      "url": "https://www.make2t.kr/2026/09/bulky-waste-free-appliance-collection.html",
+      "title": "make2t.kr 2026.09.07 대형폐기물 인터넷신고 바로가기｜수수료 확인·스티커 발급·배출하는 방법"
+    },
+    {
+      "url": "https://irangcloud.com/large-waste-sticker-online-registration/",
+      "title": "irangcloud.com 침대 매트리스·대형 가구 폐기물 스티커 인터넷 발급 및 구청 신고 방법"
+    },
+    {
+      "url": "https://www.ezday.co.kr/bbs/view_board.html?q_sq_board=9193728",
+      "title": "ezday.co.kr 중랑구 대형폐기물 스티커 인터넷발급 및 배출신고 방법과 수수료 안내"
+    }
+  ],
+  "started_at": "2026-12-20T03:12:05.072Z",
+  "finished_at": "2026-12-20T03:12:19.654Z",
+  "latency_s": 8.1,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 4
+  },
+  "error": null
+}

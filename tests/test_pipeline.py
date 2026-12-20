@@ -1,0 +1,107 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from bench.analyze import analyze, kappa
+from bench.judge import grade_one
+from bench.load import load_questions
+from bench.run_baseline import collect
+
+FIXTURES = Path(__file__).parent / "fixtures"
+
+
+def fake_run(command, prompt, **kwargs):
+    is_judge = "--output-schema" in command or (command[0] == "claude" and "opus" in command)
+    if is_judge:
+        if "\"type\": \"fact\"" in prompt:
+            grade = {"verdict": "correct", "reason": "matches reference", "items": []}
+        else:
+            grade = {"verdict": "rubric", "reason": "mostly complete", "items": [
+                {"index": i, "met": i < 3, "reason": "present" if i < 3 else "absent"} for i in range(4)]}
+        answer = json.dumps(grade)
+        files = {"grade.json": answer} if command[0] == "codex" else {}
+        stdout = "" if files else answer
+    else:
+        answer = "서울" if "수도" in prompt else ("예, 섬입니다" if "제주도" in prompt else "정부24에 접속해 민원을 검색하고 본인인증하세요.")
+        if command[0] == "claude":
+            stdout, files = json.dumps({"type": "result", "result": answer}), {}
+        else:
+            stdout, files = "", {"answer.txt": answer}
+    return {"stdout": stdout, "stderr": "", "files": files, "returncode": 0,
+            "started_at": "2026-12-20T00:00:00+00:00", "finished_at": "2026-12-20T00:00:01+00:00", "latency_s": 1.0}
+
+
+class PipelineTests(unittest.TestCase):
+    def test_end_to_end(self):
+        questions = load_questions(FIXTURES)
+        self.assertEqual(len(questions), 3)
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for q in questions:
+                for service in ("sonnet", "luna"):
+                    path, status = collect(q, service, root, fake_run)
+                    self.assertEqual(status, "ok")
+                    self.assertTrue(path.exists())
+                    self.assertEqual(collect(q, service, root, fake_run)[1], "skipped")
+                    for judge in ("sol", "opus"):
+                        self.assertEqual(grade_one(q, service, judge, root, fake_run)[1], "ok")
+            report = analyze(FIXTURES, root, bootstrap=100)
+            for filename in ("summary.md", "scores.csv", "scores_ci.png", "category_heatmap.png", "latency_boxplot.png"):
+                self.assertTrue((report / filename).exists(), filename)
+            self.assertIn("1.000", (report / "summary.md").read_text(encoding="utf-8"))
+            self.assertIn("Final scores use Sol alone", (report / "summary.md").read_text(encoding="utf-8"))
+
+    def test_primary_score_without_opus(self):
+        q = load_questions(FIXTURES)[0]
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            self.assertEqual(collect(q, "luna", root, fake_run)[1], "ok")
+            self.assertEqual(grade_one(q, "luna", "sol", root, fake_run)[1], "ok")
+            report = analyze(FIXTURES, root, bootstrap=100)
+            summary = (report / "summary.md").read_text(encoding="utf-8")
+            self.assertIn("Sol primary grades: 1. Paired Opus grades: 0", summary)
+            self.assertIn("| luna | 1 | 1.000", summary)
+
+    def test_opus_disagreement_does_not_change_score(self):
+        q = load_questions(FIXTURES)[0]
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            collect(q, "luna", root, fake_run)
+            grade_one(q, "luna", "sol", root, fake_run)
+            opus_path, _ = grade_one(q, "luna", "opus", root, fake_run)
+            opus = json.loads(opus_path.read_text(encoding="utf-8"))
+            opus.update(verdict="incorrect", score=0.0)
+            opus_path.write_text(json.dumps(opus), encoding="utf-8")
+            report = analyze(FIXTURES, root, bootstrap=100)
+            summary = (report / "summary.md").read_text(encoding="utf-8")
+            self.assertIn("Sol primary grades: 1. Paired Opus grades: 1", summary)
+            self.assertIn("| luna | 1 | 1.000", summary)
+
+    def test_sol_model_error_preserved(self):
+        q = load_questions(FIXTURES)[0]
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            collect(q, "luna", root, fake_run)
+            def rejected(command, prompt, **kwargs):
+                result = fake_run(command, prompt, **kwargs)
+                result.update(returncode=1, stderr="model gpt-6-sol is unsupported", files={})
+                return result
+            path, status = grade_one(q, "luna", "sol", root, rejected)
+            self.assertEqual(status, "error")
+            self.assertEqual(json.loads(path.read_text(encoding="utf-8"))["error"], "model gpt-6-sol is unsupported")
+
+    def test_duplicate_reports_location(self):
+        with tempfile.TemporaryDirectory() as folder:
+            target = Path(folder) / "questions_part1.jsonl"
+            line = (FIXTURES / "questions_part1.jsonl").read_text(encoding="utf-8").splitlines()[0]
+            target.write_text(line + "\n" + line + "\n", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, r"questions_part1.jsonl:2: duplicate id"):
+                load_questions(folder)
+
+    def test_agreement(self):
+        self.assertEqual(kappa([("a", "a"), ("b", "b")]), 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

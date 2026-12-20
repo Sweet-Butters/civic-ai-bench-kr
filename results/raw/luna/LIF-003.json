@@ -1,0 +1,28 @@
+{
+  "id": "LIF-003",
+  "service": "luna",
+  "question": "가게 앞에 소화전이 있는데 손님 차가 거기 잠깐 서 있어도 되나요? 소화전에서 몇 미터까지 주정차 금지예요?",
+  "answer_text": "안 됩니다. **소화전에서 5m 이내는 잠깐이라도 정차와 주차가 모두 금지**예요. 손님을 태우거나 내리는 동안 잠시 멈추는 것도 해당합니다. 도로교통법 제32조에 따른 금지이며, 빨간 노면 표시가 없어도 적용됩니다. [도로교통법 제32조](https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1030974703) · [경기도 안내](https://www.gg.go.kr/myggd/vol210/3_3.php)\n\n가게 앞에 소화전이 있다면 손님 차는 **소화전에서 5m 바깥**에 세우도록 안내해 주세요.",
+  "started_at": "2026-12-20T02:28:00.931709+00:00",
+  "finished_at": "2026-12-20T02:28:54.987102+00:00",
+  "latency_s": 54.055,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

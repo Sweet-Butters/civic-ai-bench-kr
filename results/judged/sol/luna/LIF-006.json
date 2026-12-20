@@ -1,0 +1,12 @@
+{
+  "id": "LIF-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "States the applicable deadline: within 15 days of moving in.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:39:58.481399+00:00"
+}

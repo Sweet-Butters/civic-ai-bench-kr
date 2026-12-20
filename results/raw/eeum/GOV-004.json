@@ -1,0 +1,45 @@
+{
+  "id": "GOV-004",
+  "service": "eeum",
+  "question": "여권을 또 잃어버렸어요. 최근 5년 동안 이번이 세 번째 분실인데, 재발급 받으면 유효기간 10년짜리 그대로 나오나요?",
+  "answer_text": "아니요, 10년짜리 그대로 나오지 않습니다. 최근 5년 이내 여권 분실 횟수가 3회 이상이면 재발급 여권의 유효기간은 2년으로 제한됩니다. \n출처 3건\n\n일반여권 유효기간은 원칙적으로 10년입니다. \n출처 2건\n다만 재발급 신청일 전 5년 이내 분실 횟수가 3회 이상이면 유효기간이 2년으로 제한됩니다. \n출처 4건\n분실 횟수가 2회이면 5년, 1년 이내 2회이면 2년으로 제한되는 기준도 함께 적용됩니다. \n출처 3건\n천재지변 등 불가항력으로 인한 분실은 횟수에 포함되지 않습니다. \n출처 2건\n\n분실 신고 후 여권을 다시 찾더라도 그 여권은 사용할 수 없고, 분실 신고도 취소되지 않습니다. 반복 분실이 있으면 경위 확인 등으로 발급이 지연될 수 있으니, 접수 전 관할 여권사무 대행기관에 확인하는 것이 좋습니다. \n출처 3건\n\n분실 횟수에 따른 유효기간 제한을 표로 비교해 줘",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1703&ccfNo=2&cciNo=1&cnpClsNo=1",
+      "title": "easylaw.go.kr 여권 이해하기"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1703&ccfNo=2&cciNo=2&cnpClsNo=5",
+      "title": "easylaw.go.kr 여권 재발급받기"
+    },
+    {
+      "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%97%AC%EA%B6%8C%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C6%EC%A1%B0",
+      "title": "LAW 여권법 시행령 제6조(일반여권의 유효기간)"
+    },
+    {
+      "url": "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377251",
+      "title": "mofa.go.kr 2026.05.28 기존 유효여권 안 가져가도 새 여권 신청 가능 상세보기|보도자료"
+    },
+    {
+      "url": "https://www.yugacrew.com/crewletter/passport-renewal-period-documents-lost",
+      "title": "yugacrew.com 여권 재발급 기간과 준비물, 2026년 비용부터 분실 재발급과 접수 장소까지"
+    },
+    {
+      "url": "https://lawplayer.com/kr/article/004177/000600",
+      "title": "lawplayer.com 2026.02.10 여권법 시행령 제6조(일반여권의 유효기간)"
+    },
+    {
+      "url": "https://airtravelinfo.kr/air_tip/1755918",
+      "title": "airtravelinfo.kr 2026.08.15 여권 분실 시 주의...분실 신고하면 되찾아도 \"사용 불가\" - 항공여행"
+    }
+  ],
+  "started_at": "2026-12-20T03:37:42.066Z",
+  "finished_at": "2026-12-20T03:37:58.976Z",
+  "latency_s": 10.2,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

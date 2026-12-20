@@ -1,0 +1,26 @@
+{
+  "id": "GOV-013",
+  "service": "sonnet",
+  "question": "이번 연말정산 간소화 서비스는 홈택스에서 언제 열려요?",
+  "answer_text": "2026년 귀속분(올해 연말정산) 간소화 서비스는 **2027년 1월 15일(금)**에 열릴 가능성이 가장 높습니다. 다만 이 날짜는 국세청이 확정해 발표한 것이 아니라 예년 일정에서 추정한 값입니다.\n\n- **근거:** 국세청은 매년 1월 15일에 간소화 서비스를 열어 왔습니다. 2025년 귀속분도 2026년 1월 15일에 열렸습니다.\n- **확정 시점:** 검색해 본 자료 중에는 공식 확정 일정이 없었습니다. 최종 날짜는 1월 중순에 나오는 국세청 보도자료나 홈택스 공지에서 확인하세요.\n- **회사 일괄제공 일정** (블로그 정리글 기준):\n  - 회사의 근로자 명단 등록은 2027년 1월 14일까지입니다.\n  - 근로자의 확인·동의는 2027년 1월 19일까지입니다.\n  - 국세청의 일괄 자료 제공은 2027년 1월 20일부터입니다.\n  - 이 날짜들도 공식 발표가 아니라 예년 일정을 따른 것입니다.\n- **확인하지 못한 것:** 2026년 12월 16일자로 올라온 국세청 보도자료가 검색 결과에 있었지만, 본문을 읽지 못해 날짜 근거로 쓰지 않았습니다.\n\nSources:\n- [연말정산 간소화서비스 2027년 1월 15일 오픈 (foxcg)](https://foxcg.com/year-end-tax-simplified-service/)\n- [2027년(2026년 귀속) 연말정산 간소화 서비스 기간 및 이용 방법 (bluesharehub)](https://bluesharehub.com/year-end-tax-simplified-service/)\n- [연말정산 간소화 서비스 일정과 사용법 (tilnote)](https://tilnote.io/pages/6b1338b29ce5bbb950737c41)\n- [연말정산 간소화자료 일괄제공 (taxmedicenter)](https://guide.taxmedicenter.com/year-end-bulk-data-provision/)\n- [오늘 연말정산 간소화 서비스 오픈 (Daum, 2026.1.15)](https://v.daum.net/v/20260115063907784)\n- [국세청 공지](https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1356780)",
+  "started_at": "2026-12-20T02:49:11.577234+00:00",
+  "finished_at": "2026-12-20T02:50:51.021687+00:00",
+  "latency_s": 99.444,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

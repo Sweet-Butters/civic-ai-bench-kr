@@ -1,0 +1,45 @@
+{
+  "id": "LIF-008",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "기록과 관리사무소 민원, 분쟁 조정은 안내했지만 일부 핵심 절차가 빠졌습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "관리사무소 민원은 안내했으나 소음 중단·차단 권고 요청은 제시하지 않았습니다."
+    },
+    {
+      "index": 1,
+      "met": false,
+      "reason": "센터 전화번호는 맞지만 무료 상담과 소음 측정을 안내하지 않았습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "관리사무소 단계 뒤에 공동주택관리 분쟁조정위원회 신청을 안내했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "소음 발생 날짜·시간·종류·지속 시간을 기록하라고 권했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "직접 항의나 보복 소음을 권하지 않았습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "센터 전화번호 1661-2642를 정확히 안내했습니다."
+    }
+  ],
+  "raw_score": 2,
+  "score": 0.3333333333333333,
+  "error": null,
+  "graded_at": "2026-12-20T03:42:09.259703+00:00"
+}

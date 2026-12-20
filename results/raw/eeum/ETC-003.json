@@ -1,0 +1,61 @@
+{
+  "id": "ETC-003",
+  "service": "eeum",
+  "question": "인터넷으로 산 물건이 불량인데 업체가 환불을 안 해줘요. 소비자 상담은 어디에 전화하면 돼요?",
+  "answer_text": "소비자 상담은 국번 없이 1372로 전화하시면 됩니다. \n출처 2건\n\n전화 상담\n번호: 1372 (전국 단일번호, 지역번호 없이 연결) \n출처 2건\n운영시간: 평일 오전 9시 ~ 오후 6시 \n출처 2건\n요금: 유료이며 통화료는 발신자 부담입니다. 상담 자체는 무료입니다. \n출처 2건\n점심시간(12:00~13:00)에는 연결이 늦을 수 있습니다. \n출처 2건\n전화 안 될 때\n밤·주말·공휴일에는 인터넷 상담을 이용할 수 있습니다. \n출처 2건\n접수처: www.ccn.go.kr(1372소비자상담센터) \n출처 2건\n접수는 24시간 가능하고, 답변은 평일 근무시간에 순서대로 처리됩니다. \n출처 2건\n상담 전 준비하면 좋은 것\n사업자 상호·연락처, 구입일·결제금액 \n주문내역·영수증·카드 매출전표 등 거래 증빙 \n출처 2건\n불량 상태를 보여주는 사진·동영상 \n출처 2건\n업체와 주고받은 문자·메신저·이메일 등 항의 기록 \n출처 2건\n원하는 해결 방법(환불/교환/수리비 배상 등) \n상담이 안 끝나면\n상담으로 해결되지 않으면 한국소비자원 피해구제로 넘어갈 수 있습니다. \n출처 2건\n피해구제는 보통 1372 상담을 먼저 받은 뒤, 상담에서 절차를 안내받은 사건에 대해 신청합니다. \n출처 2건\n온라인 신청은 kca.go.kr에서 본인인증 후 진행할 수 있습니다. \n출처 2건\n이런 경우는 1372 대상이 아닐 수 있습니다\n개인 간 중고거래 분쟁, 임금 등 근로관계 분쟁, 사업자 간 거래 등은 상담 대상에서 제외될 수 있습니다. \n출처 2건\n\n지금 바로 전화하실 수 있으면 1372로 거시고, 운영시간 밖이면 www.ccn.go.kr에 먼저 접수해 두시면 됩니다. \n출처 3건",
+  "sources": [
+    {
+      "url": "https://www.consumer.go.kr/consumer/subIndex/51.do",
+      "title": "consumer.go.kr 소비자 상담 기관"
+    },
+    {
+      "url": "https://www.kca.go.kr/down/leaflet.pdf",
+      "title": "kca.go.kr 소비자상담이 필요할 땐 국번 없이 1372로 전화하세요! www.kca.go.kr"
+    },
+    {
+      "url": "https://www.1372.go.kr/index.ccn",
+      "title": "1372.go.kr 1372소비자상담센터 홈"
+    },
+    {
+      "url": "https://www.ccn.go.kr/contents/view.ccn?nMenuCode=120",
+      "title": "ccn.go.kr 센터소개 > 소비자상담센터소개"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/OnhunqueansInfoRetrieve.laf?onhunqnaAstSeq=88&onhunqueSeq=4974",
+      "title": "easylaw.go.kr 냉동가공식품을 먹다가 돌을 씹었는데, 한국소비자원에 피해구제 상담은 어떻게 받나요?"
+    },
+    {
+      "url": "https://v.daum.net/v/VZNrukhDfK",
+      "title": "v.daum.net 한국소비자원 피해구제 신청방법, 1372 상담 후 온라인 접수 조건 확인"
+    },
+    {
+      "url": "https://cp.news.search.daum.net/p/185167313",
+      "title": "재경일보 2026.12.04 환불 거부 대처법 소비자 피해 구제 신청 절차 5단계 가이드"
+    },
+    {
+      "url": "https://cp.news.search.daum.net/p/183635327",
+      "title": "재경일보 2026.10.29 환불 거부 대처와 소비자 피해 구제 신청 절차 단계별 총정리"
+    },
+    {
+      "url": "https://korea-ec-in.tistory.com/137",
+      "title": "궁금증 해결 박사 김딸깍 2026.12.14 소비자상담센터 1372 전화번호·상담시간｜쇼핑몰 환불 거부·헬스장 중도해지 분쟁 해결 방법"
+    },
+    {
+      "url": "https://dima.tools/gov_links/site/kca/",
+      "title": "dima.tools 2026.11.09 한국소비자원(소비자보호원) 바로가기 - 신고 방법·전화번호·지원 주소"
+    },
+    {
+      "url": "https://happylife.sosurim.com/1372-%EC%86%8C%EB%B9%84%EC%9E%90%EC%83%81%EB%8B%B4%EC%84%BC%ED%84%B0-1372-consumer-counseling-center/",
+      "title": "happylife.sosurim.com 2026.09.26 1372 소비자상담센터 전화번호 상담원 연결 방법 환불 피해구제까지"
+    }
+  ],
+  "started_at": "2026-12-20T03:26:03.622Z",
+  "finished_at": "2026-12-20T03:26:17.701Z",
+  "latency_s": 7.4,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 4
+  },
+  "error": null
+}

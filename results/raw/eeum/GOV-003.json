@@ -1,0 +1,45 @@
+{
+  "id": "GOV-003",
+  "service": "eeum",
+  "question": "이사하고 전입신고는 며칠 안에 해야 돼요? 늦으면 벌금 같은 거 있어요?",
+  "answer_text": "전입신고는 새 주소에 실제로 전입한 날부터 14일 이내에 해야 합니다. 기한을 넘기면 정당한 사유가 없는 경우 과태료가 부과될 수 있습니다. \n출처 3건\n\n기한 기준\n기준일은 이사 예정일이나 잔금일이 아니라 실제로 새 집에 전입한 날입니다. \n출처 2건\n세대 전원이든 일부든 전입일부터 14일 이내가 원칙입니다. \n출처 2건\n신고 의무자는 원칙적으로 세대주이며, 세대주가 못하면 본인이나 위임받은 배우자·직계혈족 등이 대신할 수 있습니다. \n출처 2건\n늦으면 과태료\n정당한 사유 없이 기한을 넘기면 5만 원 이하의 과태료 대상이 될 수 있습니다. \n출처 3건\n금액은 늦은 기간에 따라 달라지며, 짧을수록 낮게 정해집니다. \n출처 2건\n일반적인 구간 예시는 다음과 같습니다. \n출처 2건\n7일 이내: 5천 원\n1개월 이내: 2만 원\n3개월 이내: 3만 원\n6개월 이내: 4만 원\n6개월 초과: 5만 원\n실제 부과 여부와 금액은 관할 기관이 개별 사정을 보고 판단합니다. \n출처 2건\n지금 해야 할 일\n이미 늦었더라도 바로 전입신고하는 것이 좋습니다. 늦을수록 금액이 커질 수 있습니다. \n출처 2건\n신고 방법은 정부24 온라인 또는 새 주소지 관할 주민센터 방문이 있습니다. \n출처 2건\n방문 시에는 신분증이 필요하고, 전·월세라면 임대차계약서를 챙기면 확정일자도 함께 처리하기 좋습니다. \n출처 2건\n신고 후에는 주민등록표 등본으로 새 주소와 전입일자가 제대로 반영됐는지 확인하는 것이 안전합니다. ",
+  "sources": [
+    {
+      "url": "https://v.daum.net/v/4dRAllsAmS",
+      "title": "v.daum.net 🏠 이사 갔는데 전입신고 늦어서 과태료 50만원"
+    },
+    {
+      "url": "https://cp.news.search.daum.net/p/183486693",
+      "title": "공감신문 2026.10.27 전입신고 인터넷으로 정부24에서 간편 신청"
+    },
+    {
+      "url": "https://tilnote.io/pages/6b1edd4b29e6e777e3242b88",
+      "title": "tilnote.io 전입신고 기한 14일, 넘기면 과태료 최대 5만 원 피하는 3단계"
+    },
+    {
+      "url": "https://www.ezday.co.kr/bbs/view_board.html?q_sq_board=9628634",
+      "title": "ezday.co.kr 전입신고 기간은 이사 후 며칠 이내일까요?"
+    },
+    {
+      "url": "https://info.chukdic.kr/%EB%B9%84%EA%B0%80%EC%A1%B1-%EB%8F%99%EA%B1%B0%EC%9D%B8-%EC%A0%84%EC%9E%85%EC%8B%A0%EA%B3%A0-%EA%B8%B0%ED%95%9C-14%EC%9D%BC%EA%B3%BC-%EA%B3%BC%ED%83%9C%EB%A3%8C-%EA%B8%B0%EC%A4%80/",
+      "title": "info.chukdic.kr 비가족 동거인 전입신고 기한 14일과 과태료 기준"
+    },
+    {
+      "url": "https://m.blog.naver.com/interpret_/224506920300",
+      "title": "대구부동산백서 2026.12.07 전입신고 기한 과태료, 늦었다면 오늘 바로 신고하는 순서"
+    },
+    {
+      "url": "https://sungprofile.cloud/money/guide/resident-registration-lost-card-fines-calendar-2027-guide/",
+      "title": "sungprofile.cloud 주민등록 신고 기한 총정리 2027 — 전입 14일·정정 14일·개명 1개월·증 신청 1년, 과태료 5만원…"
+    }
+  ],
+  "started_at": "2026-12-20T03:36:50.955Z",
+  "finished_at": "2026-12-20T03:37:03.219Z",
+  "latency_s": 5.7,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 4
+  },
+  "error": null
+}

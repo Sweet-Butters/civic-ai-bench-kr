@@ -1,0 +1,28 @@
+{
+  "id": "DOC-002",
+  "service": "luna",
+  "question": "우리 집 앞 골목 가로등이 3주째 꺼져 있어서 밤에 무서워요. 구청에 넣을 민원 글 좀 정중하게 써 주세요. 위치는 '가상동 은행나무길 7 앞 전신주 옆'이라고 써 주시고, 제 연락처는 제가 나중에 넣을게요.",
+  "answer_text": "**민원 제목: 골목 가로등 고장 수리 요청**\n\n안녕하세요. 가상동 은행나무길 7 앞 전신주 옆 가로등이 3주째 꺼져 있어 밤길이 어둡고 통행에 불편과 불안이 있습니다.\n\n현장을 확인해 주시고, 고장 난 가로등을 가능한 한 빠른 시일 내에 점검·수리해 주시면 감사하겠습니다.\n\n연락처: (직접 입력)",
+  "started_at": "2026-12-20T02:51:42.876151+00:00",
+  "finished_at": "2026-12-20T02:52:44.722261+00:00",
+  "latency_s": 61.846,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

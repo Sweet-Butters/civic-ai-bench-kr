@@ -1,0 +1,49 @@
+{
+  "id": "LIF-009",
+  "service": "toktok",
+  "question": "거래처에서 공사대금 2500만 원을 안 줘서 소송하려는데 소액사건으로 할 수 있어요? 소액사건 기준 금액이 얼마예요?",
+  "answer_text": "네, 가능합니다.\n\n소액사건 기준 금액은 「소액사건심판법」상 소송목적의 값이 3,000만 원 이하인 경우입니다.\n따라서 공사대금 2,500만 원을 청구하는 소송은 3,000만 원 이하이므로 소액사건으로 제기할 수 있습니다.\n\n소송목적의 값은 소를 제기할 때 청구하는 금액을 기준으로 합니다.\n이자·손해배상·위약금·소송비용 같은 부대청구는 그 값에 산입되지 않습니다.\n따라서 2,500만 원 전액을 청구한다면 소액사건에 해당합니다.\n\n소액사건은 일반 민사소송보다 절차가 간단하고, 1회의 변론기일로 심리를 마치는 등 비교적 빠르게 진행됩니다.\n다만, 청구를 분할하여 일부만 청구하는 것은 소액사건 적용을 받기 위한 목적으로 허용되지 않습니다.\n\n건설공사대금 소송이라면 계약서, 세금계산서, 공사완료 증거 등 관련 자료를 잘 준비하는 것이 중요합니다.\n다만, 최종적인 소송 가능성이나 전략은 변호사 등 전문가의 판단을 받아보시는 것을 권해드립니다.\n\n요약하면, 2,500만 원 청구 소송은 소액사건 기준(3,000만 원 이하)에 해당하므로 소액사건으로 진행할 수 있습니다.",
+  "sources": [
+    {
+      "url": "https://www.easylaw.go.kr/CSP/FileDownload.do?flType=epub&onhunqnaYn=N&csmfldSeq=239",
+      "title": "소액사건재판"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/FileDownload.do?flType=pdf&onhunqnaYn=N&csmfldSeq=239",
+      "title": "찾기 쉬운 생활법령 - 소액사건재판"
+    },
+    {
+      "url": "https://law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EC%95%A1%EC%82%AC%EA%B1%B4%EC%8B%AC%ED%8C%90%EA%B7%9C%EC%B9%99/",
+      "title": "소액사건심판규칙 > 법령 > 본문 | 국가법령정보센터"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/239/1-1-1-6/parsed/content.view.html",
+      "title": "content"
+    },
+    {
+      "url": "https://pro-se.scourt.go.kr/wsh/wsh200/WSH230_3.jsp",
+      "title": "바로가기 서비스"
+    },
+    {
+      "url": "https://ecfs.scourt.go.kr/psp/index.on?m=PSP730M10",
+      "title": "소액사건심판 - 일반소송 외 절차 - 민사 - 사건유형별 절차안내"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?csmfldSeq=239&csmfldClsfSeq=10&lang=ko",
+      "title": "소액사건재판 | 찾기 쉬운 생활법령"
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?chrClsCd=010102&lsId=001219&lsiSeq=4932&viewCls=lsPtnThdCmp",
+      "title": "소액사건심판법 > 법령 > 인용조문 3단비교 | 국가법령정보센터"
+    }
+  ],
+  "started_at": "2026-12-20T03:32:10.195Z",
+  "finished_at": "2026-12-20T03:32:27.266Z",
+  "latency_s": 10,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "id": "GOV-004",
+  "service": "sonnet",
+  "question": "여권을 또 잃어버렸어요. 최근 5년 동안 이번이 세 번째 분실인데, 재발급 받으면 유효기간 10년짜리 그대로 나오나요?",
+  "answer_text": "아니요, 10년짜리로 나올 가능성은 낮습니다. 최근 5년 안에 세 번 분실하셨으면 유효기간이 줄어드는 대상으로 보입니다.\n\n검색 결과에서 확인한 내용입니다.\n- **2회 분실**: 5년 이내 2회 이상 분실하면 유효기간이 5년으로 제한된다고 합니다([수원시 안내](https://www.suwon.go.kr/sw-www/www01/www01_09/www01_09_04.jsp)).\n- **3회 이상 분실**: 2019년 [YTN 보도](https://www.ytn.co.kr/_ln/1206_201907292050337456)는 세 번 이상이면 유효기간이 2년으로 줄어든다고 전합니다. [금천구청 안내](https://www.geumcheon.go.kr/portal/contents.do?key=219)도 5년 내 3회 분실 시 2년 제한을 적고 있습니다.\n- **추가 제한**: 5년 내 3회 이상 분실자는 [강남구청 안내](https://www.gangnam.go.kr/contents/center_minwon/1/view.do?mid=FM010105)에 따르면 온라인 신청이 안 됩니다. 금천구청 안내에는 긴급여권 신청도 불가하다고 나옵니다. 방문 신청만 가능할 수 있습니다.\n- **분실 경위 확인**: 5년 내 2회 이상 분실했다면 분실 경위를 확인받을 수 있습니다(여권법 제11조 제2항, [korea.legal 정리](https://korea.legal/wiki/%EC%97%AC%EA%B6%8C-%EB%B6%84%EC%8B%A4%EC%8B%A0%EA%B3%A0%EC%99%80-%EC%9E%AC%EB%B0%9C%EA%B8%89/)). 경위서 작성이나 추가 소명을 요구받을 수 있습니다.\n\n검색에 나온 자료는 지자체 안내와 뉴스가 대부분이고 외교부 원문은 직접 확인하지 못했습니다. 3회 분실 때 정확히 2년인지는 출처마다 표현이 달라서, 최신 기준은 [외교부 여권안내](https://www.passport.go.kr)나 가까운 여권 접수처에 확인하세요. 해외라면 가까운 대사관이나 영사관에 문의하시면 됩니다.\n\n우선 정부24나 여권 안내 사이트에서 분실 신고부터 하세요. 분실 신고를 해야 도용을 막고 재발급 절차를 진행할 수 있습니다.\n\nSources:\n- [수원시 여권 안내](https://www.suwon.go.kr/sw-www/www01/www01_09/www01_09_04.jsp)\n- [YTN 2019 보도](https://www.ytn.co.kr/_ln/1206_201907292050337456)\n- [금천구청 여권 안내](https://www.geumcheon.go.kr/portal/contents.do?key=219)\n- [강남구청 여권민원 안내](https://www.gangnam.go.kr/contents/center_minwon/1/view.do?mid=FM010105)\n- [korea.legal 여권 분실신고와 재발급](https://korea.legal/wiki/%EC%97%AC%EA%B6%8C-%EB%B6%84%EC%8B%A4%EC%8B%A0%EA%B3%A0%EC%99%80-%EC%9E%AC%EB%B0%9C%EA%B8%89/)",
+  "started_at": "2026-12-20T03:32:17.422952+00:00",
+  "finished_at": "2026-12-20T03:33:12.316481+00:00",
+  "latency_s": 54.894,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

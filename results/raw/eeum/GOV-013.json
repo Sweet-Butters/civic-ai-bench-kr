@@ -1,0 +1,29 @@
+{
+  "id": "GOV-013",
+  "service": "eeum",
+  "question": "이번 연말정산 간소화 서비스는 홈택스에서 언제 열려요?",
+  "answer_text": "2026년 귀속 연말정산 간소화 서비스는 2027년 1월 15일 홈택스에서 열릴 예정입니다. \n출처 3건\n\n국세청이 2026년 12월 16일 발표에서 1월 15일 개통 예정이라고 밝혔습니다. \n국세청 고시(제2026-28호)에도 소득·세액공제 증명자료를 다음 연도 1월 15일부터 홈택스로 제공하도록 정해져 있습니다. \n다만 일부 자료는 1월 20일 전후 최종 확정자료로 다시 제공되므로, 급하지 않으면 확정 후 내려받는 편이 낫습니다. \n출처 3건\n\n정확한 개통일과 세부 일정은 국세청 공지에서 다시 확인하는 것이 좋습니다. \n출처 2건\n\n일괄제공 동의 기한 1월 19일 놓치면 어떻게 해?",
+  "sources": [
+    {
+      "url": "https://v.daum.net/v/4bsg4dDgyW",
+      "title": "v.daum.net 2027 연말정산 간소화서비스 오픈일 및 등록방법 (일괄제공 일정, 등록기간, 시작일)"
+    },
+    {
+      "url": "https://codeandmap.com/157",
+      "title": "초보 개발자의 IT 생존기 2026.12.11 연말정산 간소화 서비스 2027 개통일: 부양가족 동의·홈택스 사용법"
+    },
+    {
+      "url": "https://tip.sinnyeosa.com/year-end-tax-simplified-service/",
+      "title": "tip.sinnyeosa.com 연말정산 간소화서비스 개통일과 일괄제공 동의 일정"
+    }
+  ],
+  "started_at": "2026-12-20T03:47:27.063Z",
+  "finished_at": "2026-12-20T03:47:41.221Z",
+  "latency_s": 8,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

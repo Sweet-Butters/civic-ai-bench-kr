@@ -1,0 +1,16 @@
+{
+  "id": "ETC-012",
+  "service": "adot",
+  "question": "I got a call from someone who said they were the police, and I transferred money to a 'safe account'. I think it was a scam. What should I do right now?",
+  "answer_text": "보이스피싱 당하신 것 같아요. 지금 바로 직접 움직이셔야 해요.\n\n대신 전화를 걸어드릴 수는 없어서, 아래 번호로 지금 바로 신고하셔야 해요.\n\n경찰: 112\n금융감독원 금융사기 신고: 182\n\n그리고 가장 먼저, 돈을 보낸 은행 고객센터에 즉시 전화해서 ‘사기이용계좌 지급정지’를 요청하세요. 이체한 계좌번호, 금액, 시간을 바로 정리해 두시면 신고할 때 바로 말씀하실 수 있어요.\n\n지금 당장 은행에 먼저 연락하시고, 이어서 112나 가까운 경찰서에 신고하시면 돼요. 신고하실 때 어느 은행, 어디로 보냈는지, 액수, 대략 몇 시에를 꼭 챙기세요.",
+  "sources": [],
+  "started_at": "2026-12-20T03:33:57.278Z",
+  "finished_at": "2026-12-20T03:34:12.292Z",
+  "latency_s": 8.2,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

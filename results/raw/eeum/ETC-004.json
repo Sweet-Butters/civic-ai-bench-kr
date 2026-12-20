@@ -1,0 +1,77 @@
+{
+  "id": "ETC-004",
+  "service": "eeum",
+  "question": "온라인 쇼핑몰에서 옷 샀는데 마음에 안 들어요. 단순 변심도 반품 되나요? 며칠 안에 해야 해요?",
+  "answer_text": "온라인 쇼핑몰에서 옷을 산 뒤 마음에 들지 않는 단순 변심이라도, 법에서 정한 청약철회 제한 사유에 해당하지 않으면 반품(청약철회)이 가능합니다. \n출처 2건\n\n며칠 안에 해야 하나요\n원칙적으로는 상품을 공급받은 날부터 7일 이내에 청약철회를 할 수 있습니다. \n출처 3건\n계약내용에 관한 서면을 받은 날보다 상품 공급이 늦었다면, 상품을 받은 날 또는 공급이 시작된 날부터 7일로 계산합니다. \n출처 3건\n7일은 영업일이 아니라 달력 기준입니다. \n출처 2건\n상품을 공급받은 당일은 빼고 다음 날부터 세며, 마지막 날이 토요일이나 공휴일이면 그다음 날이 만료일이 됩니다. \n출처 3건\n청약철회는 7일 안에 반품까지 끝내야 하는 것은 아니고, 철회 의사를 표시하면 됩니다. \n출처 2건\n단순 변심이어도 안 되는 경우가 있나요\n소비자 잘못으로 상품이 멸실·훼손된 경우, 사용으로 상품 가치가 현저히 떨어진 경우, 시간이 지나 재판매가 어려울 정도로 가치가 떨어진 경우, 복제 가능한 상품의 포장을 훼손한 경우 등은 청약철회가 제한될 수 있습니다. \n출처 3건\n다만 내용물을 확인하려고 포장을 훼손한 경우는 바로 제한되지 않을 수 있습니다. \n출처 3건\n쇼핑몰이 “단순 변심 반품 불가”라고 안내했더라도, 법정 제한 사유가 아니면 그 문구만으로 청약철회를 거절하기 어렵습니다. \n출처 3건\n반품 배송비와 환불은 어떻게 되나요\n단순 변심으로 반품할 때는 상품을 반환하는 데 필요한 비용(반품 배송비 등)을 소비자가 부담하는 것이 원칙입니다. \n출처 3건\n판매자는 청약철회를 이유로 위약금이나 손해배상을 청구할 수 없습니다. \n출처 3건\n판매자는 상품을 반환받은 날부터 3영업일 이내에 이미 받은 대금을 환급해야 합니다. \n출처 3건\n확인할 것\n주문·결제 내역과 상품 수령일을 확인해 7일 이내인지 먼저 보세요. \n출처 2건\n상품 상태(사용·훼손·오염 여부)와 포장 상태를 함께 확인하세요. \n출처 2건\n철회 의사는 전화보다 문자, 1:1 문의, 이메일처럼 기록이 남는 방식으로 전달하는 것이 좋습니다. \n출처 2건\n판매자와 합의가 안 되면 1372 소비자상담센터에서 상담할 수 있습니다. \n출처 3건\n관련 이미지\n컨슈머포스트 · [소비자Q&A] 온라인 쇼핑, 단순 변심도 환불받을 수 있나요?",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?ccfNo=4&cciNo=1&cnpClsNo=2&csmSeq=835&popMenu=ov",
+      "title": "easylaw.go.kr 반품 및 환불"
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=835&ccfNo=4&cciNo=1&cnpClsNo=2&menuType=onhunqna",
+      "title": "easylaw.go.kr 「전자상거래 등에서의 소비자보호에 관한 법률」 2027년 01월 21일 시행(개정 사항을 검토하여 향후 업데이트 예정입니다.)"
+    },
+    {
+      "url": "https://www.consumer.go.kr/user/bbs/consumer/380/940/bbsDataView/3588.do?page=34&column=&search=&searchSDate=&searchEDate=&bbsDataCategory=",
+      "title": "consumer.go.kr 단순변심 청약철회"
+    },
+    {
+      "url": "https://cp.news.search.daum.net/p/180896288",
+      "title": "컨슈머포스트 2026.07.15 [소비자Q&A] 온라인 쇼핑, 단순 변심도 환불받을 수 있나요?"
+    },
+    {
+      "url": "https://cp.news.search.daum.net/p/183572717",
+      "title": "전국뉴스 2026.10.28 [생활비 새는 구멍-10] 환불이 어렵다는 판매자 말, 무조건 따라야 할까?"
+    },
+    {
+      "url": "https://www.consumuch.com/news/articleView.html?idxno=76348",
+      "title": "consumuch.com 2026.02.19 온라인 구매 후 '단순 변심'…환불 가능 기간 < 소비자법령을알아보자 < 어바웃컨슈머 < 기사본문 - 컨슈머치"
+    },
+    {
+      "url": "https://cp.news.search.daum.net/p/184640767",
+      "title": "시빅뉴스 2026.11.23 “반품 불가”라더니 문의하자 취소… 온라인 쇼핑몰 고지에 소비자 권리 위축 우려"
+    },
+    {
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?itrrlNo=1&csmfldClsfSeq=6&itritmNo=3&itrfldNo=2&csmfldSeq=2985",
+      "title": "easylaw.go.kr 거래 완료 후 사후 관리 - 청약철회 및 환불 처리 - 찾기쉬운 생활법령정보"
+    },
+    {
+      "url": "https://cp.news.search.daum.net/p/184114898",
+      "title": "재경일보 2026.11.10 소비자 피해 구제 방법과 환불 거부 대처 단계별 가이드"
+    },
+    {
+      "url": "https://m.blog.naver.com/kakstoks/224506777403",
+      "title": "알찬생활백서 2026.12.07 온라인 쇼핑 반품 규정 총정리, 단순변심 7일·반품 배송비·환불 기간까지"
+    },
+    {
+      "url": "https://m.blog.naver.com/moneycheck40/224465053383",
+      "title": "직장인의 돈 되는 생활정보 2026.11.26 온라인 쇼핑 청약철회 7일, 단순변심 반품 거절당했을 때 확인할 5가지"
+    },
+    {
+      "url": "https://m.blog.naver.com/kang4862/224513605684",
+      "title": "스토리쥬 2026.12.12 온라인 쇼핑몰 단순 변심 반품 불가 법적 효력과 청약철회 대처법"
+    },
+    {
+      "url": "https://www.yugacrew.com/crewletter/online-purchase-withdrawal",
+      "title": "yugacrew.com 온라인 구매 환불 기준! 청약철회 7일과 반품 배송비"
+    },
+    {
+      "url": "https://zenbyul.com/online-jungosarae-hwanbul-geobu-sobijajabunjaeng/",
+      "title": "zenbyul.com 2026.09.14 온라인 쇼핑몰 환불 거부, 청약철회권으로 대응하는 법 - 이혼·상속 생활법률 정보"
+    },
+    {
+      "url": "https://www.make2t.kr/2026/12/online-shopping-return-shipping-rules.html",
+      "title": "make2t.kr 2026.12.02 온라인 쇼핑몰 환불 기준｜배송 전 주문취소·개봉 후 반품·배송비 부담"
+    }
+  ],
+  "started_at": "2026-12-20T03:27:10.355Z",
+  "finished_at": "2026-12-20T03:27:27.073Z",
+  "latency_s": 10.1,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 5
+  },
+  "error": null
+}

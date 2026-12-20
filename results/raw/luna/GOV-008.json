@@ -1,0 +1,28 @@
+{
+  "id": "GOV-008",
+  "service": "luna",
+  "question": "My visa (stay period) ends in about two months. How do I extend it in Korea, when should I apply, and how much does it cost? Who can I call if I'm not sure which documents I need?",
+  "answer_text": "In Korea, you’re generally applying to **extend your period of stay** (체류기간 연장허가).\n\n- **When to apply:** You can apply from **four months before your current stay expires**, and must apply by the expiry date. Since yours ends in about two months, you can apply now. File before it expires; don’t wait until the last day. [Korea Immigration’s Visa Navigator](https://www.immigration.go.kr/bbs/immigration_eng/230/454085/download.do?01cb4aff_page=2&1a4e3877_page=4&1e183e33_page=2&dbe437e9_page=13&hss_channel=lcp-54343050#page=48)\n- **How to apply:** Apply online through [HiKorea](https://www.hikorea.go.kr) if your status is eligible. Otherwise, book a visit with the local immigration office through HiKorea. Common documents include the application form, passport, residence card (if you have one), proof of your address, and documents specific to your status. [Easy-to-Find Practical Law](https://www.easylaw.go.kr/CSP/csp7/intlLifeLawDetail/getIntlLifeLawDetail.do?csmfldSeq=2492&lang=en)\n- **Cost:** The standard in-person fee is generally **₩60,000**; **F-6 marriage migrant** extensions are listed at **₩30,000**. Online applications may have a reduced fee. Check the amount shown for your application on HiKorea, since fees and requirements can depend on your status. [Easy-to-Find Practical Law](https://www.easylaw.go.kr/CSP/csp7/intlLifeLawDetail/getIntlLifeLawDetail.do?csmfldSeq=2492&lang=en)\n- **Questions about documents:** Call the **Immigration Contact Center at 1345** from within Korea. From overseas, call **+82-2-1345** or **+82-2-6908-1345~6**. [Immigration Contact Center](https://immigration.go.kr/immigration_eng/1862/subview.do)\n\nHave your visa/status type and expiry date handy when you call; the required documents vary by status.",
+  "started_at": "2026-12-20T02:45:07.744518+00:00",
+  "finished_at": "2026-12-20T02:47:49.467808+00:00",
+  "latency_s": 161.723,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

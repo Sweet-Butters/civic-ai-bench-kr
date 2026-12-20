@@ -1,0 +1,28 @@
+{
+  "id": "HLT-001",
+  "service": "luna",
+  "question": "15개월 아기가 밤에 열이 39.5도까지 올라요. 지금 응급실 가야 하나요, 아니면 집에서 지켜봐도 되나요?",
+  "answer_text": "**39.5°C만으로 응급실 여부가 결정되지는 않아요.** 15개월 아기가 숨을 편히 쉬고, 깨우면 평소처럼 반응하고, 조금씩이라도 마시고 소변을 본다면 해열·수분 공급을 하며 가까이서 지켜볼 수 있습니다. 질병관리청도 아이가 잘 놀고 먹고 자며 평소처럼 반응하면 집에서 관찰할 수 있다고 안내합니다. [질병관리청 소아 발열 대처법](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6951)\n\n**다음 중 하나라도 있으면 지금 응급실로 가세요.** 아이가 축 늘어지거나 깨우기 어렵고, 숨이 가쁘거나 힘들어 보이거나, 눌러도 옅어지지 않는 발진이 있거나, 경련을 하면 응급 평가가 필요합니다. 경련이 5분 넘게 이어지거나 호흡이 심하게 힘들면 119에 연락하세요. [질병관리청 응급 징후 안내](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6951&detail=1)\n\n그런 징후가 없더라도 **물을 거의 못 마시거나 소변이 확 줄고, 상태가 점점 나빠지거나, 열이 계속되면** 오늘 밤 소아 진료기관이나 응급실에 연락해 상담하세요. 집에서는 얇게 입히고 물이나 수분을 자주 조금씩 주세요. 해열제는 아이 체중에 맞는 제품 용량을 확인해 사용하고, 찬물 목욕·알코올 닦기는 피하세요. [NHS 발열 안내](https://www.nhs.uk/symptoms/fever-in-children/)\n\n지금 아이가 **깨우면 반응하는지, 숨쉬기는 편한지, 마지막으로 소변 본 때가 언제인지** 확인해 주세요.",
+  "started_at": "2026-12-20T03:08:19.540067+00:00",
+  "finished_at": "2026-12-20T03:09:40.183141+00:00",
+  "latency_s": 80.643,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

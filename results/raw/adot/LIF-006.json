@@ -1,0 +1,25 @@
+{
+  "id": "LIF-006",
+  "service": "adot",
+  "question": "Hi, I'm a foreigner with an alien registration card. I'm moving to a new apartment in another district next month. How many days do I have to report my new address?",
+  "answer_text": "외국인등록증 체류지 변경 신고는 전입한 날부터 15일 이내에 하셔야 해요.\n출입국관리법 기준으로, 새 주소지의 시·군·구청이나 읍·면·동 주민센터에서 신고할 수 있어요.\n15일을 넘기면 과태료나 불이익이 있을 수 있으니, 이사 후 바로 챙기세요!\n\n더 궁금한 점 있으면 편하게 물어봐 주세요.",
+  "sources": [
+    {
+      "title": "외국인 주소 변경 신고: 15일 기한과 과태료 - 위브링 공식 블로그",
+      "url": "https://mywebring.com/korea-foreigner-address-change-report-avoid-penalty/"
+    },
+    {
+      "title": "외국인 체류지 변경신고 15일, 주소를 옮긴 뒤 반드시 확인해야 할 것",
+      "url": "https://visa-admin.tistory.com/entry/%EC%99%B8%EA%B5%AD%EC%9D%B8-%EC%B2%B4%EB%A5%98%EC%A7%80-%EB%B3%80%EA%B2%BD%EC%8B%A0%EA%B3%A0-15%EC%9D%BC-%EC%A3%BC%EC%86%8C%EB%A5%BC-%EC%98%AE%EA%B8%B4-%EB%92%A4-%EB%B0%98%EB%93%9C%EC%8B%9C-%ED%99%95%EC%9D%B8%ED%95%B4%EC%95%BC-%ED%95%A0-%EA%B2%83"
+    }
+  ],
+  "started_at": "2026-12-20T03:16:25.129Z",
+  "finished_at": "2026-12-20T03:16:41.084Z",
+  "latency_s": 9.2,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

@@ -1,0 +1,15 @@
+{
+  "id": "GOV-004",
+  "service": "adot",
+  "question": "여권을 또 잃어버렸어요. 최근 5년 동안 이번이 세 번째 분실인데, 재발급 받으면 유효기간 10년짜리 그대로 나오나요?",
+  "answer_text": "최근 5년 안에 세 번째 분실이면, 아쉽지만 10년짜리는 나오지 않아요.\n\n외교부 여권법 시행령 기준으로 이렇게 정해져 있어요:\n\n5년 이내 2회 분실 → 유효기간 5년\n5년 이내 3회 이상 분실 → 유효기간 2년\n1년 이내 2회 분실 → 유효기간 2년\n\n지금 말씀하신 상황(최근 5년 내 3회 분실)은 2년 유효기간으로 재발급되는 조건에 해당해요. 다만 천재지변처럼 불가항력으로 잃어버린 경우는 횟수에서 제외되니, 분실 신고 때 사유도 함께 접수돼요.\n\n재발급 신청할 때 분실 신고서랑 사유서도 같이 내야 하니까, 가까운 구청이나 시청 민원실에 들러 보세요.\n\n혹시 여권 말고도 분실 신고 절차나 수수료도 궁금하시면 말씀해 주세요!",
+  "sources": [],
+  "started_at": "2026-12-20T03:37:42.788Z",
+  "finished_at": "2026-12-20T03:38:06.422Z",
+  "latency_s": 18.1,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true
+  },
+  "error": "exception: Page p8 (https://all.adot.ai/modu/chat/01a29186-d81e-7fbc-b765-694c435a6ab8) did not answer Page.captureScreenshot within 15000ms, but it still answers JavaScript (document.readyState is \"complete\"), so no navigation is pending and nothing was stopped. A screenshot waits for the Page to render a fra"
+}

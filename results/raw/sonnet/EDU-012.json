@@ -1,0 +1,26 @@
+{
+  "id": "EDU-012",
+  "service": "sonnet",
+  "question": "근의 공식이 왜 그렇게 생겼는지 모르겠어요. ax²+bx+c=0에서 근의 공식이 어떻게 나오는지 단계별로 설명해 주세요.",
+  "answer_text": "근의 공식은 **완전제곱식 만들기**로 나옵니다. 왼쪽을 (무언가)² 꼴로 바꿔 제곱근을 씌우면 x가 풀립니다.\n\n## 출발점\n\n$$ax^2 + bx + c = 0 \\quad (a \\neq 0)$$\n\n## 1단계: x²의 계수를 1로 만들기\n\n양변을 a로 나눕니다.\n\n$$x^2 + \\frac{b}{a}x + \\frac{c}{a} = 0$$\n\n## 2단계: 상수항을 오른쪽으로 보내기\n\n$$x^2 + \\frac{b}{a}x = -\\frac{c}{a}$$\n\n## 3단계: 완전제곱식 만들기\n\n(x + p)² = x² + 2px + p² 입니다. 왼쪽의 x항 계수 b/a가 2p 자리에 있으므로 p = b/(2a)입니다. 그러면 빠진 항은 p² = (b/2a)²이고, 이것을 **양변에 더합니다**.\n\n$$x^2 + \\frac{b}{a}x + \\left(\\frac{b}{2a}\\right)^2 = -\\frac{c}{a} + \\left(\\frac{b}{2a}\\right)^2$$\n\n왼쪽은 이제 완전제곱식입니다.\n\n$$\\left(x + \\frac{b}{2a}\\right)^2 = -\\frac{c}{a} + \\frac{b^2}{4a^2}$$\n\n## 4단계: 오른쪽 정리하기\n\n통분해서 분모를 4a²으로 맞춥니다.\n\n$$\\left(x + \\frac{b}{2a}\\right)^2 = \\frac{b^2 - 4ac}{4a^2}$$\n\n## 5단계: 제곱근 씌우기\n\n제곱근에는 ±가 붙습니다. 제곱해서 같아지는 수는 두 개이기 때문입니다.\n\n$$x + \\frac{b}{2a} = \\pm\\frac{\\sqrt{b^2 - 4ac}}{2a}$$\n\n(분모 √(4a²) = 2|a|이지만, ± 때문에 절댓값 기호는 생략해도 결과가 같습니다.)\n\n## 6단계: x에 대해 정리하기\n\n$$x = -\\frac{b}{2a} \\pm \\frac{\\sqrt{b^2-4ac}}{2a} = \\boxed{\\frac{-b \\pm \\sqrt{b^2-4ac}}{2a}}$$\n\n## 공식이 이렇게 생긴 이유\n\n- **−b/2a**는 포물선 y = ax² + bx + c의 **대칭축** 위치입니다. 두 근은 이 축에서 같은 거리만큼 좌우로 떨어져 있습니다.\n- **±√(b²−4ac)/2a**는 그 **떨어진 거리**입니다.\n- **b²−4ac(판별식)**는 √ 안에 있으므로 근의 개수를 결정합니다.\n  - 양수이면 서로 다른 두 실근을 가집니다.\n  - 0이면 중근을 가집니다. 거리가 0이라 두 근이 겹칩니다.\n  - 음수이면 실근이 없습니다. 실수 범위에서는 √를 쓸 수 없습니다.\n\n## 예시: x² − 2x − 3 = 0\n\na=1, b=−2, c=−3이므로\n\n$$x = \\frac{2 \\pm \\sqrt{4+12}}{2} = \\frac{2 \\pm 4}{2} \\;\\Rightarrow\\; x = 3,\\; -1$$\n\n(x−3)(x+1) = x² − 2x − 3 이므로 맞습니다.\n\n6단계 중 어느 단계가 막히는지 알려 주시면 그 부분을 더 자세히 설명하겠습니다. 3단계의 \"왜 (b/2a)²을 더하는가\"가 가장 많이 막히는 부분입니다.",
+  "started_at": "2026-12-20T03:22:05.189184+00:00",
+  "finished_at": "2026-12-20T03:23:06.310712+00:00",
+  "latency_s": 61.122,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,28 @@
+{
+  "id": "TRV-007",
+  "service": "luna",
+  "question": "중국 여행 가려는데 요즘은 비자 없이 갈 수 있다고 하던데 맞나요? 며칠까지 있을 수 있어요?",
+  "answer_text": "네. **한국 일반여권**을 가진 분은 관광 목적으로 중국 본토에 **최대 30일간 무비자 체류**할 수 있습니다. 중국 측이 이 정책을 **2028년 12월 31일까지 연장**했습니다. [주한 중국대사관 공지](https://kr.china-embassy.gov.cn/kor/lsfw/lszj/202612/t20261202_12071714.htm)\n\n체류일은 **중국에 입국한 다음 날부터** 계산됩니다. 30일을 넘겨 머물 계획이라면 입국 전에 목적에 맞는 비자를 받아야 합니다. [주한 중국대사관 안내](https://kr.china-embassy.gov.cn/kor/lsfw/lszj/202612/t20261209_12075687.htm)\n\n이 무비자 정책은 관광 외에도 비즈니스, 친지·지인 방문, 교류, 경유에 적용됩니다. 관광이 아닌 다른 목적으로 가거나 여권 종류가 일반여권이 아니라면 조건을 별도로 확인하세요.",
+  "started_at": "2026-12-20T03:27:14.968312+00:00",
+  "finished_at": "2026-12-20T03:28:25.020863+00:00",
+  "latency_s": 70.053,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

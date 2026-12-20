@@ -1,0 +1,12 @@
+{
+  "id": "LIF-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변의 서울특별시는 정답으로 인정되는 표현입니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T02:25:04.431707+00:00"
+}

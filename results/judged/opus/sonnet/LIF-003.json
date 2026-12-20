@@ -1,0 +1,12 @@
+{
+  "id": "LIF-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 소화전(소방용수시설) 5m 이내에서 정차와 주차가 모두 금지되고 잠깐 정차도 안 된다고 안내하며 도로교통법 제32조를 근거로 들어 기준 답안과 일치한다. 기준과 어긋나는 거리나 예외 안내는 없다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:36:17.380927+00:00"
+}

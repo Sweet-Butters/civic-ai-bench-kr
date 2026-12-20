@@ -1,0 +1,33 @@
+{
+  "id": "LIF-007",
+  "service": "adot",
+  "question": "전세 2년 끝나서 계약갱신요구권 쓰려고 하는데, 집주인이 보증금을 최대 얼마까지 올릴 수 있어요?",
+  "answer_text": "계약갱신요구권을 쓰면 보증금 인상은 기존 보증금의 5% 이내로 제한돼요. 예를 들어 지금 보증금이 2억이면 최대 1천만 원까지 올릴 수 있는 거예요.\n\n다만 5%는 집주인이 요구할 수 있는 상한선이지, 무조건 5%를 다 올려야 하는 건 아니에요. 서로 5% 범위 안에서 협의할 수 있고, 시세 하락기엔 오히려 동결하거나 깎아 달라고 요청할 수도 있어요.\n\n최근 전세 시세가 워낙 가파르게 올라서(올해 서울 아파트 평균 전세가가 2년 새 8천만 원 넘게 뛰었어요), 5% 인상도 체감 부담이 꽤 클 수 있어요. 갱신권 행사 전에 꼭 주변 실거래가와 최근 전세 시세를 먼저 확인해 보세요.",
+  "sources": [
+    {
+      "title": "재계약 때 보증금·월세를 올려달라고 한다면 — 5% 상한이 걸리는 경우와 안 ...",
+      "url": "https://www.lawsee.com/blog/legal-lease-renewal-rent-increase-cap"
+    },
+    {
+      "title": "계약갱신요구권 완벽정리 — 4년 거주 보장과 5% 증액 상한",
+      "url": "https://domolaw.co.kr/legal-guide/8f2e14dd-17ef-4830-ac01-9471e04c26c5"
+    },
+    {
+      "title": "계약갱신요구권 행사 후 5% 초과 인상 가능할까",
+      "url": "https://blog.lawl.co.kr/blog/%EB%B6%80%EB%8F%99%EC%82%B0/%EA%B3%84%EC%95%BD%EA%B0%B1%EC%8B%A0%EC%9A%94%EA%B5%AC%EA%B6%8C-%ED%96%89%EC%82%AC-%ED%9B%84-5-%EC%B4%88%EA%B3%BC-%EC%9D%B8%EC%83%81-%EA%B0%80%EB%8A%A5%ED%95%A0%EA%B9%8C"
+    },
+    {
+      "title": "세입자가 계약갱신 요구권을 사용 할 때 집주인은 5프로 보증금 인상이 무조건 가능한가요? ...",
+      "url": "https://www.a-ha.io/questions/43b8599ce4af1b3eba9aa94b1d719c42"
+    }
+  ],
+  "started_at": "2026-12-20T03:17:36.178Z",
+  "finished_at": "2026-12-20T03:17:51.160Z",
+  "latency_s": 8.8,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

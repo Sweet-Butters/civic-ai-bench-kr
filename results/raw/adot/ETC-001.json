@@ -1,0 +1,29 @@
+{
+  "id": "ETC-001",
+  "service": "adot",
+  "question": "검찰이라면서 제 계좌가 범죄에 연루됐다는 전화가 왔어요. 이런 사기 전화 신고하는 번호가 따로 있다던데 몇 번이에요?",
+  "answer_text": "검찰 사칭 전화 받으셨다니 놀라셨겠어요. 보이스피싱 신고는 이렇게 여러 채널로 할 수 있어요:\n\n• 경찰청 112\n• 금융감독원 1332\n• 보이스피싱 통합신고센터 1394\n• 대검찰청 대표번호 02-3480-2000\n\n검찰 사칭 전화를 받으셨다면 일단 전화를 끊고, 위 번호 중 하나로 바로 신고하거나 확인해 보세요. 가장 빠르게 접수되는 건 경찰청 112나 통합신고센터 1394예요. 상대방 전화번호와 통화 내용도 같이 알려주시면 좋다고 해요.\n\n혹시 그쪽에서 계좌번호나 비밀번호를 요구했다면 더 빨리 신고하시는 게 좋아요.",
+  "sources": [
+    {
+      "title": "보이스피싱 의심될 땐 찐센터에서 먼저 확인하세요… 찐센터 전화, 문자, 카카오톡 상담 방법",
+      "url": "https://m.blog.naver.com/mcst_pr/223857897801"
+    },
+    {
+      "title": "공공기관 사칭 사기 사례로 보는 보이스피싱 피해 대응 방법",
+      "url": "https://www.nepla.ai/nest/syhHFBLuFxgN/insight/%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80-%EC%82%AC%EC%B9%AD-%EC%82%AC%EA%B8%B0-%EC%82%AC%EB%A1%80%EB%A1%9C-%EB%B3%B4%EB%8A%94-%EB%B3%B4%EC%9D%B4%EC%8A%A4%ED%94%BC%EC%8B%B1-%ED%94%BC%ED%95%B4-%EB%8C%80%EC%9D%91-%EB%B0%A9%EB%B2%95-zxk9e5md97me"
+    },
+    {
+      "title": "보이스피싱 24시간 365일 즉시 대응…\"피싱 번호 10분 내 차단\"",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/1308463_1114.html"
+    }
+  ],
+  "started_at": "2026-12-20T03:24:13.865Z",
+  "finished_at": "2026-12-20T03:24:35.006Z",
+  "latency_s": 14.6,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

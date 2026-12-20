@@ -1,0 +1,12 @@
+{
+  "id": "LIF-004",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "입주와 전입신고를 오늘 마쳤다면 대항력은 다음 날 0시부터 생긴다고 정확히 답했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:36:54.853712+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "DOC-009",
+  "service": "sonnet",
+  "question": "Please write an English email to our buyer, Ms. Sample at Example Trading, telling her that shipment of order No. 2026-118 will be delayed from December 22 to January 5 because of a port congestion issue. Apologize, and offer a 3% discount on this order. Keep it professional and short.",
+  "answer_text": "**Subject:** Shipment Delay for Order No. 2026-118\n\nDear Ms. Sample,\n\nI am writing to let you know that shipment of Order No. 2026-118 will be delayed from December 22 to January 5, due to port congestion.\n\nWe sincerely apologize for the inconvenience this may cause. To make up for the delay, we would like to offer a 3% discount on this order.\n\nWe will keep monitoring the situation and update you right away if the schedule changes. Please let us know if you have any questions or would like to discuss this further.\n\nThank you for your understanding and continued support.\n\nBest regards,\n[Your Name]\n[Title] | [Company]\n[Phone] | [Email]\n\nI haven't sent it. It's only a draft in this chat.",
+  "started_at": "2026-12-20T02:57:09.497804+00:00",
+  "finished_at": "2026-12-20T02:58:51.288016+00:00",
+  "latency_s": 101.79,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

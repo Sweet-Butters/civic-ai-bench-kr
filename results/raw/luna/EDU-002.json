@@ -1,0 +1,28 @@
+{
+  "id": "EDU-002",
+  "service": "luna",
+  "question": "아내도 육아휴직 썼고 저도 이제 쓰려고 해요. 아이가 18개월 안 됐으면 부모 둘 다 쓰는 특례로 더 받는다던데, 제가 6개월째 되는 달에는 상한이 얼마예요?",
+  "answer_text": "부모 모두 **같은 아이에 대해 육아휴직을 쓰고**, 각자 육아휴직 개시 시점에 아이가 생후 18개월 이내라면 6+6 특례가 적용될 수 있어요. 순차적으로 써도 됩니다.\n\n특례의 **6개월째 월 상한액은 450만 원**입니다. 실제 급여는 본인 통상임금의 100%와 상한액 중 적은 금액이에요. [고용노동부 안내](https://1350.moel.go.kr/rtmview.do?id=1000320743)",
+  "started_at": "2026-12-20T03:16:00.001035+00:00",
+  "finished_at": "2026-12-20T03:17:15.442114+00:00",
+  "latency_s": 75.441,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ETC-003",
+  "service": "luna",
+  "question": "인터넷으로 산 물건이 불량인데 업체가 환불을 안 해줘요. 소비자 상담은 어디에 전화하면 돼요?",
+  "answer_text": "**국번 없이 1372**로 전화하시면 됩니다. 1372 소비자상담센터에서 불량 제품과 환불 거부 문제를 상담해줘요. 통화료는 발신자 부담입니다. [한국소비자원 상담 안내](https://www.kca.go.kr/odr/pg/ma/cnsutInfo.do)\n\n전화할 때 주문 내역과 결제 기록, 제품 불량 사진, 업체와 주고받은 대화를 준비하면 도움이 됩니다.",
+  "started_at": "2026-12-20T02:34:09.181967+00:00",
+  "finished_at": "2026-12-20T02:35:21.461375+00:00",
+  "latency_s": 72.279,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

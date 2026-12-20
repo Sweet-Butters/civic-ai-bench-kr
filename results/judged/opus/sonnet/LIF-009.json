@@ -1,0 +1,12 @@
+{
+  "id": "LIF-009",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 소액사건 기준을 소가 3,000만 원 이하로 제시하고 2,500만 원은 소액사건으로 할 수 있다고 답해 기준 답안과 일치한다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:55:11.789398+00:00"
+}

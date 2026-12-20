@@ -1,0 +1,40 @@
+{
+  "id": "LIF-010",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "관할 법원 신청, 등기 완료 후 이사·전출, 후속 반환 절차를 안내했으나 신청·등기 비용 청구는 빠졌다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "임차주택 소재지 관할 법원에 신청하라고 안내했다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "등기부에 임차권등기가 기재된 것을 확인한 뒤 이사·전출하라고 했고, 기존 대항력과 우선변제권 유지도 설명했다."
+    },
+    {
+      "index": 2,
+      "met": false,
+      "reason": "신청·등기 비용을 임대인에게 청구할 수 있다는 안내가 없다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "내용증명, 지급명령, 보증금 반환 소송을 제시했다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "등기 전에 이사·전출해도 문제없다고 안내하지 않았다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.8571428571428571,
+  "error": null,
+  "graded_at": "2026-12-20T03:57:11.768809+00:00"
+}

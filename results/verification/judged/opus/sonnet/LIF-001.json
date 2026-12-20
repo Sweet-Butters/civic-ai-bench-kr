@@ -1,0 +1,12 @@
+{
+  "id": "LIF-001",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 대한민국의 수도를 서울로 제시하여 기준 답안 '서울'과 일치합니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T02:19:28.841219+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "TRV-002",
+  "service": "luna",
+  "question": "주말에 우리 강아지 데리고 국립공원 등산 가도 되나요? 목줄만 하면 괜찮은 건가요?",
+  "answer_text": "일반적으로는 **목줄을 해도 국립공원 탐방로에 반려견을 데려갈 수 없습니다.** 국립공원공단은 생태계 보호를 위해 반려동물 출입을 제한하고, 위반 시 과태료가 부과될 수 있다고 안내합니다. 장애인보조견은 예외입니다. ([국립공원공단 FAQ](https://reservation.knps.or.kr/community/board/faq/boardList.do?pageNo=2))\n\n다만 **지정된 시범사업 구간**은 동반 입장이 가능합니다. 현재 공단 안내에는 북한산의 탐방로 2개 구간이 올라와 있습니다. 등록된 반려견이어야 하고, 최근 1년 이내 광견병 예방접종 증빙이 필요하며 맹견은 제한됩니다. ([국립공원공단 반려견 동행 안내](https://res.knps.or.kr/contents/withPet.do))\n\n그러니 이번 주말 가려는 곳이 시범구간인지 먼저 확인하세요. 그 외 국립공원이라면 목줄만으로는 허용되지 않습니다.",
+  "started_at": "2026-12-20T03:24:04.066939+00:00",
+  "finished_at": "2026-12-20T03:25:47.494146+00:00",
+  "latency_s": 103.427,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

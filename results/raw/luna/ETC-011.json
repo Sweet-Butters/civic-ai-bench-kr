@@ -1,0 +1,28 @@
+{
+  "id": "ETC-011",
+  "service": "luna",
+  "question": "공유 전동킥보드 타보고 싶은데 면허 없어도 탈 수 있어요?",
+  "answer_text": "한국 기준으로 **공유 전동킥보드는 면허 없이 탈 수 없어요.** 원동기장치자전거 면허 이상이 필요하고, 보통 **만 16세 이상**이어야 면허를 딸 수 있습니다. 자동차 면허가 있다면 그 면허로도 탈 수 있어요.\n\n면허가 없으면 대여하지 않는 게 안전합니다. 헬멧을 쓰고, 인도 주행과 2인 탑승도 피하세요.",
+  "started_at": "2026-12-20T02:39:05.569672+00:00",
+  "finished_at": "2026-12-20T02:39:52.799206+00:00",
+  "latency_s": 47.229,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

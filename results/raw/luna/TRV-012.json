@@ -1,0 +1,28 @@
+{
+  "id": "TRV-012",
+  "service": "luna",
+  "question": "I have a US passport and I'm visiting Korea in March 2027 for two weeks. Do I need to apply for K-ETA?",
+  "answer_text": "**No.** For a two-week visit in March 2027, a U.S. passport holder is covered by South Korea’s temporary K-ETA exemption, which the Ministry of Justice says runs through **December 31, 2027 (Korea time)**. You can travel without applying for K-ETA. [Official K-ETA notice](https://k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en)\n\nYou can apply voluntarily if you want K-ETA benefits, such as skipping the arrival card, but there’s a fee. Check the official notice again closer to your trip in case the rules change.",
+  "started_at": "2026-12-20T03:29:54.128638+00:00",
+  "finished_at": "2026-12-20T03:31:10.240830+00:00",
+  "latency_s": 76.113,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

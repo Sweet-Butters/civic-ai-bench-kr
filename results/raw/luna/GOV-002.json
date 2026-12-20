@@ -1,0 +1,28 @@
+{
+  "id": "GOV-002",
+  "service": "luna",
+  "question": "가족관계증명서 발급 수수료가 주민센터에서 뗄 때랑 무인발급기, 인터넷으로 뗄 때 각각 얼마인가요?",
+  "answer_text": "가족관계증명서 1통 기준으로 **주민센터 창구는 1,000원**, **인터넷 발급은 무료**입니다. 무인발급기는 **무료인 곳이 많지만 설치 지역에 따라 수수료가 다를 수 있으니** 이용하려는 기기의 안내를 확인하세요. 지자체 안내 사례로는 무인발급기 수수료가 무료인 곳과 500원인 곳이 확인됩니다. ([양평군청](https://www.yp21.go.kr/www/contents.do?key=1257), [서대문구청](https://www.sdm.go.kr/civil/print/automaic.do), [마포구의회 자료](https://council.mapo.seoul.kr/attach/record/MAPO/appendix/a09/A0011339.pdf#page=3))",
+  "started_at": "2026-12-20T02:40:35.153046+00:00",
+  "finished_at": "2026-12-20T02:41:53.549140+00:00",
+  "latency_s": 78.396,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

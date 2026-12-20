@@ -1,0 +1,61 @@
+{
+  "id": "ETC-006",
+  "service": "eeum",
+  "question": "제가 올해 일흔여섯인데 운전면허 갱신을 몇 년마다 해야 돼요?",
+  "answer_text": "만 75세 이상이면 운전면허 갱신 주기는 3년입니다. \n출처 2건\n\n나이별 갱신 주기\n만 65세 미만: 10년\n만 65세 이상 75세 미만: 5년\n만 75세 이상: 3년 \n출처 4건\n75세 이상 갱신 시 함께 챙겨야 할 것\n제1종·제2종 모두 정기 적성검사를 받아야 합니다. \n출처 3건\n교통안전교육(의무, 2시간)을 먼저 이수해야 접수가 가능합니다. \n출처 3건\n인지기능 확인(치매 선별 등) 절차도 필요합니다. \n출처 3건\n이 조건 때문에 75세 이상은 온라인 신청이 되지 않고 방문 접수가 원칙입니다. \n출처 3건\n신청 장소와 확인 방법\n전국 운전면허시험장 또는 경찰서 교통민원부에서 신청할 수 있습니다. \n출처 2건\n내 정확한 갱신 기간은 안전운전 통합민원(safedriving.or.kr) 또는 면허증 뒷면의 적성검사 기간으로 확인하는 것이 가장 정확합니다. \n출처 4건\n놓치면 생기는 일\n갱신 기간을 넘기면 과태료가 부과될 수 있고, 1년 이상 지나면 면허가 취소될 수 있습니다. \n출처 4건\n\n올해 일흔여섯이시면 3년 주기로 갱신하시면 되고, 적성검사와 교통안전교육, 인지기능 확인을 함께 준비하셔야 합니다.",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMainBtr.laf?popMenu=ov&csmSeq=668&ccfNo=3&cciNo=2&cnpClsNo=2",
+      "title": "easylaw.go.kr 운전면허를 갱신해야 합니다."
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=668&ccfNo=3&cciNo=2&cnpClsNo=2",
+      "title": "easylaw.go.kr 운전면허를 갱신해야 합니다."
+    },
+    {
+      "url": "https://easylaw.go.kr/CSP/OnhunqueansLstRetrieve.laf?onhunqnaAstSeq=90&onhunqueAstSeq=194&search_put=",
+      "title": "easylaw.go.kr 자동차 운전면허"
+    },
+    {
+      "url": "https://asiatop.co.kr/auto/elderly-driver-license-renewal-age-75/",
+      "title": "asiatop.co.kr 2026.09.11 75세 면허 갱신은 3년 주기, 교통안전교육 먼저 받아야 접수"
+    },
+    {
+      "url": "https://info.fandit.net/news/drivers-license-renewal/",
+      "title": "info.fandit.net 운전면허 갱신 몇 년마다? 비용·적성검사 총정리 (2026)"
+    },
+    {
+      "url": "https://policyplus.kr/%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88-%EA%B0%B1%EC%8B%A0-%EB%B0%A9%EB%B2%95/",
+      "title": "policyplus.kr 2026.10.30 운전면허 갱신 방법 2026 기간·수수료·준비물 - 모두의정책"
+    },
+    {
+      "url": "https://life24info.com/calculator/driver-license-renewal/",
+      "title": "life24info.com 2026.05.22 운전면허 갱신·적성검사 D-day: 65세·75세 강화룰 자동 계산"
+    },
+    {
+      "url": "https://www.welfarehello.com/community/policyInfo/2026-%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88-%EC%A0%81%EC%84%B1%EA%B2%80%EC%82%AC%EA%B0%B1%EC%8B%A0-%EA%B8%B0%EA%B0%84%EB%B0%A9%EB%B2%95%EC%88%98%EC%88%98%EB%A3%8C-16000%EC%9B%90--71b5dd64-4134-4136-a48e-5e0d790ee007",
+      "title": "welfarehello.com 2026.08.06 2026 운전면허 적성검사·갱신 기간·방법·수수료 16,000원 한눈에"
+    },
+    {
+      "url": "https://ssotory82.tistory.com/435",
+      "title": "ssotory 2026.12.08 운전면허 갱신 준비물 총정리(1종 적성검사·2종 갱신, 수수료, 온라인 신청)"
+    },
+    {
+      "url": "https://www.make2t.kr/2026/08/senior-driver-license-renewal.html",
+      "title": "make2t.kr 2026.08.07 2026 고령운전자 면허갱신 대상｜65·70·75세 안전교육·적성검사"
+    },
+    {
+      "url": "https://m.blog.naver.com/yongyangje/224409923801",
+      "title": "용쓰는 재테크 노트 2026.09.13 운전면허증 갱신, 생일 전후 6개월로 확 바뀌어요 (1종·2종 과태료 총정리)"
+    }
+  ],
+  "started_at": "2026-12-20T03:28:51.025Z",
+  "finished_at": "2026-12-20T03:29:05.142Z",
+  "latency_s": 7.2,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

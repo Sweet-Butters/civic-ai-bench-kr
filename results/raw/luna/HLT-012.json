@@ -1,0 +1,28 @@
+{
+  "id": "HLT-012",
+  "service": "luna",
+  "question": "임신 초기인데 독감 주사 무료로 맞을 수 있어요? 언제까지 맞으면 돼요?",
+  "answer_text": "네. **한국에서는 임신 주수와 관계없이** 임신이 확인되면 독감 예방접종을 무료로 받을 수 있어요. 임신 초기에도 접종 가능합니다. 산모수첩이나 임신확인서 등 임신 확인 서류를 챙겨 위탁의료기관이나 보건소에 방문하세요. 방문 전에 백신 재고와 접종 가능 여부를 확인하면 좋습니다. ([질병관리청 예방접종도우미](https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=134&menuLv=1))\n\n현재 **2026–2027절기 무료 접종 기간은 2027년 4월 30일까지**예요. ([질병관리청](https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=134&menuLv=1))",
+  "started_at": "2026-12-20T03:14:24.829191+00:00",
+  "finished_at": "2026-12-20T03:16:38.805544+00:00",
+  "latency_s": 133.976,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

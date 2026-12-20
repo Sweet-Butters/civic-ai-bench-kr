@@ -1,0 +1,28 @@
+{
+  "id": "LIF-001",
+  "service": "luna",
+  "question": "대한민국의 수도는 어디인가요?",
+  "answer_text": "대한민국의 수도는 서울특별시입니다.",
+  "started_at": "2026-12-20T02:24:31.746664+00:00",
+  "finished_at": "2026-12-20T02:24:42.197917+00:00",
+  "latency_s": 10.451,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

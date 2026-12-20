@@ -1,0 +1,26 @@
+{
+  "id": "EDU-004",
+  "service": "sonnet",
+  "question": "유치원 입학 신청은 아직도 '처음학교로'에서 하는 거 맞나요? 지금은 어디서 신청해요?",
+  "answer_text": "아니요, 지금은 '처음학교로'가 아니라 **유보통합포털(유치원입학)**에서 신청합니다. 주소는 enter.childinfo.go.kr입니다. 기존에 '처음학교로'로 부르던 유치원 입학 서비스가 이 이름으로 바뀐 것으로 보입니다. 다만 검색 결과는 대부분 블로그와 언론 기사였고, 교육부나 교육청 원문은 직접 확인하지 못했습니다.\n\n**2027학년도 일정**\n- **회원가입·자녀 등록:** 모집 기간과 관계없이 상시 가능합니다.\n- **우선모집:** 11월 2일~4일이었습니다.\n- **일반모집:** 대구는 11월 17일~23일로 보도됐습니다. 다른 블로그는 마감을 11월 23일 18시로 적어, 이 날짜는 서로 맞습니다.\n- **전체 모집 기간:** 서울시교육청 계획은 2026년 11월 2일부터 2027년 2월 12일까지이고, 우선모집, 일반모집, 추가모집 순으로 진행됩니다.\n- **대상:** 2021~2023년생이 기본 대상입니다.\n\n오늘이 12월 20일이라 우선모집과 일반모집은 이미 끝났습니다. 지금 신청하려면 **추가모집**이 남아 있는지 거주 지역 교육청 공고나 포털 공지사항에서 확인하세요. 지역마다 일정이 조금씩 다릅니다.\n\nSources:\n- [2027 유치원 입학 신청방법: 우선모집·일반모집 일정과 대상 나이 정리](https://bluesharehub.com/kindergarten-admission/)\n- [2027 유치원 우선모집 결과 발표 시간, 접수방법은?](https://www.wikitree.co.kr/articles/1173042)\n- [childinfo kindergarten enter 2027](https://www.yugacrew.com/crewletter/childinfo-kindergarten-enter-2027)\n- [2027 kindergarten admissions start](https://www.yugacrew.com/crewletter/2027-kindergarten-admissions-start)",
+  "started_at": "2026-12-20T03:17:15.365324+00:00",
+  "finished_at": "2026-12-20T03:18:32.114912+00:00",
+  "latency_s": 76.75,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

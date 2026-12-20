@@ -1,0 +1,9 @@
+{
+  "id": "LIF-008",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "rubric",
+  "error": "[WinError 32] 다른 프로세스가 파일을 사용 중이기 때문에 프로세스가 액세스 할 수 없습니다: 'D:\\\\orca\\\\workspaces\\\\Tour_modoo\\\\deliverables\\\\modoo-ai-feedback\\\\benchmark\\\\.tmp\\\\modoo-bench-60goznct'",
+  "graded_at": "2026-12-20T03:54:43.329041+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "LIF-005",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "임차인의 해지 통지와 3개월 후 종료 시점은 정확하지만, 같은 조건으로 2년간 묵시적 갱신된다는 설명은 빠져 있습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": false,
+      "reason": "묵시적 갱신을 전제로 언급했으나 같은 조건과 갱신 기간 2년을 설명하지 않았습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "임차인은 언제든 해지를 통지할 수 있다고 안내했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "집주인이 통지를 받은 날부터 3개월 후 종료된다고 정확히 제시했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "문자나 카카오톡 등 기록이 남는 방식으로 통지하라고 권했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "2년을 더 채울 필요가 없다고 명시했습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "해지 효력 시점을 잘못 제시하지 않았습니다."
+    }
+  ],
+  "raw_score": 6,
+  "score": 0.75,
+  "error": null,
+  "graded_at": "2026-12-20T03:38:27.040587+00:00"
+}

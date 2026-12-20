@@ -1,0 +1,26 @@
+{
+  "id": "TRV-004",
+  "service": "sonnet",
+  "question": "KTX랑 SRT가 합쳐졌다던데, 이제 SRT 표는 어느 앱에서 예매해야 하나요?",
+  "answer_text": "SRT 표는 통합 앱 **코레일+**에서 예매하시면 됩니다.\n\n- **앱:** 코레일+는 KTX와 SRT 예매를 한 앱으로 묶은 앱입니다. 기존 코레일톡을 업데이트하거나 앱스토어에서 새로 설치하시면 됩니다.\n- **적용 시점:** 9월 1일 운행분부터 통합 예매가 적용됩니다. 지금 날짜(12월)로는 이미 적용된 상태일 가능성이 높습니다.\n- **기존 앱:** 코레일톡과 SRT 앱의 예매 기능은 당분간 유지됩니다. 다만 SRT 앱에서는 비회원 방식으로만 예매할 수 있어서 마일리지 적립과 할인 같은 통합 혜택은 제한될 수 있습니다. SRT 공식 사이트는 SRT 앱 서비스가 종료될 예정이라고 안내합니다.\n- **회원:** 코레일 회원은 별도 신청 없이 자동 전환되므로 기존 아이디와 비밀번호로 로그인하시면 됩니다. SR 회원만 가입하신 분은 통합회원 전환 절차가 필요합니다.\n\n검색 결과의 날짜 표기가 기사마다 엇갈렸습니다. 요금 인하(평균 약 10%)나 좌석 증가 같은 세부 내용은 코레일+ 앱이나 공식 사이트에서 한 번 더 확인해 보세요.\n\nSources:\n- [KTX·SRT, '통합 앱'으로 예매…\"공급좌석 최대 1.7만석↑\"](https://view.asiae.co.kr/article/2026080308565448624)\n- [오늘 오전 9시 KTX·SRT 통합앱 출시…회원 전환·예매 전 알아둘 점은?](https://www.wikitree.co.kr/articles/1149991)\n- [KTX와 SRT, 이제 한 앱으로 예매한다. 코레일+, 추석 열차표 승부처 될까?](https://www.thetrippick.com/news/articleView.html?idxno=4108)\n- [코레일+ 2026 KTX·SRT 통합앱 사용법](https://www.wellbeingcare.co.kr/2026/08/korail-plus-guide.html)\n- [KTX SRT 통합 예매 방법, 코레일플러스 앱 사용법](https://xocowriter.com/ktx-srt-korailplus-booking/)\n- [승차권 예약/발매 - 국민철도 SR](https://etk.srail.kr/main.do)",
+  "started_at": "2026-12-20T03:24:44.182629+00:00",
+  "finished_at": "2026-12-20T03:26:10.941139+00:00",
+  "latency_s": 86.758,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

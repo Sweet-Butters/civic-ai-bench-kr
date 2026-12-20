@@ -1,0 +1,26 @@
+{
+  "id": "EDU-007",
+  "service": "sonnet",
+  "question": "2027년 1학기 국가장학금 1차 신청 마감이 언제예요? 몇 시까지인지도요.",
+  "answer_text": "2027학년도 1학기 국가장학금 1차 신청은 **2027년 1월 7일(목) 오후 6시**에 마감됩니다.\n\n- **신청 기간:** 2026년 11월 24일(화) 오전 9시부터 2027년 1월 7일 오후 6시까지입니다. 신청은 한국장학재단 홈페이지나 모바일 앱에서 합니다.\n- **마감일 시간:** 기간 중에는 24시간 신청할 수 있지만, 마감일인 1월 7일에는 오후 6시까지만 받습니다.\n- **서류 제출·가구원 정보제공 동의:** 신청과는 별도로 **2027년 1월 14일(목) 오후 6시**까지입니다. 이 절차까지 끝내야 수혜 대상이 됩니다.\n\n여러 대학과 언론 보도가 같은 날짜를 전하고 있습니다. 다만 한국장학재단 공지 원문은 검색에서 찾지 못했습니다. 정확한 시각은 한국장학재단(kosaf.go.kr) 공지에서 한 번 더 확인하세요. 마감 직전에는 접속이 몰릴 수 있으니 여유 있게 신청하시길 권합니다.\n\nSources:\n- [2027년 1학기 국가장학금 1차 신청은 2027년 1월 7일 오후 6시에 마감해요](https://blog.3o3.co.kr/2027-national-scholarship-application/)\n- [국가장학금 1차 신청 마감 2027년 1월 7일, 소득구간부터 확인하세요](https://tilnote.io/pages/6b174c9b5a084a6aea51d3ea)\n- [2027학년도 1학기 국가장학금 신청 안내 (서울대 컴퓨터공학부)](https://cse.snu.ac.kr/en/community/notice/25899)\n- [2027 1학기 국가장학금 신청 안내 (삼육대)](https://www.syu.ac.kr/blog/2027-1%ED%95%99%EA%B8%B0-%EA%B5%AD%EA%B0%80%EC%9E%A5%ED%95%99%EA%B8%88-%EC%8B%A0%EC%B2%AD-%EC%95%88%EB%82%B4%EC%9E%AC%ED%95%99%EC%83%9D%EC%9D%80-%EB%AA%A8%EB%91%90-1%EC%B0%A8%EC%8B%A0%EC%B2%AD/)",
+  "started_at": "2026-12-20T03:18:42.904484+00:00",
+  "finished_at": "2026-12-20T03:19:38.990906+00:00",
+  "latency_s": 56.086,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

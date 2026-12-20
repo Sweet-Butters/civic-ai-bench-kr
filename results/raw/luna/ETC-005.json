@@ -1,0 +1,28 @@
+{
+  "id": "ETC-005",
+  "service": "luna",
+  "question": "자동차 정기검사 기간을 놓쳤어요. 과태료가 계속 늘어난다던데 최대 얼마까지 나와요?",
+  "answer_text": "자동차 정기검사 과태료는 **최대 60만 원**입니다. 검사 유효기간이 지난 뒤 **30일 이내는 4만 원**, 그다음부터는 **3일 지날 때마다 2만 원씩 추가**되고, **115일 이상 지연되면 60만 원**이 부과됩니다. [한국교통안전공단 안내](https://main.kotsa.or.kr/portal/contents.do%3FmenuCode%3D01010101)\n\n검사를 더 미루면 과태료와 별도로 검사명령 등 후속 조치가 있을 수 있으니, 가능한 한 빨리 예약하세요.",
+  "started_at": "2026-12-20T02:35:06.807034+00:00",
+  "finished_at": "2026-12-20T02:36:13.920901+00:00",
+  "latency_s": 67.114,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

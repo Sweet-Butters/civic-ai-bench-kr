@@ -1,0 +1,12 @@
+{
+  "id": "ETC-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "소비자 상담 전화번호 1372를 정확히 안내했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:03:48.816505+00:00"
+}

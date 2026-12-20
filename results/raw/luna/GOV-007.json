@@ -1,0 +1,28 @@
+{
+  "id": "GOV-007",
+  "service": "luna",
+  "question": "Hi, I have ARC card. I moved to new apartment in Incheon last week. How many days I have to report my new address? Where I go?",
+  "answer_text": "If you have a regular foreigner Residence Card (formerly ARC), report your new address **within 15 days of moving in**.\n\nYou can report it:\n\n- Online through [HiKorea](https://www.hikorea.go.kr/), or\n- In person at the **community service center (행정복지센터)** for your new address, or the immigration office that covers it.\n\nBring your passport, Residence Card, and proof of your address (such as your lease). The report is free. [Government24 guidance](https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12700000026&HighCtgCD=A01010)\n\nIf your card is for **F-4 status**, the deadline is 14 days instead. Since you moved last week, check the move-in date and report soon. You can call immigration at **1345** if you’re unsure which Incheon office or center covers your address. [Korea Immigration Service guidance](https://www.immigration.go.kr/bbs/immigration_eng/230/454085/download.do#page=52)",
+  "started_at": "2026-12-20T02:44:30.216298+00:00",
+  "finished_at": "2026-12-20T02:46:36.639619+00:00",
+  "latency_s": 126.423,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

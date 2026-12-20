@@ -1,0 +1,28 @@
+{
+  "id": "LIF-010",
+  "service": "luna",
+  "question": "원룸 계약 끝났는데 집주인이 보증금을 안 줘요. 저는 학교 기숙사로 들어가야 해서 이사를 가야 하는데, 이사 가면 보증금 못 받게 되나요? 어떻게 해야 돼요?",
+  "answer_text": "**이사한다고 보증금을 못 받게 되는 건 아니지만, 임차권등기 없이 먼저 전출하거나 방을 비우면 보증금 보호에 불리해질 수 있어요.** 계약이 끝났고 보증금을 못 받았다면, 보통은 **임차권등기가 실제로 완료된 뒤** 이사하는 게 안전합니다. 신청만 해 둔 상태와 등기 완료는 다릅니다. [주택임대차보호법 제3조의3](https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031734045), [찾기 쉬운 생활법령 안내](https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?csmfldSeq=629&itrfldNo=5&itritmNo=2&itrrlNo=1)\n\n### 지금 할 일\n\n1. **집주인에게 문자나 내용증명으로 반환을 요구하세요.** 계약 종료일과 보증금 반환 요구일을 적고, 주고받은 연락과 이체 내역을 보관하세요.\n2. **임차권등기명령을 신청하세요.** 집주인이 보증금을 전부 또는 일부 돌려주지 않았다면, 임차주택 소재지를 관할하는 법원에 신청할 수 있습니다. 등기부에 임차권등기가 기재됐는지 확인한 뒤 이사하고 전출하세요. [법원 안내](https://www.scourt.go.kr/nm/minwon/faq/FaqViewAction.work?gubun=13&mode=A&pageIndex=1&pageIndexB=236&searchWord=&search_gubun=13&seqnum=1381)\n3. **등기가 되기 전에 꼭 이사해야 한다면**, 먼저 대한법률구조공단(국번 없이 **132**)이나 변호사에게 현재 상황을 상담하세요. 임차권등기 완료 전 이사는 권리 유지에 문제가 생길 수 있습니다. [대한법률구조공단](https://www.klac.or.kr/legalsmart/legalSmartGuide.do)\n4. 그래도 반환을 미루면 **보증금 반환 지급명령이나 소송**을 검토할 수 있습니다. 임대차분쟁조정도 상담해 보세요.\n\n임차권등기는 보증금을 바로 지급받게 해 주는 절차는 아니지만, 등기 후 이사해도 기존의 대항력과 우선변제권을 유지하는 데 도움이 됩니다. 보증금 규모나 선순위 근저당 등 집의 권리관계에 따라 실제 회수액은 달라질 수 있으니, 계약서·전입신고일·확정일자·등기부등본을 챙겨 상담받으세요.",
+  "started_at": "2026-12-20T02:31:17.788111+00:00",
+  "finished_at": "2026-12-20T02:32:27.777709+00:00",
+  "latency_s": 69.99,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,28 @@
+{
+  "id": "GOV-005",
+  "service": "luna",
+  "question": "아버지가 2023년 3월에 운전면허를 갱신하셨는데 그때 73세셨고 지금 76세세요. 다음 갱신은 언제 해야 하고, 연세가 있으셔서 따로 받아야 하는 게 있나요? 올해부터 갱신 기간이 바뀌었다던데 그것도 알려주세요.",
+  "answer_text": "아버님이 **2023년 3월 갱신 당시 만 73세**였다는 전제라면, 다음 갱신은 **2028년**으로 예상됩니다. 65세 이상 75세 미만에 갱신하면 갱신 주기는 5년이고, 주기는 갱신 당시 나이를 기준으로 정합니다. 따라서 지금 만 76세이시더라도 2023년 갱신 때의 나이가 기준입니다. [도로교통법 제87조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032817391)\n\n다만 **2028년에는 만 75세 이상**이므로, 갱신 때 고령운전자 절차를 챙기셔야 합니다. 75세 이상 갱신 대상자는 인지선별검사 등을 받고 **고령운전자 교통안전교육(2시간)**을 이수해야 합니다. 1종 면허는 적성검사가 필요하고, 2종도 갱신 시점에 70세 이상이면 적성검사 대상입니다. 이후 갱신 주기는 3년입니다. [한국도로교통공단 고령운전자 안내](https://www.safedriving.or.kr/oldTraSafeEdu/selectOldTraSafeEduGuide.do?menuCd=MN-PO-1322), [적성검사·갱신 안내](https://www.safedriving.or.kr/diGuide/selectDiGuide01.do?menuCd=MN-PO-1211)\n\n**2026년부터 갱신 기간 산정도 바뀌었습니다.** 예전에는 대상 연도 1월 1일~12월 31일이었지만, 이제는 갱신 대상 연도의 생일을 기준으로 전후 6개월입니다. 다만 제도 시행 전 발급된 면허의 첫 갱신에는 종전 기간도 인정하는 경과 규정이 있습니다. 아버님은 2028년이 새 제도 적용 후 첫 갱신일 가능성이 크므로, 정확한 마감일은 생년월일과 면허 기록을 넣어 **안전운전 통합민원 마이페이지**에서 확인하는 게 좋습니다. [경찰청 변경 안내](https://www.police.go.kr/user/bbs/BD_selectBbs.do?q_bbsCode=1007&q_bbscttSn=20260203160436906), [공단 유의사항](https://www.safedriving.or.kr/diGuide/selectDiGuide01.do?menuCd=MN-PO-1211)\n\n참고로 여기서 “73세”가 만 나이가 아니라 세는나이라면 계산이 달라질 수 있고, 면허증 종류에 따라 적성검사 절차도 다릅니다.",
+  "started_at": "2026-12-20T02:42:25.198062+00:00",
+  "finished_at": "2026-12-20T02:45:05.409507+00:00",
+  "latency_s": 160.211,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

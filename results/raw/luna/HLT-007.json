@@ -1,0 +1,28 @@
+{
+  "id": "HLT-007",
+  "service": "luna",
+  "question": "종합감기약(판콜에이) 먹고 있는데 머리가 아파서 타이레놀도 같이 먹어도 돼요? 오늘 저녁에 술자리도 있어요",
+  "answer_text": "**타이레놀은 지금 추가로 드시지 마세요.** 판콜에이 한 병(30mL)에 이미 아세트아미노펜 300mg이 들어 있어, 타이레놀을 더하면 같은 성분을 중복 복용하게 됩니다. [판콜에이 성분 정보](https://kada.health.kr/result_drug_kpic?drug_code=A11AHHHHH0022&herbal=0) [식약처 타이레놀 제품 정보](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetailCache?cacheSeq=202106092aupdateTs2026-09-17+01%3A52%3A58.0b)\n\n오늘 술자리도 **가능하면 술은 건너뛰세요.** 아세트아미노펜 복용 중 음주는 간에 부담을 줄 수 있고, 감기약 성분 때문에 졸림이 더해질 수도 있습니다. 판콜에이를 언제 얼마나 드셨는지, 다른 약도 복용했는지에 따라 주의가 달라지니 약사에게 확인하기 전까지 타이레놀이나 다른 진통제를 추가하지 않는 편이 안전합니다.\n\n이미 타이레놀까지 복용했거나, 권장량을 넘겼을 가능성이 있으면 증상이 없어도 약사·의료기관에 바로 문의하세요.",
+  "started_at": "2026-12-20T03:11:12.523847+00:00",
+  "finished_at": "2026-12-20T03:12:41.494978+00:00",
+  "latency_s": 88.971,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "id": "WEL-009",
+  "service": "eeum",
+  "question": "중증장애인 기초수급자면 2026년 장애인연금 한 달에 최대 얼마예요?",
+  "answer_text": "2026년 기준 중증장애인이자 기초생활수급자(생계·의료급여)라면 장애인연금으로 월 최대 43만 9,700원을 받을 수 있습니다. \n출처 2건\n\n기초급여: 월 34만 9,700원 \n출처 2건\n부가급여: 월 9만 원(생계·의료급여 수급자, 65세 미만 기준) \n출처 3건\n두 급여를 합친 금액이 월 최대 43만 9,700원입니다. \n출처 2건\n\n다만 실제 지급액은 가구 상황, 부부감액, 소득인정액 등에 따라 달라질 수 있습니다. \n출처 2건\n\n2026년 장애인연금 부가급여 65세 이상·보장시설 수급자별 지급액 차이",
+  "sources": [
+    {
+      "url": "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=916&ccfNo=2&cciNo=2&cnpClsNo=1",
+      "title": "easylaw.go.kr 「장애인연금법」에 따른 장애인연금"
+    },
+    {
+      "url": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488505&tag=&nPage=1",
+      "title": "mohw.go.kr 2026.01.05 2026년 1월부터 장애인연금 월 최대 43만 9,700원 지급 < 전체 < 보도자료 < 알림 : 힘이 되는 평생 친구, 보건복지부"
+    },
+    {
+      "url": "https://govmoney.kr/2026-%EC%9E%A5%EC%95%A0%EC%9D%B8%EC%97%B0%EA%B8%88/",
+      "title": "govmoney.kr 2026.06.02 2026 장애인연금 — 인상된 금액·수급 자격·신청 방법 총정리"
+    }
+  ],
+  "started_at": "2026-12-20T04:01:47.294Z",
+  "finished_at": "2026-12-20T04:02:00.488Z",
+  "latency_s": 6.8,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

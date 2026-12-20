@@ -1,0 +1,49 @@
+{
+  "id": "LIF-003",
+  "service": "adot",
+  "question": "가게 앞에 소화전이 있는데 손님 차가 거기 잠깐 서 있어도 되나요? 소화전에서 몇 미터까지 주정차 금지예요?",
+  "answer_text": "소화전 앞 5미터 이내는 잠깐 정차(5분 이내)도 안 돼요. 주차뿐 아니라 정차도 도로교통법으로 금지되어 있어서, 비상등을 켜고 잠깐 세워도 과태료 대상이에요.\n\n과태료는 소화전 주변에 주정차 금지 표지·적색노면표시가 있으면 승용차 8만 원, 표시가 없으면 4만 원이고, 소방차 통행을 막으면 강제 이동까지 될 수 있어요. 손님 차가 가게 앞에 서더라도 소화전에서 5m 안쪽이면 신고로 과태료가 붙을 수 있으니, 소화전 앞이 아니라 가게 옆이나 앞 여유 공간으로 안내하시는 게 안전해요.\n\n혹시 가게가 어느 동네인지 알려주시면, 그 지역 단속 기준이나 주변 대체 정차 가능 공간을 더 찾아볼게요.",
+  "sources": [
+    {
+      "title": "소화전 인근 불법 주차 신고 가능 문의 - 네이버 지식iN",
+      "url": "https://m.kin.naver.com/qna/dirs/8110302/docs/325850702?enc=utf8&answerNo=2"
+    },
+    {
+      "title": "\"5미터 이내는 정차도 주차도 금지\" 소화전 주차 과태료 — 승용 8만원 ...",
+      "url": "https://blog.snhnts.com/post/hydrant-five-meter-fire-law"
+    },
+    {
+      "title": "교차로 모퉁이와 소화전 앞, 단속사진에서 5미터를 어떻게 확인할까",
+      "url": "https://onesam.kr/guides/appeals-guide-137/"
+    },
+    {
+      "title": "6대 불법 주정차 신고법·과태료 총정리",
+      "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148918697"
+    },
+    {
+      "title": "\"소화전 앞 불법 주차, 신고하면 어떻게 될까?",
+      "url": "https://blog7908.tistory.com/entry/%EC%86%8C%ED%99%94%EC%A0%84-%EC%95%9E-%EB%B6%88%EB%B2%95-%EC%A3%BC%EC%B0%A8-%EC%8B%A0%EA%B3%A0%ED%95%98%EB%A9%B4-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%90%A0%EA%B9%8C"
+    },
+    {
+      "title": "주정차 금지 장소·거리와 과태료 총정리 (2026)",
+      "url": "https://koreadrivingtest.com/guide/parking/"
+    },
+    {
+      "title": "\"비상등 켰죠? 과태료 내세요\" 운전자들 8만원 고지서 받은 이유.",
+      "url": "https://m.blog.naver.com/sg90929/224445071306"
+    },
+    {
+      "title": "주차 금지 구역은 몇 미터일까? 교차로 5m, 건널목 10m 등 '주차해서는 안 ...",
+      "url": "https://note.com/right_quoll9367/n/nab0ed4397c61?hl=ko"
+    }
+  ],
+  "started_at": "2026-12-20T03:12:50.198Z",
+  "finished_at": "2026-12-20T03:13:03.492Z",
+  "latency_s": 7.5,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

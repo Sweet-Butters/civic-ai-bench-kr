@@ -1,0 +1,28 @@
+{
+  "id": "TRV-005",
+  "service": "luna",
+  "question": "해외에서 여권 잃어버리거나 사고 나면 우리나라 영사콜센터에 전화하라던데, 해외에서 거는 번호가 뭐예요?",
+  "answer_text": "해외에서는 **+82-2-3210-0404**로 전화하시면 됩니다. 영사안전콜센터는 **24시간 운영**합니다. ([외교부 해외안전여행](https://0404.go.kr/bbs/contsPst/MST0000000000105/5/detail))",
+  "started_at": "2026-12-20T03:26:10.963183+00:00",
+  "finished_at": "2026-12-20T03:27:14.854227+00:00",
+  "latency_s": 63.891,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "id": "TRV-009",
+  "service": "sonnet",
+  "question": "올해 받은 문화누리카드에 돈이 좀 남았는데 언제까지 써야 해요?",
+  "answer_text": "**2026년 12월 31일(목)까지**입니다. 오늘이 12월 20일이니 열하루 남았습니다.\n\n- **사용 기간:** 2026년 2월 2일부터 12월 31일까지입니다. 마감일 당일 밤 11시 59분까지 쓸 수 있다는 안내도 있는데, 이 시각은 블로그에서 본 내용이라 공식 확인은 못 했습니다.\n- **남은 돈:** 기간이 지나면 지원금 잔액은 소멸합니다. 다음 해로 넘어가지 않고, 현금으로 돌려받을 수도 없습니다.\n- **재충전·발급:** 신청은 11월 30일에 마감됐습니다. 지금은 새로 충전할 수 없고, 카드에 남은 금액만 쓸 수 있습니다.\n- **본인이 따로 충전한 돈:** 이 돈이 소멸 대상인지는 자료마다 말이 다릅니다. 강동구청 안내를 인용한 블로그는 소멸 대상이 지원금뿐이라고 했고, 다른 블로그들은 전액 소멸이라고 했습니다. 본인충전금이 있으면 문화누리카드 고객센터(1544-3412)에 물어보세요.\n\n잔액은 문화누리카드 홈페이지(mnuri.kr)나 앱, 전화(ARS)로 볼 수 있습니다. 쓸 곳은 도서, 공연·영화 관람, 국내 여행, 체육시설 같은 문화·여행·체육 분야 가맹점입니다.\n\nSources:\n- [2026 통합문화이용권(문화누리카드) 사용처‧가맹점 안내 (강남구)](https://www.gangnam.go.kr/board/B_000001/1076711/view.do)\n- [문화체육관광부 문화누리카드 정책 안내](https://www.mcst.go.kr/kor/s_policy/subPolicy/cultureart/cultureart06.jsp?pSeq=6)\n- [문화누리카드 2026년 12월 31일 잔액 소멸 (tilnote)](https://tilnote.io/pages/6b205b3529e6e777e338cbff)\n- [2026 문화누리카드 15만원 잔액 계산과 활용법](https://www.tndlrs.com/2026/10/culture-nuri-card-calc-guide-2026.html)",
+  "started_at": "2026-12-20T03:28:17.375120+00:00",
+  "finished_at": "2026-12-20T03:29:20.610905+00:00",
+  "latency_s": 63.236,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

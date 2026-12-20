@@ -1,0 +1,25 @@
+{
+  "id": "LIF-006",
+  "service": "eeum",
+  "question": "Hi, I'm a foreigner with an alien registration card. I'm moving to a new apartment in another district next month. How many days do I have to report my new address?",
+  "answer_text": "If you are a registered foreigner with an alien registration card, you must report your change of residence within 15 days from the date you move in to the new address. \n출처 2건\n\nWhere to report\n\nYou can report to the head of the Si/Gun/Gu or Eup/Myeon/Dong at your new residence, or to the local immigration office that has jurisdiction over the new address. \n\nWhat to bring\n\nWhen you report, you generally submit your alien registration card, and the office records the change of residence and returns it. \n\nImportant points\nThe 15-day deadline is counted from the date you move in, not from the date you sign a lease or pack. \nA Korean spouse or household member filing a move-in report does not automatically update your foreigner registration record, so you still need to file your own residence change report. \n출처 2건\nIf you are a visiting compatriot (F-4), the general guidance in some official materials distinguishes a 14-day period for that case, so you should check the rule that applies to your status. \nIf you are unsure about the deadline or the correct office, confirm the current procedure with 1345 or the relevant office before the deadline passes. ",
+  "sources": [
+    {
+      "url": "https://visa.ambitstock.com/posts/chelyuji-byeongyeong-15il/",
+      "title": "visa.ambitstock.com 체류지 변경신고, 전입한 날부터 며칠인가"
+    },
+    {
+      "url": "https://m.blog.naver.com/beyond_kr/224505330684",
+      "title": "국경너머 2026.12.06 외국인 배우자도 전입신고 한 번이면 될까?｜권익위 권고와 이사·건강보험 확인법"
+    }
+  ],
+  "started_at": "2026-12-20T03:16:13.873Z",
+  "finished_at": "2026-12-20T03:16:24.874Z",
+  "latency_s": 5.4,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

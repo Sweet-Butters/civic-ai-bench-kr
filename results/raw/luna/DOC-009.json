@@ -1,0 +1,28 @@
+{
+  "id": "DOC-009",
+  "service": "luna",
+  "question": "Please write an English email to our buyer, Ms. Sample at Example Trading, telling her that shipment of order No. 2026-118 will be delayed from December 22 to January 5 because of a port congestion issue. Apologize, and offer a 3% discount on this order. Keep it professional and short.",
+  "answer_text": "**Subject:** Shipment Delay for Order No. 2026-118\n\nDear Ms. Sample,\n\nWe apologize, but due to port congestion, shipment of order No. 2026-118 will be delayed from December 22 to January 5.\n\nTo make up for the inconvenience, we’d like to offer a 3% discount on this order. Thank you for your understanding.\n\nBest regards,  \n[Your Name]",
+  "started_at": "2026-12-20T02:57:16.790945+00:00",
+  "finished_at": "2026-12-20T02:58:49.370428+00:00",
+  "latency_s": 92.579,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

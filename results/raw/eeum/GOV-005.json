@@ -1,0 +1,15 @@
+{
+  "id": "GOV-005",
+  "service": "eeum",
+  "question": "아버지가 2023년 3월에 운전면허를 갱신하셨는데 그때 73세셨고 지금 76세세요. 다음 갱신은 언제 해야 하고, 연세가 있으셔서 따로 받아야 하는 게 있나요? 올해부터 갱신 기간이 바뀌었다던데 그것도 알려주세요.",
+  "answer_text": "",
+  "sources": [],
+  "started_at": null,
+  "finished_at": "2026-12-20T03:40:07.523Z",
+  "latency_s": null,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true
+  },
+  "error": "exception: page.evaluate on Page p9 timed out after 15000ms and the Page is still unresponsive, even after Page.stopLoading, so its renderer is probably hung. Execution could not be confirmed stopped; continue on a new Page from task.newPage(), or close this Page and open it again."
+}

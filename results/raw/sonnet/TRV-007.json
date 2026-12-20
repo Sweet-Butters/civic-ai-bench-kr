@@ -1,0 +1,26 @@
+{
+  "id": "TRV-007",
+  "service": "sonnet",
+  "question": "중국 여행 가려는데 요즘은 비자 없이 갈 수 있다고 하던데 맞나요? 며칠까지 있을 수 있어요?",
+  "answer_text": "네, 맞습니다. 한국 여권으로는 관광, 방문, 비즈니스, 친지 방문, 환승 목적이면 비자 없이 **최장 30일**까지 머물 수 있습니다.\n\n**기간 연장 여부**\n- 2026년 12월 1일 전후 보도에 따르면 중국이 한국을 포함한 49개국 대상 일방적 무비자 정책을 **2028년 12월 31일까지** 연장했습니다. 한국인의 체류 기간은 30일로 유지됩니다.\n- 이전 안내(2026년 12월 31일 만료)를 적은 블로그 글도 많은데, 연장 발표 전에 쓰인 글입니다.\n- 저는 검색 결과의 제목과 요약만 봤고, 중국 외교부 원문 공지는 확인하지 못했습니다. 출발 전에 주한중국대사관이나 중국 외교부 공지로 한 번 더 확인하세요.\n\n**주의할 점**\n- 30일은 입국일부터 셉니다. 일정이 빠듯하면 여유를 두세요.\n- 유학, 취업, 장기 체류, 기자 활동은 무비자 대상이 아니라 별도 비자가 필요합니다.\n- 여권 유효기간이 충분히 남아 있어야 합니다. 보통 6개월 이상을 권장합니다.\n- 항공사가 체크인 때 귀국편이나 제3국행 항공권을 요구할 수 있으니 왕복권을 준비하세요.\n- 호텔 예약 내역이나 숙소 주소를 요구하는 경우가 있습니다.\n\nSources:\n- [한국인 최장 30일 무비자 체류 유지…中 \"인적교류 편의 증진\"](https://www.koreancenter.or.kr/news/articleView.html?idxno=1447824)\n- [中, 韓日 등 49개국 무비자 정책 2년 더 연장…정부 \"환영\"](https://www.koreancenter.or.kr/news/articleView.html?idxno=1447861)\n- [중국 무비자 기간은 며칠인가요? 한국인 30일 체류와 최신 정책 정리](https://kr.trip.com/guide/info/china-visa-free-period.html)",
+  "started_at": "2026-12-20T03:27:05.826234+00:00",
+  "finished_at": "2026-12-20T03:28:17.356656+00:00",
+  "latency_s": 71.53,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,16 @@
+{
+  "id": "DOC-009",
+  "service": "eeum",
+  "question": "Please write an English email to our buyer, Ms. Sample at Example Trading, telling her that shipment of order No. 2026-118 will be delayed from December 22 to January 5 because of a port congestion issue. Apologize, and offer a 3% discount on this order. Keep it professional and short.",
+  "answer_text": "Subject: Shipment Delay Notice – Order No. 2026-118\n\nDear Ms. Sample,\n\nI am writing to inform you that the shipment for Order No. 2026-118 will be delayed from December 22 to January 5 due to port congestion.\n\nWe sincerely apologize for this inconvenience. As a gesture of goodwill, we would like to offer a 3% discount on this order.\n\nThank you for your understanding. Please let us know if you have any questions.\n\nBest regards,\n[Your Name]\n[Your Company]\n\nhow to offer discount for delayed shipment",
+  "sources": [],
+  "started_at": "2026-12-20T03:52:53.832Z",
+  "finished_at": "2026-12-20T03:53:04.311Z",
+  "latency_s": 3.6,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

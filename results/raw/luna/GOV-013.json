@@ -1,0 +1,28 @@
+{
+  "id": "GOV-013",
+  "service": "luna",
+  "question": "이번 연말정산 간소화 서비스는 홈택스에서 언제 열려요?",
+  "answer_text": "2026년 귀속분(올해 사용한 자료)은 **2027년 1월 15일 개통 예정**으로 보입니다. 다만 국세청의 올해 공식 개통 공지는 아직 확인되지 않아, 날짜는 확정 안내가 나오면 달라질 수 있어요. 지난해에도 국세청이 개통 전날 공식 발표했습니다. [국세청의 지난해 개통 안내](https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2209&nttSn=1347979)",
+  "started_at": "2026-12-20T02:49:52.209495+00:00",
+  "finished_at": "2026-12-20T02:51:42.817620+00:00",
+  "latency_s": 110.608,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "id": "LIF-006",
+  "service": "sonnet",
+  "question": "Hi, I'm a foreigner with an alien registration card. I'm moving to a new apartment in another district next month. How many days do I have to report my new address?",
+  "answer_text": "You have **14 days** from the date you move in to report your new address.\n\n- **Where:** You can report at your local immigration office or at the community center (주민센터) for your new address. A report at the community center counts as your immigration report too. You can also do it online through HiKorea (hikorea.go.kr) if you have a certificate login.\n- **What to bring:** Your alien registration card (or residence card) and your passport. You'll also need something showing the new address, such as the lease contract or a landlord's confirmation. Offices vary on this, so check with yours.\n- **If you're late:** You can be fined (up to about 1 million won), and it can cause trouble with later visa extensions.\n\nSince you're also changing districts, do the report at the community center for your new district. That also handles your move-in registration and may update other records. It's worth confirming the exact documents with the center or the 1345 Immigration Contact Center, because requirements can change.",
+  "started_at": "2026-12-20T02:29:02.358779+00:00",
+  "finished_at": "2026-12-20T02:29:54.912497+00:00",
+  "latency_s": 52.554,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

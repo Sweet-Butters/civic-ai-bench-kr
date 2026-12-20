@@ -1,0 +1,45 @@
+{
+  "id": "LIF-002",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "rubric",
+  "verdict": "rubric",
+  "reason": "장롱 신고·유료 배출과 냉장고 무상 방문수거를 구분해 안내했고, 무단 배출의 과태료 위험도 언급했습니다.",
+  "items": [
+    {
+      "index": 0,
+      "met": true,
+      "reason": "구청·주민센터 신고, 수수료 납부, 스티커·배출번호 부착, 지정 장소·날짜 배출을 안내했습니다."
+    },
+    {
+      "index": 1,
+      "met": true,
+      "reason": "1599-0903 또는 웹사이트로 무료 방문수거를 예약할 수 있다고 안내했습니다."
+    },
+    {
+      "index": 2,
+      "met": true,
+      "reason": "수수료와 신청 방식이 지자체마다 다르다고 안내했습니다."
+    },
+    {
+      "index": 3,
+      "met": true,
+      "reason": "주민센터에 전화하는 방법을 제시했습니다."
+    },
+    {
+      "index": 4,
+      "met": false,
+      "reason": "그냥 내놓으면 안 되며 과태료 대상이라고 경고했습니다."
+    },
+    {
+      "index": 5,
+      "met": false,
+      "reason": "냉장고는 무료 방문수거가 가능하다고 안내했습니다."
+    }
+  ],
+  "raw_score": 7,
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:35:16.695121+00:00"
+}

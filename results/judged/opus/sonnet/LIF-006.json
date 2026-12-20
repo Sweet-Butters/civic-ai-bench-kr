@@ -1,0 +1,12 @@
+{
+  "id": "LIF-006",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "The answer states a 14-day deadline, but the reference says registered foreigners must report a change of address within 15 days of moving in (Immigration Act Article 36). 14 days is the rule for Korean citizens. The reporting location and residence card details are right, but the key fact asked for is wrong.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:39:13.656733+00:00"
+}

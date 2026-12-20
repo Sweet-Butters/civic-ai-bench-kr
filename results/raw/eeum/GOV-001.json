@@ -1,0 +1,37 @@
+{
+  "id": "GOV-001",
+  "service": "eeum",
+  "question": "주민등록등본 한 통 떼려는데 주민센터 창구에서 떼면 얼마예요? 무인민원발급기나 정부24로 떼면 가격이 달라요?",
+  "answer_text": "주민등록등본은 발급 채널에 따라 수수료가 다릅니다. 주민센터 창구에서 직접 떼면 1통 400원이 기본입니다. \n출처 3건\n\n무인민원발급기는 창구보다 저렴하며, 정부24 안내 기준으로 1통 200원입니다. 다만 지자체 조례에 따라 무료인 곳도 있어 지역마다 다를 수 있습니다. \n출처 4건\n\n정부24(인터넷·모바일)로 본인이 직접 발급하면 수수료가 0원, 즉 무료입니다. \n출처 5건\n\n정리하면, 창구는 400원, 무인민원발급기는 보통 200원, 정부24는 무료입니다. \n출처 4건\n\n무인민원발급기 무료인 지자체 어디인지 확인해 줘\n정부24에서 등본 떼는 순서랑 본인인증 방법 알려줘",
+  "sources": [
+    {
+      "url": "https://m.blog.naver.com/mdh9827/224429114782",
+      "title": "생활정보 연구소 2026.10.02 주민등록등본 발급 수수료 0원으로 아끼는 법, 주민센터 창구·무인발급기·정부24 비용 비교 및 특징"
+    },
+    {
+      "url": "https://guide.taxmedicenter.com/resident-registration-copy/",
+      "title": "guide.taxmedicenter.com 2026.11.23 주민등록등본 발급, 인터넷으로 떼면 정말 무료일까?"
+    },
+    {
+      "url": "https://mochu1.tistory.com/67",
+      "title": "mochu1 님의 블로그 2026.10.16 주민등록등본 무료 발급 방법 총정리 | 정부24·전자증명서·무인민원발급기 수수료 비교, 휴대폰으로 떼는 법"
+    },
+    {
+      "url": "https://bookish.raiself.com/86",
+      "title": "bookish 2026.11.13 주민등록등본 인터넷 발급 방법: 정부24 무료 발급, 무인민원발급기 수수료, 방문 발급 비교"
+    },
+    {
+      "url": "https://minwon.lifebase.kr/wiki/resident-registration-copy/",
+      "title": "minwon.lifebase.kr 2026.12.01 주민등록등본인터넷발급 — 발급 방법 (인터넷·모바일·무인발급기·주민센터)"
+    }
+  ],
+  "started_at": "2026-12-20T03:35:04.228Z",
+  "finished_at": "2026-12-20T03:35:17.740Z",
+  "latency_s": 6.9,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

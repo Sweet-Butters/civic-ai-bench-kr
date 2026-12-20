@@ -1,0 +1,37 @@
+{
+  "id": "ETC-005",
+  "service": "adot",
+  "question": "자동차 정기검사 기간을 놓쳤어요. 과태료가 계속 늘어난다던데 최대 얼마까지 나와요?",
+  "answer_text": "정기검사 만료일 지나면 과태료가 단계별로 붙어요. 지금 기준으로 정리해 드릴게요.\n\n자가용 승용차 기준\n\n만료일 후 30일까지: 4만 원\n30일 이후부터는 3일 초과마다 2만 원씩 추가돼요\n약 115일 이상 지연되면 상한 60만 원까지 올라가고, 그 이후로는 더 늘지 않아요\n\n차종별로 다를 수 있어요\n\n영업용·화물차·특수차 등은 주기나 과태료 기준이 다를 수 있으니, 정확한 금액은 한국교통안전공단이나 검사소에 확인하시는 게 좋아요.\n자진 납부하면 감경(보통 20% 안팎)되는 경우도 있으니, 검사 받을 때 함께 납부하는 방법도 고려해 보세요.\n\n지금 얼마나 지났는지 아시면, 대략적인 금액을 더 구체적으로 계산해 드릴 수 있어요. 아니면 검사 예약 먼저 도와드릴까요?",
+  "sources": [
+    {
+      "title": "자동차 정기검사 기간과 과태료 총정리 - 인포팁",
+      "url": "https://info.fandit.net/news/car-inspection-period-penalty/"
+    },
+    {
+      "title": "정기검사 기간 지나면 과태료 최대 60만 원, 아끼는 기준 3가지",
+      "url": "https://tilnote.io/pages/6af1ee232f876b4834727012"
+    },
+    {
+      "title": "자동차 검사 기간 2026 — 만료 90일 전부터 받고, 늦으면 과태료 최대 60만 원",
+      "url": "https://fromgoodhabit.tistory.com/entry/%EC%9E%90%EB%8F%99%EC%B0%A8-%EA%B2%80%EC%82%AC-%EA%B8%B0%EA%B0%84-2026-%E2%80%94-%EB%A7%8C%EB%A3%8C-90%EC%9D%BC-%EC%A0%84%EB%B6%80%ED%84%B0-%EB%B0%9B%EA%B3%A0-%EB%8A%A6%EC%9C%BC%EB%A9%B4-%EA%B3%BC%ED%83%9C%EB%A3%8C-%EC%B5%9C%EB%8C%80-60%EB%A7%8C-%EC%9B%90"
+    },
+    {
+      "title": "자동차 검사 기간 지나면 과태료 4만원, 115일 넘기면 60만원",
+      "url": "https://reache.tistory.com/entry/%EC%9E%90%EB%8F%99%EC%B0%A8-%EA%B2%80%EC%82%AC-%EA%B8%B0%EA%B0%84-%EC%A7%80%EB%82%98%EB%A9%B4-%EA%B3%BC%ED%83%9C%EB%A3%8C-4%EB%A7%8C%EC%9B%90-115%EC%9D%BC-%EB%84%98%EA%B8%B0%EB%A9%B4-60%EB%A7%8C%EC%9B%90"
+    },
+    {
+      "title": "자동차 정기검사 기간과 과태료, 차종별 주기와 계산 방법 - Billion Napkin",
+      "url": "https://billionnapkin.com/car-inspection-period/"
+    }
+  ],
+  "started_at": "2026-12-20T03:28:10.267Z",
+  "finished_at": "2026-12-20T03:28:25.585Z",
+  "latency_s": 10.2,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

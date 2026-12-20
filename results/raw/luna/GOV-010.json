@@ -1,0 +1,28 @@
+{
+  "id": "GOV-010",
+  "service": "luna",
+  "question": "올해(2026년) 프리랜서로 일하면서 돈 받을 때마다 3.3% 떼였어요. 종합소득세 신고는 언제 해야 하고, 이미 뗐는데도 신고해야 하나요?",
+  "answer_text": "2026년에 번 프리랜서 소득은 **2027년 5월 1일~31일**에 종합소득세 신고·납부하면 됩니다. 성실신고확인서 제출 대상이면 기한이 6월 30일까지예요. [국세청 신고납부기한 안내](https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7664)\n\n**3.3%를 이미 떼였어도 신고 대상입니다.** 그 3.3%는 최종 세금이 아니라 미리 낸 세금(소득세 3%와 지방소득세 0.3%)이에요. 신고할 때 소득과 필요경비·공제 등을 반영해 최종 세액을 계산하고, 미리 낸 금액이 더 많으면 환급받고 부족하면 추가 납부합니다. [국세청 프리랜서 모두채움 안내](https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239072&mi=41095)\n\n신고 때를 대비해 지급명세서와 수입·경비 증빙을 챙겨두세요.",
+  "started_at": "2026-12-20T02:47:34.138251+00:00",
+  "finished_at": "2026-12-20T02:49:11.512034+00:00",
+  "latency_s": 97.374,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

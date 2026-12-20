@@ -1,0 +1,28 @@
+{
+  "id": "EDU-004",
+  "service": "luna",
+  "question": "유치원 입학 신청은 아직도 '처음학교로'에서 하는 거 맞나요? 지금은 어디서 신청해요?",
+  "answer_text": "네, **‘처음학교로’는 유치원 입학 시스템 이름으로 계속 쓰이지만**, 신청은 어린이집 입소와 통합된 **유보통합포털**에서 합니다.\n\n👉 [유보통합포털 입소·입학 신청](https://enter.childinfo.go.kr)\n\n접속한 뒤 **‘유치원 입학’** 메뉴에서 유치원 정보를 확인하고 신청하면 돼요. 처음학교로 주소로 접속해도 이 포털로 연결됩니다. [유보통합포털](https://enter.childinfo.go.kr/icms/main/IntroPage.html) [교육부 안내](https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=101343&lev=0&m=020402&opType=N&page=1&s=moe&searchType=null&statusYN=W)",
+  "started_at": "2026-12-20T03:17:15.480613+00:00",
+  "finished_at": "2026-12-20T03:18:19.214016+00:00",
+  "latency_s": 63.733,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

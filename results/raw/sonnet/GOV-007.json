@@ -1,0 +1,26 @@
+{
+  "id": "GOV-007",
+  "service": "sonnet",
+  "question": "Hi, I have ARC card. I moved to new apartment in Incheon last week. How many days I have to report my new address? Where I go?",
+  "answer_text": "**You have 14 days from the day you moved in to report your new address.** You moved last week, so you have about a week left. I'm going from memory of the Immigration Act and HiKorea, not a live check, so please confirm on hikorea.go.kr or call 1345.\n\n**Where to go (either one works):**\n1. **Your new neighborhood's community center (주민센터, dong office).** This is the easiest option. Go to the one for your new address in Incheon.\n2. **The immigration office.** For Incheon, that's the Incheon Immigration Office (인천출입국·외국인청).\n\nYou can also report online at HiKorea (hikorea.go.kr), but that usually needs a registered account and a certificate.\n\n**What to bring:**\n- ARC (alien registration card)\n- Passport\n- Proof of your new address: a lease contract (임대차계약서), or a landlord's confirmation or consent form\n- The address-change form, which you can get there. They can help you fill it out.\n\n**Why it matters:** If you miss the deadline, you can be fined (up to about 1 million KRW). Reporting at the community center also counts as your official move-in (전입신고), which protects your housing deposit rights.\n\nIf you tell me your district in Incheon, I can look up the exact office address and hours.",
+  "started_at": "2026-12-20T02:43:47.427634+00:00",
+  "finished_at": "2026-12-20T02:45:23.716143+00:00",
+  "latency_s": 96.288,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

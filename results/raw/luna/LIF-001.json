@@ -1,0 +1,28 @@
+{
+  "id": "LIF-001",
+  "service": "luna",
+  "question": "다음 주에 원룸으로 이사하는데 전입신고는 이사하고 며칠 안에 해야 돼요? 늦으면 어떻게 돼요?",
+  "answer_text": "이사한 날부터 **14일 이내**에 새 주소지로 전입신고하시면 됩니다. 정부24에서 온라인으로 하거나 새 주소지 관할 주민센터에서 신고할 수 있어요. [정부24 전입신고 안내](https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000016)\n\n정당한 사유 없이 기한을 넘기면 **5만 원 이하의 과태료**가 부과될 수 있습니다. 가능하면 이사 후 바로 처리해 두세요. [주민등록법 제16조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033008615) · [주민등록법 시행령 신고서 안내](https://www.law.go.kr/LSW/flDownload.do?flSeq=163851513#page=1)",
+  "started_at": "2026-12-20T02:27:06.739330+00:00",
+  "finished_at": "2026-12-20T02:28:00.880890+00:00",
+  "latency_s": 54.141,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,69 @@
+{
+  "id": "LIF-011",
+  "service": "toktok",
+  "question": "Is there a phone number I can call to ask about visas and living in Korea, in English?",
+  "answer_text": "Yes — 1345 (외국인종합안내센터, Foreigner Comprehensive Information Center).\n\nFrom Korea: dial 1345 (no area code needed, landline or mobile)\nFrom overseas: +82-2-1345 (or +82-2-6908-1345~6)\nHours: weekdays 09:00–22:00; closed weekends and public holidays. After 18:00, only Korean, English, and Chinese guidance is available.\nCost: it's a paid call.\n\nIt's a multilingual call center (20 languages) handling visa and immigration applications, residence status, and daily life information for foreign residents, and it provides interpretation for other agencies. To reach an English-speaking counselor: dial 1345, then press 1 for immigration/visa-related inquiries, then the language code for English per the ARS, then 0 to connect to a counselor.\n\nFor visa and status-of-stay information at any time, the online portal is Hi Korea (www.hikorea.go.kr) — visa status and visa applications can be handled there. If you're abroad and need to submit a visa application, the overseas visa centers also provide English support.",
+  "sources": [
+    {
+      "url": "https://www.hikorea.go.kr/Main.pt?locale=ko",
+      "title": "Hi Korea"
+    },
+    {
+      "url": "https://immigration.go.kr/immigration/index.do",
+      "title": "법무부 출입국·외국인정책본부"
+    },
+    {
+      "url": "https://1345.co.kr/stay/info.html",
+      "title": "출입국 생활정보 · 관할 사무소 · 하이코리아 방문예약 · KIIP | 1345.CO.KR"
+    },
+    {
+      "url": "https://www.immigration.go.kr/immigration/1530/subview.do",
+      "title": "이민정책>주요제도>외국인종합안내센터(1345)"
+    },
+    {
+      "url": "https://www.data.go.kr/biz/dcat/metadata/15134443.do",
+      "title": "15134443.do"
+    },
+    {
+      "url": "https://110.go.kr/data/counselView.do?num=A01_721077&curPage=1&scType=&scText=&scIntt=&scCate1=&scCate2=",
+      "title": "정부민원안내콜센터"
+    },
+    {
+      "url": "https://www.moj.go.kr/moj/198/subview.do",
+      "title": "법무정책서비스>출입국·외국인>온라인체류·사증민원센터"
+    },
+    {
+      "url": "https://www.immigration.go.kr/bbs/moj/189/600163/artclView.do",
+      "title": "법무부 - 📞외국인이라면 꼭 기억해야 할 전화번호 <외국인종합안내센터 1345 ..."
+    },
+    {
+      "url": "https://www.moj.go.kr/moj/196/subview.do",
+      "title": "법무정책서비스>출입국·외국인>외국인종합안내센터(1345)"
+    },
+    {
+      "url": "https://soomsang.com/1345",
+      "title": "외국인종합안내센터 1345 전화번호 및 상담원 연결 방법"
+    },
+    {
+      "url": "https://www.moj.go.kr/immigration/1530/subview..do",
+      "title": "이민정책>주요제도>외국인종합안내센터(1345)"
+    },
+    {
+      "url": "https://cppb.go.kr/immigration/1532/subview.do",
+      "title": "온라인체류·사증민원센터"
+    },
+    {
+      "url": "https://minwon.moj.go.kr/minwon/index.do",
+      "title": "법무부 온라인민원서비스"
+    }
+  ],
+  "started_at": "2026-12-20T03:35:46.873Z",
+  "finished_at": "2026-12-20T03:36:01.305Z",
+  "latency_s": 7.6,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

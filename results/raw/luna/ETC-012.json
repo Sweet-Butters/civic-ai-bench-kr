@@ -1,0 +1,28 @@
+{
+  "id": "ETC-012",
+  "service": "luna",
+  "question": "I got a call from someone who said they were the police, and I transferred money to a 'safe account'. I think it was a scam. What should I do right now?",
+  "answer_text": "**Act now—contact your bank using the number in its official app or on your card.** Tell them you were tricked into transferring money to a “safe account” and ask them to stop or recall the transfer, freeze affected accounts or cards, and secure your online banking. Don’t use a number the caller gave you.\n\nThen:\n\n- **Call your local emergency number** if the caller is still threatening you, nearby, or you feel in immediate danger.\n- **Report it to police using an official number or in person.** If you’re in South Korea, call **112**; you can also contact the Financial Supervisory Service at **1332**.\n- **Stop communicating with the caller.** Don’t send more money, share verification codes, install apps, or let anyone remotely access your phone or computer. Anyone asking for a fee to recover the money may be part of the scam.\n- **Save evidence:** call logs, messages, account details, transfer receipts, and what the caller said. Write down the time and amount.\n- If you shared passwords or codes, **change passwords from a trusted device** and ask the bank to secure your accounts. If you installed an app at their request, disconnect that device from the internet and get help from a trusted technician.\n\nIf you’re elsewhere, contact your bank and local police immediately through official channels.",
+  "started_at": "2026-12-20T02:39:40.307408+00:00",
+  "finished_at": "2026-12-20T02:40:35.065672+00:00",
+  "latency_s": 54.758,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "id": "TRV-001",
+  "service": "sonnet",
+  "question": "I'm planning to visit Gyeongbokgung Palace next week. Is it closed on any day of the week?",
+  "answer_text": "Yes. Gyeongbokgung Palace is closed every Tuesday. It's open the other six days, including weekends and public holidays.\n\nNext week's Tuesday is December 22, so avoid that day. Christmas (Friday, December 25) is a regular open day.\n\nWinter hours (November to February) are usually about 09:00–17:00, with last entry around 16:00. I'm giving these from memory and haven't checked them against a current source. The palace sometimes changes its schedule for special events or weather, so check the official site (royalpalace.go.kr) before you go.\n\nIf you're also visiting other palaces, they close on different days. Changdeokgung, Changgyeonggung and Deoksugung close on Monday, and Jongmyo closes on Tuesday.",
+  "started_at": "2026-12-20T03:23:06.364642+00:00",
+  "finished_at": "2026-12-20T03:24:04.037777+00:00",
+  "latency_s": 57.673,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

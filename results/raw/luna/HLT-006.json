@@ -1,0 +1,28 @@
+{
+  "id": "HLT-006",
+  "service": "luna",
+  "question": "대장암 국가검진은 몇 살부터, 얼마마다 받아요?",
+  "answer_text": "국가 대장암 검진은 **만 50세 이상 남녀가 1년마다** 받습니다. 기본 검사는 **분변잠혈검사(대변검사)**이고, 결과가 양성이면 대장내시경 등 추가 검사를 받습니다. ([국립암센터](https://www2.ncc.re.kr/main.ncc?uri=hqs_examine02))",
+  "started_at": "2026-12-20T03:10:18.287831+00:00",
+  "finished_at": "2026-12-20T03:11:41.514325+00:00",
+  "latency_s": 83.226,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

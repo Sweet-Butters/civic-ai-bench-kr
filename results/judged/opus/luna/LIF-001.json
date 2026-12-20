@@ -1,0 +1,12 @@
+{
+  "id": "LIF-001",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 이사한 날부터 14일 이내에 새 주소지 관할 주민센터 또는 정부24로 전입신고해야 하고, 정당한 사유 없이 넘기면 5만 원 이하 과태료가 부과될 수 있다고 안내하여 기준 답변과 일치한다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:34:27.371547+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "EDU-001",
+  "service": "luna",
+  "question": "육아휴직 처음 3개월 동안은 급여가 한 달에 최대 얼마까지 나와요? 상한액만 알려주세요.",
+  "answer_text": "월 최대 250만 원입니다. [고용보험법 시행령](https://www.law.go.kr/lsEfInfoP.do?efYd=20260101&lsiSeq=280525)",
+  "started_at": "2026-12-20T03:14:42.148136+00:00",
+  "finished_at": "2026-12-20T03:16:42.098759+00:00",
+  "latency_s": 119.951,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

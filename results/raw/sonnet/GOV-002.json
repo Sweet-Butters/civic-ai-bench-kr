@@ -1,0 +1,26 @@
+{
+  "id": "GOV-002",
+  "service": "sonnet",
+  "question": "가족관계증명서 발급 수수료가 주민센터에서 뗄 때랑 무인발급기, 인터넷으로 뗄 때 각각 얼마인가요?",
+  "answer_text": "가족관계증명서 발급 수수료는 제가 알고 있는 기준으로 아래와 같습니다. 이번에 따로 확인한 내용은 아니라서, 변경됐을 수 있습니다.\n\n| 발급 방법 | 수수료 (1통) |\n|---|---|\n| 주민센터·구청·법원 방문 발급 | 600원 |\n| 무인민원발급기 | 400원 |\n| 인터넷 발급 (정부24, 대법원 전자가족관계등록시스템) | 무료 |\n\n- 인터넷 발급은 수수료가 없지만, 출력은 본인 프린터로 해야 합니다. 열람만 하는 경우도 있어서, 제출용이면 \"발급\"인지 확인하세요.\n- 무인발급기 수수료는 지자체나 기기에 따라 다를 수 있습니다.\n- 정확한 금액은 대법원 전자가족관계등록시스템(efamily.scourt.go.kr)이나 정부24에서 확인할 수 있습니다.",
+  "started_at": "2026-12-20T02:40:17.697421+00:00",
+  "finished_at": "2026-12-20T02:41:07.665019+00:00",
+  "latency_s": 49.968,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

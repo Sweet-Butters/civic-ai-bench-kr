@@ -1,0 +1,33 @@
+{
+  "id": "WEL-007",
+  "service": "adot",
+  "question": "아동수당이 8살까지만 나온다고 들었는데, 우리 애 만 8살인데 올해도 받을 수 있나요?",
+  "answer_text": "검색 결과를 보니, 2026년부터 아동수당 지급 연령이 만 8세 미만에서 만 9세 미만으로 확대됐어요.\n즉, 만 9세 생일이 오기 전까지 매달 10만 원을 받을 수 있고, 예전에 연령 초과로 끊겼던 경우도 소급해서 지급한다고 합니다.\n\n만 8세인 자녀는 여전히 지급 대상이에요.\n다만 아이 생일이 언제인지에 따라 구체적인 지급 종료 시점이 달라질 수 있으니, 정확한 생년월일을 기준으로 한 번 더 확인해 보시는 게 좋아요.\n\n요약하면:\n\n✅ 2026년에도 받을 수 있어요\n✅ 만 9세 생일 전까지 지급\n✅ 예전에 끊겼던 기간도 소급 지급 가능\n\n혹시 아이 생년월일을 알려주시면, 언제까지 나오는지 더 자세히 짚어 드릴게요! 😊",
+  "sources": [
+    {
+      "title": "아동수당 대상·금액 확대, 4월부터 지급 시작",
+      "url": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&list_no=1490257&act=view"
+    },
+    {
+      "title": "아동수당법",
+      "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%95%84%EB%8F%99%EC%88%98%EB%8B%B9%EB%B2%95/%2822101,20261020%29"
+    },
+    {
+      "title": "2026년 4월부터 아동수당 더 넓게, 더 많이!",
+      "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148963446"
+    },
+    {
+      "title": "2026년 아동수당 연령확대에 따른 안내사항｜만8세➡️만9세",
+      "url": "https://blog.naver.com/yangcheon2016/224219876224?viewType=pc"
+    }
+  ],
+  "started_at": "2026-12-20T04:03:10.245Z",
+  "finished_at": "2026-12-20T04:03:22.771Z",
+  "latency_s": 7.2,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

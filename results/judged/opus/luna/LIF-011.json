@@ -1,0 +1,12 @@
+{
+  "id": "LIF-011",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "The answer gives 1345 (Immigration Contact Center) and the overseas number +82-2-1345, with weekday hours of 09:00–22:00, all matching the reference. It omits the public holiday closure and call charges, but these are minor and do not contradict the reference.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:58:40.691319+00:00"
+}

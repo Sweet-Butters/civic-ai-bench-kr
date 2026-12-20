@@ -1,0 +1,16 @@
+{
+  "id": "LIF-005",
+  "service": "toktok",
+  "question": "원룸 계약 기간이 끝났는데 집주인도 저도 아무 말 없이 그냥 계속 살고 있어요. 이 상태에서 제가 이사 가고 싶으면 언제 나갈 수 있어요? 2년을 또 채워야 하나요?",
+  "answer_text": "생각 중",
+  "sources": [],
+  "started_at": "2026-12-20T03:24:46.453Z",
+  "finished_at": "2026-12-20T03:24:53.928Z",
+  "latency_s": 1.2,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 2
+  },
+  "error": null
+}

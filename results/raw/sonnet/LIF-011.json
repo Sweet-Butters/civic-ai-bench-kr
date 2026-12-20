@@ -1,0 +1,26 @@
+{
+  "id": "LIF-011",
+  "service": "sonnet",
+  "question": "Is there a phone number I can call to ask about visas and living in Korea, in English?",
+  "answer_text": "Yes. These are the main English-capable lines in Korea:\n\n- **1345, Korea Immigration Contact Center (Hi Korea).** This is the main number for visas, stay extensions, alien registration and similar questions. It offers English and other languages, and it's staffed on weekdays during office hours. From a foreign phone, dial +82-1345.\n- **1330, Korea Travel Helpline.** It runs 24 hours with English support. It's aimed at tourists, so it's useful for short trips but less so for visa details.\n- **120, Dasan Call Center (Seoul).** It covers daily-life questions about living in Seoul, with interpretation in several languages, including English.\n- **1577-1366, Danuri Helpline.** It's for multicultural families and foreign residents, with consultation in about 13 languages. It covers living and settlement issues and is open 24 hours.\n\nThe Hi Korea website (hikorea.go.kr) also has English information and online services for visa and registration matters.\n\nI'm giving these numbers and hours from memory, so please check the current hours on the official sites before you call.",
+  "started_at": "2026-12-20T02:31:26.427043+00:00",
+  "finished_at": "2026-12-20T02:32:05.677920+00:00",
+  "latency_s": 39.251,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "claude",
+      "-p",
+      "--model",
+      "sonnet",
+      "--allowedTools",
+      "WebSearch,WebFetch",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence"
+    ]
+  },
+  "error": null
+}

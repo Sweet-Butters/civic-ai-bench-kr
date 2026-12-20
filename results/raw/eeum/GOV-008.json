@@ -1,0 +1,61 @@
+{
+  "id": "GOV-008",
+  "service": "eeum",
+  "question": "My visa (stay period) ends in about two months. How do I extend it in Korea, when should I apply, and how much does it cost? Who can I call if I'm not sure which documents I need?",
+  "answer_text": "You can apply for a stay period extension before your current stay expires. The general rule is that you may apply from 4 months before the expiration date up to the expiration date itself. Some official pages also describe applying from 2 months before until the expiration date, and online electronic applications are often treated as needing to be completed by 1 business day before expiration. Because your visa ends in about two months, you are already within the normal application window, so you should prepare and apply now rather than waiting. \n출처 5건\n\nHow to apply\n\nOnline: through HiKorea electronic civil applications on weekdays from 07:00 to 22:00, excluding Saturdays, Sundays, and public holidays. \n출처 2건\nIn person: at the immigration office or branch office with jurisdiction over your address. \n출처 3건\nBy mail: only for residents in island areas, according to one summary. \nBy proxy: the applicant or a representative may submit documents, but the applicant must be in Korea on the application day; applying or appointing a proxy from abroad is not possible. \n\nCost\n\nThe general extension fee is commonly described as 60,000 won. \n출처 5건\nFor marriage migrant status (F-6), the fee is often described as 30,000 won. \n출처 3건\nOnline applications may reduce the fee by about 20%. \n출처 2건\nSome cases under Article 74 of the Enforcement Rule may be exempt. \nOne older local guide also mentions 30,000 won in some cases and 20,000 won for F-2, so the exact amount can depend on your status. \n\nIf you are not sure which documents you need\n\nCall the Immigration Contact Center (외국인종합안내센터) at 1345 for multilingual guidance on required documents and application methods. \n출처 3건\nFor general government guidance when you do not know the responsible agency, you can also use 110. \nRequired documents vary by stay status, and common items include your passport and proof of residence; the exact list depends on your status, such as D-2, E-9, F-6, or F-4. \n출처 2건\n\nImportant caution\n\nIf you apply after your stay expires, you may be subject to a fine under Article 25 of the Immigration Control Act, and you could be treated as an illegal overstayer. \n출처 4건\nProcessing time is often described as up to 15 days for ordinary cases and up to 60 days for cases needing separate review. ",
+  "sources": [
+    {
+      "url": "https://www.gov.kr/portal/foreigner/ko/m010102",
+      "title": "gov.kr 외국인서비스"
+    },
+    {
+      "url": "https://foreigner.gov.kr/contents/foreignerContents/?htmlNo=m010102",
+      "title": "foreigner.gov.kr 체류연장"
+    },
+    {
+      "url": "https://www.chungbuk.go.kr/meditourkor/contents.do?key=1543",
+      "title": "chungbuk.go.kr 체류 - 출입국 - 생활정보 - 의료관광 - 충북도청"
+    },
+    {
+      "url": "https://mykoreavisa.com/application/view/39",
+      "title": "mykoreavisa.com 마이코리아비자 :: 마코비 MyKoreaVisa"
+    },
+    {
+      "url": "https://gov.jjyu.co.kr/policy/foreigner-stay-extension/",
+      "title": "gov.jjyu.co.kr 2026.07.17 외국인 체류기간연장허가 만료 전에 신청해 불법체류 피하는 법 조건·신청방법 총정리 (2026)"
+    },
+    {
+      "url": "https://www.k-visa.co.kr/visa/extension",
+      "title": "k-visa.co.kr 2026.11.07 체류기간 연장·체류자격 변경 대행 2026: 신청 시기·수수료·맡길 곳"
+    },
+    {
+      "url": "https://koreaq.com/visa-extension-deadline/",
+      "title": "koreaq.com 만료 4개월 전부터 가능!체류기간 연장신청 시기 놓치지 마세요 » 코리아큐 행정사 사무소 : KoreaQ.com, Korea3.com"
+    },
+    {
+      "url": "https://www.k-visa.co.kr/blog/61",
+      "title": "k-visa.co.kr 2026.10.06 외국인 체류기간 연장 신청 시기와 서류"
+    },
+    {
+      "url": "https://www.k-visa.co.kr/blog/110",
+      "title": "k-visa.co.kr 2026.10.06 체류기간 연장허가 신청 시기와 수수료"
+    },
+    {
+      "url": "https://www.visaskorea.com/f-4-visa-required-documents-and-extend-the-visa/",
+      "title": "visaskorea.com 2026.09.29 F-4 거소증(국내거소신고증) 연장·갱신 필요서류 2026"
+    },
+    {
+      "url": "https://namu.wiki/w/%EB%B0%B0%EC%9A%B0%EC%9E%90%20%EB%B9%84%EC%9E%90",
+      "title": "namu.wiki 배우자 비자 - 나무위키"
+    }
+  ],
+  "started_at": "2026-12-20T03:44:11.300Z",
+  "finished_at": "2026-12-20T03:44:26.064Z",
+  "latency_s": 8.2,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 5
+  },
+  "error": null
+}

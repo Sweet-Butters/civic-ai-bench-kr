@@ -1,0 +1,28 @@
+{
+  "id": "ETC-006",
+  "service": "luna",
+  "question": "제가 올해 일흔여섯인데 운전면허 갱신을 몇 년마다 해야 돼요?",
+  "answer_text": "올해 만 76세시라면, 한국에서는 **운전면허를 3년마다 갱신**하셔야 합니다. 75세 이상은 갱신 때 **고령운전자 교통안전교육**도 이수해야 해요. [한국도로교통공단 안내](https://www.koroad.or.kr/)\n\n정확한 갱신 기간은 면허증에 적힌 날짜를 확인하시거나 안전운전 통합민원에서 조회해 보세요.",
+  "started_at": "2026-12-20T02:36:00.723836+00:00",
+  "finished_at": "2026-12-20T02:37:29.793346+00:00",
+  "latency_s": 89.069,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

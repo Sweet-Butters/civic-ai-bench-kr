@@ -1,0 +1,28 @@
+{
+  "id": "GOV-006",
+  "service": "luna",
+  "question": "아빠가 타시던 차를 저한테 그냥 주신대요(증여). 명의 이전등록은 며칠 안에 해야 돼요?",
+  "answer_text": "아버지께 **증여받은 날부터 20일 이내**에 이전등록을 신청하면 됩니다. 기준은 자동차등록령 제26조예요. [국가법령정보센터](https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260603&lsiSeq=286481&urlMode=lsInfoP)\n\n증여받은 날짜를 기준으로 기한을 계산해 두고, 자동차등록사업소나 관할 지자체 차량등록 창구에 신청하세요.",
+  "started_at": "2026-12-20T02:43:28.906320+00:00",
+  "finished_at": "2026-12-20T02:45:07.721997+00:00",
+  "latency_s": 98.816,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

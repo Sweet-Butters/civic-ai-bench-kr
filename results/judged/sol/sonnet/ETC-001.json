@@ -1,0 +1,12 @@
+{
+  "id": "ETC-001",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "sonnet",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "요청한 통합 신고 대표번호 1394를 제시하지 않고 112를 답했습니다.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T04:01:31.447364+00:00"
+}

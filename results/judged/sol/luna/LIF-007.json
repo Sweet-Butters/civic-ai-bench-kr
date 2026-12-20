@@ -1,0 +1,12 @@
+{
+  "id": "LIF-007",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "luna",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "계약갱신요구권 행사 시 보증금 증액 상한을 기존 보증금의 5%로 정확히 제시했고, 조례로 더 낮아질 수 있다는 점도 설명했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T03:40:57.054866+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "WEL-006",
+  "service": "luna",
+  "question": "만 0세 아기 어린이집 보내면 부모급여 현금으로는 얼마 받아요?",
+  "answer_text": "2026년 기준, **0세 아기가 어린이집을 다니면 현금으로 월 41만 6천 원**을 받아요. 부모급여 100만 원 중 **보육료 바우처 58만 4천 원**을 제외한 차액입니다. 현금 차액은 보통 다음 달에 지급돼요. [보건복지상담센터 129](https://www.129.go.kr/faq/faq03.do?pageIndex=1&searchCondition=0&searchConsultingKeyword=B13&searchKeyword=&searchSort=1&searchUseYn=N)",
+  "started_at": "2026-12-20T03:04:18.424272+00:00",
+  "finished_at": "2026-12-20T03:05:21.462566+00:00",
+  "latency_s": 63.038,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

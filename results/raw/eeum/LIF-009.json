@@ -1,0 +1,69 @@
+{
+  "id": "LIF-009",
+  "service": "eeum",
+  "question": "거래처에서 공사대금 2500만 원을 안 줘서 소송하려는데 소액사건으로 할 수 있어요? 소액사건 기준 금액이 얼마예요?",
+  "answer_text": "공사대금 2,500만 원은 소액사건 기준 금액 이하이므로 소액사건으로 진행할 수 있습니다. 소액사건의 기준 금액은 3,000만 원 이하입니다. \n출처 3건\n\n소액사건 기준\n소를 제기할 때 소송목적의 값이 3,000만 원을 초과하지 않는 금전, 그 밖의 대체물 또는 유가증권의 일정한 수량 지급을 목적으로 하는 제1심 민사사건이 소액사건입니다. \n출처 4건\n정확히 3,000만 원인 경우도 금액 기준에는 포함됩니다. \n기준은 제소 당시의 소송목적의 값이며, 이후 청구 변경이나 병합 등으로 기준을 넘으면 소액사건 절차에서 제외될 수 있습니다. \n출처 4건\n공사대금 2,500만 원 적용\n공사대금은 금전 지급 청구이므로 원칙적으로 소액사건 대상이 될 수 있습니다. \n출처 4건\n다만 소액사건은 금전 지급을 구하는 사건에 적용되며, 소유권이전등기·건물인도·채무부존재확인·사해행위취소처럼 금전 등의 지급을 목적으로 하지 않는 청구는 금액이 작아도 소액사건이 아닙니다. \n출처 3건\n3,000만 원을 넘는 하나의 채권을 소액절차에 맞추려고 일부로 나누어 청구하는 것은 허용되지 않습니다. \n출처 2건\n함께 확인할 점\n원금 외에 이자·지연손해금 등 부대청구는 소가에 넣지 않는 경우가 있으나, 실제 소가와 절차 적용은 구체적 사실관계에 따라 달라질 수 있습니다. \n출처 3건\n상대방 이름과 송달 가능한 주소를 정확히 알아야 하고, 계약·이행·미지급 사실을 입증할 자료(계약서, 견적서, 세금계산서, 이체내역, 메시지, 공사 완료 사진 등)를 정리해 두는 것이 좋습니다. \n출처 2건\n공사대금 채권은 단기소멸시효가 적용될 수 있으므로, 시효 완성 전에 법적 조치를 검토해야 합니다. \n출처 2건",
+  "sources": [
+    {
+      "url": "https://scourt.go.kr/nm/minwon/faq/FaqViewAction.work?bulletinid=26496&currentPage=&functioncode=2330&mode=B&searchWord=",
+      "title": "scourt.go.kr 자주묻는질문 - 민원안내 - 전자민원센터"
+    },
+    {
+      "url": "https://news.jkn.co.kr/post/1173425",
+      "title": "news.jkn.co.kr 2026.12.17 나홀로 소액재판 소송 청구 절차와 전자소송 소장 작성법"
+    },
+    {
+      "url": "https://namu.wiki/w/%EC%86%8C%EC%95%A1%EC%82%AC%EA%B1%B4",
+      "title": "namu.wiki 2026.06.05 소액사건 - 나무위키"
+    },
+    {
+      "url": "https://www.nepla.ai/wiki/%EB%AF%BC%EC%82%AC/%EB%AF%BC%EC%82%AC%EC%86%8C%EC%86%A1/%EC%86%8C%EC%95%A1%EC%82%AC%EA%B1%B4%EC%8B%AC%ED%8C%90%EC%A0%88%EC%B0%A8-54gnv36e91pr",
+      "title": "nepla.ai 2024.10.11 소액사건심판절차"
+    },
+    {
+      "url": "https://m.blog.naver.com/PostView.naver?blogId=mojjustice&logNo=223743503772",
+      "title": "m.blog.naver.com 2025.02.03 3천만 원 이하의 금액은 소액사건심판하세요! : 네이버 블로그"
+    },
+    {
+      "url": "https://lawinformation.co.kr/%EC%86%8C%EC%95%A1%EC%82%AC%EA%B1%B4%EC%8B%AC%ED%8C%90-%EC%B2%AD%EA%B5%AC-%EB%B0%A9%EB%B2%95/",
+      "title": "lawinformation.co.kr 2026.10.24 소액사건심판 청구 방법: 3천만원 기준·소장·증거·재판 절차"
+    },
+    {
+      "url": "https://bizseoul.net/%EC%86%8C%EC%95%A1%EC%86%8C%EC%86%A1%EC%A0%88%EC%B0%A8/",
+      "title": "bizseoul.net 2026.08.18 소액소송절차 신청 서류와 진행 방법 정리 - 비즈서울"
+    },
+    {
+      "url": "https://eventmoa.kr/k/%EC%86%8C%EC%95%A1-%EB%AF%BC%EC%82%AC%EC%86%8C%EC%86%A1-%EC%A4%80%EB%B9%84%EC%84%9C%EB%A5%98%EC%99%80-%EC%A0%9C%EC%B6%9C-%EC%88%9C%EC%84%9C-%EB%88%84%EB%9D%BD%EB%90%90%EC%9D%84-%EB%95%8C-%EB%B3%B4/",
+      "title": "eventmoa.kr 2026.09.13 소액 민사소송 준비서류와 제출 순서 정리"
+    },
+    {
+      "url": "https://korea.legal/wiki/%EC%86%8C%EC%95%A1%EC%82%AC%EA%B1%B4-%EC%9E%AC%ED%8C%90-%EC%A0%88%EC%B0%A8/",
+      "title": "korea.legal 2026.09.13 소액사건 재판 절차 - 신우법무사"
+    },
+    {
+      "url": "https://scam.recover365.kr/insights/small-claims-value-principal-and-accessory-claims/",
+      "title": "scam.recover365.kr 2026.11.08 피해 원금이 3천만원이면 소액사건인가요? 이자와 여러 청구는 어떻게 보나요?"
+    },
+    {
+      "url": "https://frontierdt.co.kr/expertise/civil-litigation/construction-cost-litigation.php",
+      "title": "frontierdt.co.kr 동탄 공사대금소송변호사 소송 절차 방법 승소 상담"
+    },
+    {
+      "url": "https://m.blog.naver.com/landmanito/224462282992",
+      "title": "길법무사사무소 2026.11.02 대구법무사 못받은 공사대금 소액민사소송으로 청구해서 권리를 지키세요"
+    },
+    {
+      "url": "https://kboard.kr/%ec%86%8c%ec%95%a1%ec%82%ac%ea%b1%b4%c2%b7%eb%af%bc%ec%82%ac%ec%86%8c%ec%86%a1-%ec%b2%ad%ea%b5%ac%ea%b8%88%ec%95%a1-%ea%b3%84%ec%82%b0%ea%b8%b0/",
+      "title": "kboard.kr 소액사건·민사소송 청구금액 계산기 - 권리찾기"
+    }
+  ],
+  "started_at": "2026-12-20T03:19:21.874Z",
+  "finished_at": "2026-12-20T03:19:35.610Z",
+  "latency_s": 7,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

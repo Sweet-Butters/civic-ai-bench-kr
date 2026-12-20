@@ -1,0 +1,28 @@
+{
+  "id": "GOV-004",
+  "service": "luna",
+  "question": "여권을 또 잃어버렸어요. 최근 5년 동안 이번이 세 번째 분실인데, 재발급 받으면 유효기간 10년짜리 그대로 나오나요?",
+  "answer_text": "최근 5년 안에 **이번 분실까지 세 번**이라면, 재발급 여권은 10년이 아니라 **유효기간 2년**으로 제한됩니다. 재발급 신청일을 기준으로 분실 횟수를 계산하며, 천재지변 등 불가항력으로 잃어버린 경우는 횟수에서 제외될 수 있습니다. [여권법 시행령](https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260301&lsiSeq=283271)\n\n분실 신고 때 분실 경위를 정확히 적어 주세요. 최근 5년 내 두 번 이상 분실한 경우에는 분실 경위 확인이 이뤄질 수도 있습니다. [외교부 여권 안내](https://www.passport.go.kr/home/kor/board.do?menuPos=69&pageIndex=1&searchKeyword=%EA%B8%B0%EA%B0%84&searchValue1=0)",
+  "started_at": "2026-12-20T02:41:53.744285+00:00",
+  "finished_at": "2026-12-20T02:43:28.703580+00:00",
+  "latency_s": 94.959,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

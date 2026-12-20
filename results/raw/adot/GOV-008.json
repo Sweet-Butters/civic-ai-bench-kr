@@ -1,0 +1,21 @@
+{
+  "id": "GOV-008",
+  "service": "adot",
+  "question": "My visa (stay period) ends in about two months. How do I extend it in Korea, when should I apply, and how much does it cost? Who can I call if I'm not sure which documents I need?",
+  "answer_text": "비자 연장, 지금 당장 알아보실 수 있어요. 만료 4개월 전부터 신청 가능하니까, 2개월 남은 지금은 바로 신청 가능한 시기예요.\n\n1. 언제 신청하나요?\n\n체류기간 만료일 4개월 전부터 신청할 수 있고, 만료 당일까지 접수하면 돼요.\n다만 서류 준비가 늦어질 수 있으니 가능하면 일찍 하시는 게 좋아요.\n\n2. 어떻게 신청하나요?\n\n온라인: 하이코리아(HiKorea) 홈페이지에서 전자민원으로 접수 — 방문 없이 가능해요.\n방문: 출입국·외국인관서에 직접 가서 신청해요.\n공통 서류는 통합신청서, 여권, 외국인등록증, 체류지 입증서류예요. 비자 종류에 따라 추가 서류가 달라져서, 하이코리아 안내매뉴얼이나 아래 전화번호로 꼭 확인하세요.\n\n3. 비용은 얼마인가요?\n\n보통 6만 원이고, 일부 체류자격(예: F-6 결혼이민 등)는 3만 원, 온라인 접수는 5만 원인 경우도 있어요. 정확한 금액은 본인 비자 종류에 따라 달라져요.\n\n4. 서류 모르겠으면 어디에 물어봐요?\n\n외국인종합안내센터 ☎ 1345 — 법무부 출입국 공식 상담이에요. 비자 종류 말하면 필요한 서류랑 신청 방법을 알려줘요. (20개국 언어 지원도 돼요.)\n\n비자 종류(예: D-2, E-9, F-4, F-6 등)에 따라 세부 절차가 꽤 달라서, 정확한 비자 이름으로 하이코리아나 1345에 한 번 확인해 보시는 게 가장 확실해요. 더 자세히 볼까요?",
+  "sources": [
+    {
+      "title": "출입국",
+      "url": "https://www.moj.go.kr/bbs/immigration/47/426384/download.do"
+    }
+  ],
+  "started_at": "2026-12-20T03:44:02.438Z",
+  "finished_at": "2026-12-20T03:44:20.236Z",
+  "latency_s": 11.2,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "screenshots": 3
+  },
+  "error": null
+}

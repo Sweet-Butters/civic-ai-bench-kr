@@ -1,0 +1,28 @@
+{
+  "id": "EDU-012",
+  "service": "luna",
+  "question": "근의 공식이 왜 그렇게 생겼는지 모르겠어요. ax²+bx+c=0에서 근의 공식이 어떻게 나오는지 단계별로 설명해 주세요.",
+  "answer_text": "**완전제곱식으로 바꾸면 근의 공식이 나옵니다.** 식을 한 단계씩 정리해 볼게요.\n\n먼저 \\(a\\neq 0\\)이라고 하고, \\(ax^2+bx+c=0\\)의 양변을 \\(a\\)로 나눕니다.\n\n\\[\nx^2+\\frac ba x+\\frac ca=0\n\\]\n\n상수항을 오른쪽으로 옮기면\n\n\\[\nx^2+\\frac ba x=-\\frac ca\n\\]\n\n왼쪽을 완전제곱식으로 만들려면 \\(x\\)의 계수 \\(\\frac ba\\)의 절반을 제곱해 양변에 더합니다.\n\n\\[\n\\left(\\frac{1}{2}\\cdot\\frac ba\\right)^2=\\frac{b^2}{4a^2}\n\\]\n\n그래서\n\n\\[\nx^2+\\frac ba x+\\frac{b^2}{4a^2}\n=-\\frac ca+\\frac{b^2}{4a^2}\n\\]\n\n왼쪽은 \\(\\left(x+\\frac b{2a}\\right)^2\\)로 묶이고, 오른쪽은 분모를 \\(4a^2\\)로 맞추면\n\n\\[\n\\left(x+\\frac b{2a}\\right)^2\n=\\frac{b^2-4ac}{4a^2}\n\\]\n\n양변에 제곱근을 씌우면 \\(+\\)와 \\(-\\) 두 경우가 생깁니다.\n\n\\[\nx+\\frac b{2a}=\\pm\\frac{\\sqrt{b^2-4ac}}{2a}\n\\]\n\n마지막으로 \\(\\frac b{2a}\\)를 오른쪽으로 옮기면\n\n\\[\n\\boxed{x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}}\n\\]\n\n즉, 근의 공식은 이차방정식을 완전제곱식으로 바꾸어 푼 결과예요. \\(\\sqrt{b^2-4ac}\\) 안의 \\(b^2-4ac\\)를 판별식이라고 부르며, 이것이 양수면 서로 다른 두 실근, 0이면 중근, 음수면 실근이 없습니다.",
+  "started_at": "2026-12-20T03:22:12.067486+00:00",
+  "finished_at": "2026-12-20T03:23:05.189904+00:00",
+  "latency_s": 53.122,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": false,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}

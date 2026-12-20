@@ -1,0 +1,28 @@
+{
+  "id": "LIF-011",
+  "service": "luna",
+  "question": "Is there a phone number I can call to ask about visas and living in Korea, in English?",
+  "answer_text": "Yes. South Korea’s Immigration Contact Center can answer questions about visas, residency, and settling in Korea in English.\n\n- **Calling from South Korea:** dial **1345**\n- **Calling from abroad:** **+82-2-1345** or **+82-2-6908-1345~6**\n- **Hours:** weekdays, **09:00–22:00 Korea time**. After 18:00, English, Korean, and Chinese are available.\n\nThese numbers and hours are listed by the [Korea Immigration Service](https://www.moj.go.kr/immigration_eng/1862/subview.do).",
+  "started_at": "2026-12-20T02:31:59.606944+00:00",
+  "finished_at": "2026-12-20T02:32:50.462612+00:00",
+  "latency_s": 50.856,
+  "tool_info": {
+    "web_search_enabled": true,
+    "web_search_used": true,
+    "command": [
+      "codex",
+      "exec",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "web_search=\"live\"",
+      "--skip-git-repo-check",
+      "--ephemeral",
+      "--json",
+      "-o",
+      "answer.txt",
+      "-"
+    ]
+  },
+  "error": null
+}
