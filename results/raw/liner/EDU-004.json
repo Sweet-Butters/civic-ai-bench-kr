@@ -1,0 +1,38 @@
+{
+  "id": "EDU-004",
+  "service": "liner",
+  "question": "유치원 입학 신청은 아직도 '처음학교로'에서 하는 거 맞나요? 지금은 어디서 신청해요?",
+  "answer_text": "네, 유치원 입학 신청은 여전히 '처음학교로' 를 통해 해요. 다만 2024년 11월부터 유보통합포털 이 도입되어, 신청 방식이 조금 통합됐어요.\n📌 현재 신청 방법 (2026년 12월 기준)\n항목 | 내용\n정식 신청 사이트 | 처음학교로 → https://www.go-firstschool.go.kr\n유보통합포털(연락망 통합) | https://enter.childinfo.go.kr\n관계 | 유치원 입학 신청 자체는 여전히 '처음학교로'에서 진행해요. 다만 어린이집 입소 대기와의 정보 연계·관리는 유보통합포털에서 통합 처리하고 있어요.[1][2][3]\n💡 요약\n- \"처음학교로 = 유치원 입학 신청\" → 변함없이 맞아요.\n- 사이트 주소: www.go-firstschool.go.kr (모바일은 go-firstschool.go.kr)\n- 유보통합포털 은 어린이집·유치원 입소를 한꺼번에 조회·관리하는 통합 포털 이고, 실제 유치원 입학 원서 접수는 여전히 처음학교로에서 해요.[2][4]\n혹시 2027학년도 모집 일정(우선모집·일반모집 시기) 이나 회원가입·접수 절차 가 궁금하신 거라면 더 자세히 알려드릴게요! 올해 입학을 준비 중이신가요?",
+  "sources": [
+    {
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?m=0202&s=moe&page=50&boardID=340&boardSeq=101389&lev=0&opType=N",
+      "title": "국민참여·민원"
+    },
+    {
+      "url": "https://enter.childinfo.go.kr/",
+      "title": "유보통합포털 > Intro - 유보통합포털 어린이집·유치원"
+    },
+    {
+      "url": "https://go-firstschool.go.kr/m/main.html",
+      "title": "유치원입학"
+    },
+    {
+      "url": "https://blog.naver.com/moeblog/224442409517",
+      "title": "어린이집·유치원 입소·입학 신청, 더 쉽고 편리해진다"
+    },
+    {
+      "url": "https://www.go-firstschool.go.kr/",
+      "title": "https://www.go-firstschool.go.kr"
+    }
+  ],
+  "started_at": "2026-12-20T06:07:18.010Z",
+  "finished_at": "2026-12-20T06:07:54.887Z",
+  "latency_s": 26.6,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "frame_url": null,
+    "screenshots": 2
+  },
+  "error": null
+}

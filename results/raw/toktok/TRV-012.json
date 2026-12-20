@@ -1,0 +1,14 @@
+{
+  "id": "TRV-012",
+  "service": "toktok",
+  "question": "I have a US passport and I'm visiting Korea in March 2027 for two weeks. Do I need to apply for K-ETA?",
+  "answer_text": "",
+  "sources": [],
+  "started_at": null,
+  "finished_at": "2026-12-20T06:03:01.055Z",
+  "latency_s": null,
+  "tool_info": {
+    "chat_url": null
+  },
+  "error": "exception: Control of this task space is with the user, either through task.handOff() or a takeover in the browser, so browser commands are paused. This is a hard stop, not an obstacle to route around — do not retry and do not take control back on your own. Wait until the user explicitly asks you to continue, "
+}

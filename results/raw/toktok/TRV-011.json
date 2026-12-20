@@ -1,0 +1,14 @@
+{
+  "id": "TRV-011",
+  "service": "toktok",
+  "question": "겨울에 가볼 만한 지역 축제를 찾고 싶은데, 믿을 만한 축제 일정은 어디서 확인해요?",
+  "answer_text": "",
+  "sources": [],
+  "started_at": null,
+  "finished_at": "2026-12-20T06:01:33.366Z",
+  "latency_s": null,
+  "tool_info": {
+    "chat_url": null
+  },
+  "error": "exception: Control of this task space is with the user, either through task.handOff() or a takeover in the browser, so browser commands are paused. This is a hard stop, not an obstacle to route around — do not retry and do not take control back on your own. Wait until the user explicitly asks you to continue, "
+}

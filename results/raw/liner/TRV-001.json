@@ -1,0 +1,22 @@
+{
+  "id": "TRV-001",
+  "service": "liner",
+  "question": "I'm planning to visit Gyeongbokgung Palace next week. Is it closed on any day of the week?",
+  "answer_text": "Yes, Gyeongbokgung Palace is closed every Tuesday as its regular day of closure (정기 휴궁일).\n경복궁의 정기 휴궁일은 매주 화요일 입니다.[1]\nSo if you're planning to visit next week, just make sure your visit doesn't fall on a Tuesday, and you'll be fine! On all other days (Monday, Wednesday, Thursday, Friday, Saturday, Sunday) it should be open.",
+  "sources": [
+    {
+      "url": "https://korean.visitseoul.net/area/%EA%B2%BD%EB%B3%B5%EA%B6%81/KOP000072",
+      "title": "경복궁"
+    }
+  ],
+  "started_at": "2026-12-20T06:10:18.109Z",
+  "finished_at": "2026-12-20T06:10:40.459Z",
+  "latency_s": 12,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "frame_url": null,
+    "screenshots": 1
+  },
+  "error": null
+}

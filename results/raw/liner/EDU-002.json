@@ -1,0 +1,16 @@
+{
+  "id": "EDU-002",
+  "service": "liner",
+  "question": "아내도 육아휴직 썼고 저도 이제 쓰려고 해요. 아이가 18개월 안 됐으면 부모 둘 다 쓰는 특례로 더 받는다던데, 제가 6개월째 되는 달에는 상한이 얼마예요?",
+  "answer_text": "6+6 부모육아휴직제 특례를 적용하면 6개월째 상한은 450만원 이에요. 다만, 아내분이 이미 육아휴직을 사용하셨기 때문에 아래 조건을 꼭 확인하셔야 해요.\n6+6 부모육아휴직제 핵심 요약\n구분 | 내용\n적용 조건 | 같은 자녀·생후 18개월 이내에 부모 모두가 육아휴직 사용\n급여율 | 첫 6개월간 통상임금 100% (사후지급금 없이 당월 전액 지급)\n월 상한(부모 각각) | 1개월차 250만원 → 2개월차 250만원 → 3개월차 300만원 → 4개월차 350만원 → 5개월차 400만원 → 6개월차 450만원\n월 하한 | 70만원 (통상임금이 이보다 낮아도 최소 보장)\n⚠️ 꼭 확인하셔야 할 점\n아내분이 육아휴직을 6개월 이상 사용하셨다면, 6+6 특례가 본인에는 적용되지 않을 수 있어요.\n고용노동부 안내(1350)에 따르면, \"전에 6개월 이상 육아휴직을 사용한 경우에는 6+6 부모육아휴직제가 적용되지 않습니다.\" 즉, 아내분이 이미 6개월 이상 육아휴직을 쓰셨다면 남편은 일반 육아휴직급여 체계로 받게 돼요.\n일반 육아휴직급여 상한 (비교)\n기간 | 통상임금 | 월 상한\n1~3개월 | 100% | 250만원\n4~6개월 | 100% | 200만원\n7개월 이후 | 80% | 160만원\n정리하면\n1. 아내분이 6개월 미만만 사용하셨고, 아이가 아직 생후 18개월 이내이며, 본인(질문자님)도 육아휴직을 시작한다면 → 6개월째 상한 450만원 (6+6 특례 적용)\n2. 아내분이 6개월 이상 사용하셨다면 → 일반 육아휴직급여 적용으로 6개월째 상한 200만원\n아내분이 육아휴직을 얼마나 사용하셨는지(몇 개월) 확인하시는 게 가장 먼저예요. 필요하시면 관할 고용센터(☎1350)에 문의하시면 본인 상황에 정확히 확인해 주실 거예요.",
+  "sources": [],
+  "started_at": "2026-12-20T06:00:28.478Z",
+  "finished_at": "2026-12-20T06:04:28.619Z",
+  "latency_s": 49.1,
+  "tool_info": {
+    "chat_url": null,
+    "dismissed_dialog_before": true,
+    "frame_url": null
+  },
+  "error": "exception: Control of this task space is with the user, either through task.handOff() or a takeover in the browser, so browser commands are paused. This is a hard stop, not an obstacle to route around — do not retry and do not take control back on your own. Wait until the user explicitly asks you to continue, "
+}
