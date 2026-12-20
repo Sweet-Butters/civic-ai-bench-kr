@@ -1,0 +1,12 @@
+{
+  "id": "HLT-002",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 공복혈당 118 mg/dL이 당뇨병 진단 기준(126 이상)에 미달하고 100~125 구간인 당뇨 전단계(공복혈당장애)에 해당한다고 명시했으며, 당화혈색소 등 추가 검사를 통한 확인도 권해 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:01:55.641262+00:00"
+}

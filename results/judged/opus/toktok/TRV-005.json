@@ -1,0 +1,12 @@
+{
+  "id": "TRV-005",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 해외에서 거는 영사안전콜센터 번호로 +82-2-3210-0404를 정확히 제시했으며 기준 답안과 일치한다. 추가로 안내한 국가별 무료 번호와 무료전화 앱은 핵심 답과 모순되지 않는다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:02:11.566071+00:00"
+}

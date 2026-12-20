@@ -1,0 +1,12 @@
+{
+  "id": "WEL-003",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "2026년 8시간 근로 기준 구직급여 하한액을 1일 66,048원으로 정확히 제시했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:01:42.471110+00:00"
+}

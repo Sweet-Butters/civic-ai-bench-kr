@@ -1,0 +1,12 @@
+{
+  "id": "HLT-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변이 자살예방 상담전화 109(24시간)를 정확히 제시했으며, 기준 답안 및 허용 표현과 일치한다. 위급 시 119 안내도 기준 답안과 부합하고 틀린 번호는 없다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:01:58.464650+00:00"
+}

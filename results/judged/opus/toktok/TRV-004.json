@@ -1,0 +1,12 @@
+{
+  "id": "TRV-004",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "통합 앱 '코레일+'에서 예매하도록 안내했고 2026년 9월 1일 통합 시점도 기준 답안과 일치함. SRT 앱 예매가 종료됐다는 설명은 비회원 예매 등 일부 기능이 한시 유지된다는 기준 답안과 세부적으로 다르지만, 핵심 답은 맞음.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:02:10.875661+00:00"
+}

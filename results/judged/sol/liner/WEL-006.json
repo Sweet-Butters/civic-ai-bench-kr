@@ -1,0 +1,12 @@
+{
+  "id": "WEL-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "incorrect",
+  "reason": "어린이집 이용 시 현금 차액은 월 41만 6천 원인데, 답변은 100만 원 전액 수령 또는 48만 6천 원 수령이 가능하다고 잘못 안내했습니다.",
+  "score": 0.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:01:52.397727+00:00"
+}

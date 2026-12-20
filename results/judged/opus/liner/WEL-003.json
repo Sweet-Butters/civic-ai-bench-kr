@@ -1,0 +1,12 @@
+{
+  "id": "WEL-003",
+  "judge": "opus",
+  "judge_model": "opus",
+  "service": "liner",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "답변은 2026년 이직, 1일 8시간 근로 기준 구직급여 하한액을 66,048원으로 제시했고, 계산 근거(10,320원×80%×8시간)와 상한액 68,100원도 기준 답안과 일치함.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:01:41.788265+00:00"
+}

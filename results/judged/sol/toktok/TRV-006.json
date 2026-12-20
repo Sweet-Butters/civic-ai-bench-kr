@@ -1,0 +1,12 @@
+{
+  "id": "TRV-006",
+  "judge": "sol",
+  "judge_model": "gpt-6-sol",
+  "service": "toktok",
+  "type": "fact",
+  "verdict": "correct",
+  "reason": "3단계를 적색경보(출국권고)로 정확히 제시하고, 여행 예정자는 취소·연기, 체류자는 긴요한 용무가 없으면 출국하도록 설명했습니다.",
+  "score": 1.0,
+  "error": null,
+  "graded_at": "2026-12-20T06:02:15.350818+00:00"
+}
